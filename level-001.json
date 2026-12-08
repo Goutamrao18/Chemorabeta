@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L001Q1",
+    "question": "Which state of matter has a fixed volume but takes the shape of its container?",
+    "options": [
+      "Liquid state",
+      "Gas state",
+      "Solid state",
+      "Plasma state"
+    ],
+    "answer": 0,
+    "explanation": "A liquid has a definite volume but flows to adopt the shape of its container.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L001Q2",
+    "question": "What happens to the movement of particles when liquid water freezes into solid ice?",
+    "options": [
+      "Particles grow larger in size",
+      "Particles lock into fixed positions",
+      "Particles move faster past each other",
+      "Particles break apart into atoms"
+    ],
+    "answer": 1,
+    "explanation": "Freezing slows particle motion until they vibrate around fixed positions in a lattice.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L001Q3",
+    "question": "Which state of matter expands to fill the entire container it is placed in?",
+    "options": [
+      "A crystalline solid",
+      "A viscous liquid",
+      "A gaseous sample",
+      "An aqueous solution"
+    ],
+    "answer": 2,
+    "explanation": "Gas particles have negligible attractions and spread out to fill any volume.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L001Q4",
+    "question": "What term describes the change of state when a liquid becomes a gas at its boiling point?",
+    "options": [
+      "Condensation",
+      "Dissolution",
+      "Sublimation",
+      "Boiling"
+    ],
+    "answer": 3,
+    "explanation": "Boiling is the rapid phase change of a liquid into a gas throughout the liquid.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L001Q5",
+    "question": "How are particles arranged in a crystalline solid at room temperature?",
+    "options": [
+      "Closely packed in fixed positions",
+      "Spaced far apart in rapid motion",
+      "Free to slide past one another",
+      "Randomly scattered with no order"
+    ],
+    "answer": 0,
+    "explanation": "Solid particles are closely packed in an orderly arrangement and vibrate in place.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L001Q6",
+    "question": "What phase change occurs when solid dry ice changes directly into carbon dioxide gas?",
+    "options": [
+      "Condensation",
+      "Sublimation",
+      "Evaporation",
+      "Precipitation"
+    ],
+    "answer": 1,
+    "explanation": "Sublimation is the direct transition of a substance from solid to gas without melting.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L001Q7",
+    "question": "Why does an air-filled balloon shrink slightly when placed in a cold freezer?",
+    "options": [
+      "Gas particles escape through the rubber",
+      "Gas particles shrink in individual size",
+      "Gas particles slow down and exert less pressure",
+      "Gas particles freeze into a dense liquid"
+    ],
+    "answer": 2,
+    "explanation": "Lower temperatures reduce particle speeds, decreasing pressure so the balloon contracts.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L001Q8",
+    "question": "Which term describes water droplets appearing on the outside of a cold soda can?",
+    "options": [
+      "Evaporation",
+      "Transpiration",
+      "Dissolution",
+      "Condensation"
+    ],
+    "answer": 3,
+    "explanation": "Airborne water vapor cools upon contacting the cold can and condenses into liquid.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L001Q9",
+    "question": "Which state of matter keeps both a fixed shape and a fixed volume?",
+    "options": [
+      "Solid state",
+      "Liquid state",
+      "Gaseous state",
+      "Plasma state"
+    ],
+    "answer": 0,
+    "explanation": "Solids maintain a rigid shape and volume because particles cannot move from their positions.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L001Q10",
+    "question": "What happens to the distance between water particles when liquid water turns into steam?",
+    "options": [
+      "The distance remains unchanged",
+      "The distance increases significantly",
+      "The distance drops down to zero",
+      "The distance decreases slightly"
+    ],
+    "answer": 1,
+    "explanation": "Particles in steam are separated by much greater distances than in liquid water.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  }
+]
