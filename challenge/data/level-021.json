@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L021Q1",
+    "question": "How did Dmitri Mendeleev primarily organize his 1869 periodic table?",
+    "options": [
+      "In order of increasing atomic mass",
+      "In order of increasing atomic number",
+      "By the total count of valence electrons",
+      "By electrical conductivity measurements"
+    ],
+    "answer": 0,
+    "explanation": "Mendeleev organized known elements by increasing atomic mass while grouping elements with similar chemical properties.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L021Q2",
+    "question": "What does each horizontal row (period) in the periodic table signify?",
+    "options": [
+      "The number of valence electrons present",
+      "The number of occupied electron shells",
+      "The total number of nuclear neutrons",
+      "The overall ionic oxidation state"
+    ],
+    "answer": 1,
+    "explanation": "Each period number corresponds to the principal quantum number of the outermost occupied electron shell.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L021Q3",
+    "question": "Why do elements in the same vertical column (group) share chemical properties?",
+    "options": [
+      "They share identical nuclear mass numbers",
+      "They have identical numbers of total protons",
+      "They have the same number of valence electrons",
+      "They possess identical physical melting points"
+    ],
+    "answer": 2,
+    "explanation": "Chemical reactivity is dictated by valence electron arrangements, which are identical within a group.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L021Q4",
+    "question": "What crucial modification did Henry Moseley make to the periodic table in 1913?",
+    "options": [
+      "He grouped elements by neutron counts",
+      "He classified elements by gas density",
+      "He arranged elements by valence states",
+      "He arranged elements by atomic number"
+    ],
+    "answer": 3,
+    "explanation": "Moseley used X-ray spectroscopy to prove elements should be ordered by atomic number (protons) rather than atomic mass.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L021Q5",
+    "question": "What is stated by the modern Periodic Law?",
+    "options": [
+      "Properties repeat periodically with atomic number",
+      "Properties depend exclusively on total mass number",
+      "Elements in the same period have identical traits",
+      "Chemical reactivity decreases with atomic number"
+    ],
+    "answer": 0,
+    "explanation": "Periodic Law states that physical and chemical properties of elements recur periodically when arranged by atomic number.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L021Q6",
+    "question": "Which characteristic distinguishes metals from nonmetals on the periodic table?",
+    "options": [
+      "Metals form negative anions easily",
+      "Metals conduct electricity well",
+      "Metals have high electronegativity",
+      "Metals exist solely in gas phase"
+    ],
+    "answer": 1,
+    "explanation": "Metals possess delocalized electrons that allow efficient conduction of electricity and heat.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L021Q7",
+    "question": "Where are the metalloids (semimetals) located on the periodic table?",
+    "options": [
+      "In the far left column of Group 1",
+      "Along the bottom two actinide rows",
+      "Along the diagonal dividing staircase",
+      "In the inner transition d-block only"
+    ],
+    "answer": 2,
+    "explanation": "Metalloids like silicon and germanium lie along the staircase separating metals on the left from nonmetals on the right.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L021Q8",
+    "question": "How many elements are present in the second period of the periodic table?",
+    "options": [
+      "2 elements",
+      "18 elements",
+      "32 elements",
+      "8 elements"
+    ],
+    "answer": 3,
+    "explanation": "Period 2 contains 8 elements (lithium through neon), filling the 2s and 2p sublevels.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L021Q9",
+    "question": "Why did Mendeleev leave intentional gaps in his 1869 periodic table?",
+    "options": [
+      "To accommodate undiscovered elements",
+      "To account for experimental errors",
+      "To separate solids from liquid metals",
+      "To balance mathematical mass ratios"
+    ],
+    "answer": 0,
+    "explanation": "Mendeleev predicted that elements such as gallium and germanium existed and left blank spaces where their properties would fit.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L021Q10",
+    "question": "Which block of the periodic table contains the alkali and alkaline earth metals?",
+    "options": [
+      "The p-block",
+      "The s-block",
+      "The d-block",
+      "The f-block"
+    ],
+    "answer": 1,
+    "explanation": "Groups 1 and 2 make up the s-block because their outermost valence electrons occupy s orbitals.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  }
+]

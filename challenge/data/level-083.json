@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L083Q1",
+    "question": "How does a catalyst increase the rate of a chemical reaction?",
+    "options": [
+      "It provides an alternate pathway with lower activation energy",
+      "It increases the total enthalpy released by the reaction system",
+      "It shifts the thermodynamic chemical equilibrium toward products",
+      "It raises the average kinetic energy of all reacting molecules"
+    ],
+    "answer": 0,
+    "explanation": "A catalyst provides an alternative mechanistic pathway with a lower activation energy barrier, accelerating both forward and reverse rates.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L083Q2",
+    "question": "What is the difference between a homogeneous catalyst and a heterogeneous catalyst?",
+    "options": [
+      "Homogeneous catalysts are biological; heterogeneous are synthetic",
+      "Homogeneous catalysts share the same physical phase as reactants",
+      "Heterogeneous catalysts permanently dissolve in the product phase",
+      "Homogeneous catalysts change the overall reaction enthalpy change"
+    ],
+    "answer": 1,
+    "explanation": "A homogeneous catalyst exists in the same phase as reactants (e.g., aqueous/liquid), while a heterogeneous catalyst is in a different phase (e.g., solid catalyst in gas).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L083Q3",
+    "question": "What term denotes the slowest elementary step in a multi-step reaction mechanism?",
+    "options": [
+      "Thermodynamic driver step",
+      "Equilibrium-determining step",
+      "Rate-determining step (RDS)",
+      "Chain-propagating step"
+    ],
+    "answer": 2,
+    "explanation": "The rate-determining step (RDS) has the highest activation energy barrier and dictates the overall kinetic rate law.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L083Q4",
+    "question": "How does a chemical intermediate differ from an activated transition state complex?",
+    "options": [
+      "Intermediates have higher energy than any transition state",
+      "Transition states can be isolated and bottled in laboratory flasks",
+      "Intermediates possess infinite lifetimes in reaction vessels",
+      "Intermediates occupy local potential energy minima with finite life"
+    ],
+    "answer": 3,
+    "explanation": "An intermediate is a real molecule sitting in a shallow energy valley, whereas a transition state is a transient maximum with partial bonds.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L083Q5",
+    "question": "What effect does a catalyst have on the overall reaction enthalpy change (ΔH)?",
+    "options": [
+      "No effect whatsoever on ΔH",
+      "Makes ΔH significantly negative",
+      "Makes ΔH significantly positive",
+      "Doubles the initial value of ΔH"
+    ],
+    "answer": 0,
+    "explanation": "Enthalpy of reaction (ΔH) is a state function depending only on initial reactants and final products; catalysts have zero effect on ΔH.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L083Q6",
+    "question": "What process occurs when reactant gas molecules bind to the surface of a solid catalyst?",
+    "options": [
+      "Absorption into core lattice",
+      "Adsorption onto active sites",
+      "Sublimation into gaseous ions",
+      "Precipitation into salt crust"
+    ],
+    "answer": 1,
+    "explanation": "Adsorption involves reactant molecules binding to active sites on the solid catalyst surface, weakening internal bonds.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L083Q7",
+    "question": "Why do catalytic converters in motor vehicles become poisoned by leaded petrol?",
+    "options": [
+      "Lead oxidizes exhaust gases into sulfuric acid",
+      "Lead compounds dissolve the ceramic honeycomb substrate",
+      "Lead binds irreversibly to platinum/rhodium active sites",
+      "Lead lowers operating temperature of exhausts"
+    ],
+    "answer": 2,
+    "explanation": "Lead atoms chemisorb strongly and permanently to metal active sites, blocking reactant molecules from accessing the catalyst.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L083Q8",
+    "question": "In an Arrhenius plot of ln(k) versus 1/T, what does the gradient of the straight line equal?",
+    "options": [
+      "+ Ea / R gradient value",
+      "- R / Ea gradient value",
+      "+ ln(A) intercept value",
+      "- Ea / R gradient value"
+    ],
+    "answer": 3,
+    "explanation": "From ln(k) = -Ea/(RT) + ln(A), plotting ln(k) against 1/T yields a straight line with slope equal to -Ea/R.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L083Q9",
+    "question": "What catalyst is employed in the industrial Haber process for synthesizing ammonia?",
+    "options": [
+      "Finely divided iron with potassium and aluminium oxide promoters",
+      "Vanadium(V) oxide pellets supported on porous silica gel",
+      "Finely divided nickel supported on alumina ceramic beads",
+      "Platinum-rhodium gauze heated to 900 °C under pressure"
+    ],
+    "answer": 0,
+    "explanation": "The Haber process uses an iron catalyst promoted with K2O and Al2O3 to weaken the strong triple bond of nitrogen molecules.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L083Q10",
+    "question": "Which industrial process uses vanadium(V) oxide (V2O5) as a heterogeneous catalyst?",
+    "options": [
+      "The Haber process for ammonia",
+      "The Ostwald process for nitric",
+      "The Contact process for H2SO4",
+      "The reforming of light crude"
+    ],
+    "answer": 2,
+    "explanation": "In the Contact process, V2O5 catalyses the oxidation of sulfur dioxide to sulfur trioxide (2 SO2 + O2 ⇌ 2 SO3).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  }
+]

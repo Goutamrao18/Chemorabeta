@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L051Q1",
+    "question": "What is an acid according to the Brønsted-Lowry definition?",
+    "options": [
+      "A substance that donates a proton (H+)",
+      "A substance that accepts an electron pair",
+      "A substance that produces hydroxide ions",
+      "A substance that increases solution pH"
+    ],
+    "answer": 0,
+    "explanation": "Under the Brønsted-Lowry definition, an acid is any species that donates a proton (H+) to a base.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L051Q2",
+    "question": "What is a base according to the Brønsted-Lowry definition?",
+    "options": [
+      "A substance that releases hydrogen gas",
+      "A substance that accepts a proton (H+)",
+      "A substance that donates an electron pair",
+      "A substance that lowers the boiling point"
+    ],
+    "answer": 1,
+    "explanation": "Under the Brønsted-Lowry definition, a base is any species capable of accepting a proton (H+).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L051Q3",
+    "question": "What characteristic physical taste is associated with dilute aqueous solutions of acids?",
+    "options": [
+      "Bitter taste",
+      "Sweet taste",
+      "Sour taste",
+      "Salty taste"
+    ],
+    "answer": 2,
+    "explanation": "Acids like citric acid and acetic acid have a characteristic sharp, sour taste.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L051Q4",
+    "question": "How do aqueous basic (alkaline) solutions typically feel to the touch?",
+    "options": [
+      "Rough and abrasive",
+      "Dry and powdery",
+      "Sticky and resinous",
+      "Slippery and soapy"
+    ],
+    "answer": 3,
+    "explanation": "Bases feel slippery and soapy because they saponify natural oils and fatty acids on the skin.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L051Q5",
+    "question": "What ion does an Arrhenius acid produce when dissolved in aqueous solution?",
+    "options": [
+      "Hydrogen ions (H+)",
+      "Hydroxide ions (OH-)",
+      "Hydride ions (H-)",
+      "Oxide ions (O2-)"
+    ],
+    "answer": 0,
+    "explanation": "Svante Arrhenius defined an acid as a substance that dissociates in water to yield hydrogen ions (H+).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L051Q6",
+    "question": "What ion does an Arrhenius base produce when dissolved in water?",
+    "options": [
+      "Hydronium ions (H3O+)",
+      "Hydroxide ions (OH-)",
+      "Chloride ions (Cl-)",
+      "Sodium cations (Na+)"
+    ],
+    "answer": 1,
+    "explanation": "An Arrhenius base increases the concentration of hydroxide ions (OH-) in aqueous solution.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L051Q7",
+    "question": "What term describes a substance (like water) that can act as either an acid or a base?",
+    "options": [
+      "Amorphous",
+      "Allotropic",
+      "Amphoteric",
+      "Anhydrous"
+    ],
+    "answer": 2,
+    "explanation": "Amphoteric (or amphiprotic) substances can either donate or accept a proton depending on reaction conditions.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L051Q8",
+    "question": "Why do aqueous solutions of both acids and bases conduct electric current?",
+    "options": [
+      "They contain high-speed free electrons",
+      "They generate static friction potentials",
+      "They contain dissolved magnetic particles",
+      "They contain freely mobile dissolved ions"
+    ],
+    "answer": 3,
+    "explanation": "Acids and bases produce mobile cations and anions in water, enabling electrolytic conduction of electrical current.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L051Q9",
+    "question": "In the reaction NH3 + H2O <=> NH4+ + OH-, what conjugate acid-base pair is formed?",
+    "options": [
+      "NH3 is base; NH4+ is conjugate acid",
+      "H2O is base; OH- is conjugate acid",
+      "NH3 is acid; NH4+ is conjugate base",
+      "H2O is acid; NH4+ is conjugate base"
+    ],
+    "answer": 0,
+    "explanation": "NH3 accepts a proton to become its conjugate acid NH4+, while H2O donates a proton to become OH-.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L051Q10",
+    "question": "What is a conjugate base in Brønsted-Lowry acid-base chemistry?",
+    "options": [
+      "The species formed when a base gains a proton",
+      "The species remaining after an acid donates H+",
+      "An unreacted salt dissolved in organic solvent",
+      "A neutral molecule that cannot transfer charge"
+    ],
+    "answer": 1,
+    "explanation": "When an acid donates its proton (H+), the remaining entity is called its conjugate base.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  }
+]

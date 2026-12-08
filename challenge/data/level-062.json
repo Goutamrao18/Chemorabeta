@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L062Q1",
+    "question": "What is the systematic IUPAC name for CH3-CH(CH3)-CH3?",
+    "options": [
+      "Isobutane hydrocarbon",
+      "1-Methylethane liquid",
+      "2-Methylpropane gas",
+      "Tetramethylmethane gas"
+    ],
+    "answer": 2,
+    "explanation": "The longest continuous carbon chain has three carbons (propane) with a methyl branch on carbon-2, giving 2-methylpropane.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L062Q2",
+    "question": "When naming a branched alkene, how is the principal carbon chain numbered?",
+    "options": [
+      "From the end closest to the earliest alkyl branch",
+      "From the terminal carbon with the most hydrogen atoms",
+      "From the end giving the highest locant sum for branches",
+      "From the end assigning the lowest locant to the C=C bond"
+    ],
+    "answer": 3,
+    "explanation": "IUPAC rules state that the principal chain must contain the double bond and be numbered to give the double bond the lowest possible locants.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L062Q3",
+    "question": "What is the correct IUPAC name for CH3-C≡C-CH3?",
+    "options": [
+      "But-2-yne (or 2-butyne)",
+      "But-1-yne (or 1-butyne)",
+      "Diethyne (conjugated)",
+      "Dimethylethyne liquid"
+    ],
+    "answer": 0,
+    "explanation": "The molecule has a four-carbon chain with a triple bond starting at carbon-2, so its IUPAC name is but-2-yne.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L062Q4",
+    "question": "What is the IUPAC name for a hexane chain with two methyl groups on carbon-2 and carbon-4?",
+    "options": [
+      "2,4-Dimethylpentane",
+      "2,4-Dimethylhexane",
+      "3,5-Dimethylhexane",
+      "2-Ethyl-4-methylpentane"
+    ],
+    "answer": 1,
+    "explanation": "Numbering from the left gives substituents at positions 2 and 4 on a six-carbon parent chain, yielding 2,4-dimethylhexane.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L062Q5",
+    "question": "Which prefix is used in IUPAC naming when three identical alkyl substituents are present?",
+    "options": [
+      "Bi- substituent prefix",
+      "Tert- substituent group",
+      "Tri- multiplying prefix",
+      "Tetra- branching term"
+    ],
+    "answer": 2,
+    "explanation": "The multiplying prefix 'tri-' indicates the presence of three identical substituent groups in IUPAC systematic names.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L062Q6",
+    "question": "In IUPAC names, how are multiple different substituents ordered before the parent name?",
+    "options": [
+      "In decreasing order of substituent molecular weight",
+      "In order of increasing carbon atom chain length",
+      "According to their numeric position on the chain",
+      "Alphabetically by substituent name, ignoring multiplying prefixes"
+    ],
+    "answer": 3,
+    "explanation": "Substituents are listed alphabetically (e.g., ethyl before methyl), ignoring multiplying prefixes like di-, tri-, and tetra-.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L062Q7",
+    "question": "What is the IUPAC name for the cyclic hydrocarbon C5H10?",
+    "options": [
+      "Cyclopentane",
+      "Pent-1-ene",
+      "Methylcyclobutane",
+      "Cyclopentene"
+    ],
+    "answer": 0,
+    "explanation": "A ring of five saturated carbon atoms with formula C5H10 is named cyclopentane.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L062Q8",
+    "question": "What is the IUPAC name for CH2=CH-CH2-CH3?",
+    "options": [
+      "But-2-ene isomer",
+      "But-1-ene isomer",
+      "Methylprop-1-ene",
+      "Cyclobutene ring"
+    ],
+    "answer": 1,
+    "explanation": "Numbering from the end with the double bond gives carbon-1 as the start of the alkene, so it is but-1-ene.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L062Q9",
+    "question": "Why is the name '2-ethylpropane' invalid under IUPAC rules?",
+    "options": [
+      "Propane cannot support any substituent branches",
+      "Ethyl branches must always be placed on carbon-1",
+      "The longest continuous chain has four carbons, making it butane",
+      "Ethyl substituents must be designated with the prefix iso-ethyl"
+    ],
+    "answer": 2,
+    "explanation": "Adding an ethyl group to carbon-2 of propane extends the longest continuous chain to four carbons, so the correct name is 2-methylbutane.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L062Q10",
+    "question": "What is the systematic IUPAC name for benzene with a single methyl group attached?",
+    "options": [
+      "Benzyl alcohol aromatic",
+      "Phenylmethanoic compound",
+      "1,2-Dimethylbenzene ring",
+      "Methylbenzene (or toluene)"
+    ],
+    "answer": 3,
+    "explanation": "The systematic IUPAC name for a benzene ring with a methyl substituent is methylbenzene, historically called toluene.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  }
+]

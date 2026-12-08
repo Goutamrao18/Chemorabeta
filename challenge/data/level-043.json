@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L043Q1",
+    "question": "How many total oxygen atoms are in 1.0 mole of sulfur trioxide (SO3) molecules?",
+    "options": [
+      "6.022 * 10^23 atoms",
+      "1.204 * 10^24 atoms",
+      "1.807 * 10^24 atoms",
+      "2.408 * 10^24 atoms"
+    ],
+    "answer": 2,
+    "explanation": "Each SO3 has 3 oxygen atoms, so 1.0 mole has 3 * 6.022 * 10^23 = 1.807 * 10^24 oxygen atoms.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L043Q2",
+    "question": "How many moles of atoms are contained in 2.0 moles of glucose (C6H12O6)?",
+    "options": [
+      "24 moles of atoms",
+      "12 moles of atoms",
+      "6 moles of atoms",
+      "48 moles of atoms"
+    ],
+    "answer": 3,
+    "explanation": "One molecule has 6 + 12 + 6 = 24 atoms; in 2.0 moles of glucose, there are 2.0 * 24 = 48 moles of atoms.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L043Q3",
+    "question": "How many sodium ions (Na+) are present in 1.0 mole of sodium sulfate (Na2SO4)?",
+    "options": [
+      "1.204 * 10^24 ions",
+      "6.022 * 10^23 ions",
+      "3.011 * 10^23 ions",
+      "2.408 * 10^24 ions"
+    ],
+    "answer": 0,
+    "explanation": "Each formula unit has 2 Na+ ions, so 1.0 mole contains 2 * 6.022 * 10^23 = 1.204 * 10^24 sodium ions.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L043Q4",
+    "question": "How many molecules are in 9.01 grams of pure water (H2O, molar mass 18.02 g/mol)?",
+    "options": [
+      "6.022 * 10^23 molecules",
+      "3.011 * 10^23 molecules",
+      "1.204 * 10^24 molecules",
+      "1.505 * 10^23 molecules"
+    ],
+    "answer": 1,
+    "explanation": "n = 9.01 / 18.02 = 0.50 mol; 0.50 * 6.022 * 10^23 = 3.011 * 10^23 molecules.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L043Q5",
+    "question": "What is the mass in grams of a single carbon-12 atom?",
+    "options": [
+      "1.20 * 10^-22 g",
+      "6.02 * 10^-23 g",
+      "1.99 * 10^-23 g",
+      "3.82 * 10^-24 g"
+    ],
+    "answer": 2,
+    "explanation": "12.00 g/mol / 6.022 * 10^23 atoms/mol = 1.993 * 10^-23 grams.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L043Q6",
+    "question": "How many moles of hydrogen atoms are present in 3.0 moles of methane (CH4)?",
+    "options": [
+      "3.0 moles",
+      "4.0 moles",
+      "7.0 moles",
+      "12.0 moles"
+    ],
+    "answer": 3,
+    "explanation": "Each CH4 molecule contains 4 hydrogen atoms: 3.0 mol * 4 = 12.0 moles of H.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L043Q7",
+    "question": "Which sample contains exactly 6.022 * 10^23 total atoms?",
+    "options": [
+      "4.00 grams of helium gas",
+      "32.0 grams of oxygen gas",
+      "28.0 grams of nitrogen gas",
+      "44.0 grams of carbon dioxide"
+    ],
+    "answer": 0,
+    "explanation": "Helium is monatomic (4.00 g = 1 mol = 6.022 * 10^23 atoms); O2 and N2 are diatomic (2 mol atoms).",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L043Q8",
+    "question": "A sample contains 1.806 * 10^24 molecules of carbon dioxide. How many moles is this?",
+    "options": [
+      "1.5 moles",
+      "3.0 moles",
+      "2.0 moles",
+      "4.5 moles"
+    ],
+    "answer": 1,
+    "explanation": "n = N / NA = (1.806 * 10^24) / (6.022 * 10^23) = 3.0 moles.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L043Q9",
+    "question": "How many total chloride ions are in 0.10 moles of iron(III) chloride (FeCl3)?",
+    "options": [
+      "6.022 * 10^22 ions",
+      "1.204 * 10^23 ions",
+      "3.011 * 10^23 ions",
+      "1.807 * 10^23 ions"
+    ],
+    "answer": 3,
+    "explanation": "0.10 mol * 3 Cl- = 0.30 mol Cl-; 0.30 * 6.022 * 10^23 = 1.807 * 10^23 ions.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L043Q10",
+    "question": "What step converts a mass of substance directly into its total number of molecules?",
+    "options": [
+      "Multiply mass by Avogadro constant",
+      "Divide mass by the Avogadro number",
+      "Divide by molar mass then multiply by NA",
+      "Multiply molar mass by sample volume"
+    ],
+    "answer": 2,
+    "explanation": "First convert grams to moles (n = m / M), then convert moles to molecules (N = n * NA).",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L020Q1",
+    "question": "What standard isotope is the atomic mass unit (amu) currently based upon?",
+    "options": [
+      "Carbon-12",
+      "Hydrogen-1",
+      "Oxygen-16",
+      "Helium-4"
+    ],
+    "answer": 0,
+    "explanation": "One amu is defined as exactly 1/12th the mass of an unbound carbon-12 atom at rest.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L020Q2",
+    "question": "Why is the relative atomic mass of chlorine approximately 35.5 amu rather than a whole number?",
+    "options": [
+      "Chlorine atoms contain split neutrons",
+      "It averages chlorine-35 and chlorine-37",
+      "Electrons add fractional atomic mass",
+      "Nuclear decay alters mass measurements"
+    ],
+    "answer": 1,
+    "explanation": "Naturally occurring chlorine is about 75% Cl-35 and 25% Cl-37, yielding an average mass of ~35.5 amu.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L020Q3",
+    "question": "What information is needed to calculate the average atomic mass of an element?",
+    "options": [
+      "Valence states and boiling points",
+      "Electron numbers and energy shells",
+      "Isotopic masses and abundances",
+      "Ionic charges and nuclear volumes"
+    ],
+    "answer": 2,
+    "explanation": "Calculating average atomic mass requires multiplying each isotope's mass by its fractional natural abundance and summing the results.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L020Q4",
+    "question": "How does mass number differ from relative atomic mass?",
+    "options": [
+      "Mass number is measured in grams per mole",
+      "Relative atomic mass is always an integer",
+      "Mass number applies only to gaseous atoms",
+      "Mass number is an integer for one isotope"
+    ],
+    "answer": 3,
+    "explanation": "Mass number counts integer nucleons in a single nucleus, whereas relative atomic mass is a weighted average across all isotopes.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L020Q5",
+    "question": "If an element has two equal 50% isotopes with masses 10 amu and 11 amu, what is its atomic mass?",
+    "options": [
+      "10.5 amu",
+      "10.0 amu",
+      "11.0 amu",
+      "21.0 amu"
+    ],
+    "answer": 0,
+    "explanation": "(0.50 * 10) + (0.50 * 11) = 5.0 + 5.5 = 10.5 amu.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L020Q6",
+    "question": "Which instrument is used to determine isotopic masses and abundances with high precision?",
+    "options": [
+      "Spectrophotometer",
+      "Geiger-Muller counter",
+      "Mass spectrometer",
+      "Cathode ray oscillograph"
+    ],
+    "answer": 2,
+    "explanation": "A mass spectrometer separates ionized atoms by their mass-to-charge ratio to measure relative abundances.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L020Q7",
+    "question": "Which of the following is an accurate definition of one atomic mass unit?",
+    "options": [
+      "The mass of one hydrogen molecule",
+      "The exact mass of one free electron",
+      "The total mass of one water molecule",
+      "One twelfth the mass of a carbon-12 atom"
+    ],
+    "answer": 3,
+    "explanation": "By international agreement, 1 amu (or Dalton) is defined as 1/12th of the mass of a neutral carbon-12 atom.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L020Q8",
+    "question": "Why does the atomic mass of boron (10.81 amu) suggest boron-11 is more abundant than boron-10?",
+    "options": [
+      "The average is much closer to 11 than 10",
+      "Boron-10 decays spontaneously over time",
+      "Boron-11 has fewer outer electron shells",
+      "Boron-10 cannot form stable chemical bonds"
+    ],
+    "answer": 0,
+    "explanation": "Since 10.81 is much closer to 11 than to 10, boron-11 must be the dominant isotope (~80%).",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L020Q9",
+    "question": "What subatomic particle was unknown to early atomic theorists who assumed all atoms of an element were identical?",
+    "options": [
+      "The proton",
+      "The neutron",
+      "The electron",
+      "The photon"
+    ],
+    "answer": 1,
+    "explanation": "Dalton did not know about neutrons, so he did not know isotopes of the same element could have different masses.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L020Q10",
+    "question": "How many total nucleons are present in a neutral iron-56 atom?",
+    "options": [
+      "26 nucleons",
+      "30 nucleons",
+      "82 nucleons",
+      "56 nucleons"
+    ],
+    "answer": 3,
+    "explanation": "The mass number 56 specifies the exact number of nucleons (26 protons + 30 neutrons).",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  }
+]

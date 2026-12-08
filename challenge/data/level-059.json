@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L059Q1",
+    "question": "What is a chemical salt?",
+    "options": [
+      "Any compound containing table sodium",
+      "An ionic compound formed by replacing acidic H+",
+      "A covalent liquid with high boiling point",
+      "A pure metal oxide dissolved in alcohol"
+    ],
+    "answer": 1,
+    "explanation": "A salt is an ionic compound formed when the hydrogen ions of an acid are replaced by a metal or ammonium ion.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L059Q2",
+    "question": "Which salt is insoluble in water according to general solubility rules?",
+    "options": [
+      "Sodium nitrate (NaNO3)",
+      "Potassium chloride (KCl)",
+      "Barium sulfate (BaSO4)",
+      "Ammonium carbonate"
+    ],
+    "answer": 2,
+    "explanation": "Most sulfates are soluble, but barium sulfate (BaSO4), lead sulfate, and calcium sulfate are insoluble.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L059Q3",
+    "question": "Which method is best suited to prepare a pure, dry sample of an insoluble salt like AgCl?",
+    "options": [
+      "Acid-base titration",
+      "Fractional distillation",
+      "Evaporation of seawater",
+      "Precipitation reaction"
+    ],
+    "answer": 3,
+    "explanation": "Mixing two soluble solutions (AgNO3 + NaCl) precipitates insoluble AgCl, which is filtered, washed, and dried.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L059Q4",
+    "question": "What technique is used to prepare a soluble salt from a soluble acid and a soluble alkali (NaOH + HCl)?",
+    "options": [
+      "Titration followed by crystallization",
+      "Filtration of insoluble residue",
+      "Direct sublimation in a furnace",
+      "Centrifugal density separation"
+    ],
+    "answer": 0,
+    "explanation": "Titration determines the exact neutral ratio; the solution is then evaporated to crystallize the pure salt.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L059Q5",
+    "question": "How is a soluble salt prepared from an acid and an insoluble base (such as CuO + H2SO4)?",
+    "options": [
+      "Add excess acid until copper dissolves",
+      "Add excess base, filter residue, crystallize",
+      "Distill the liquid mixture at high vacuum",
+      "Dissolve and crystallize with liquid nitrogen"
+    ],
+    "answer": 1,
+    "explanation": "Excess insoluble base ensures all acid reacts; unreacted excess base is filtered off, leaving pure salt solution.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L059Q6",
+    "question": "What are all common nitrate (NO3-) salts in terms of solubility?",
+    "options": [
+      "Insoluble in hot water",
+      "Precipitate easily",
+      "Soluble in water",
+      "Decompose in air"
+    ],
+    "answer": 2,
+    "explanation": "All common nitrate salts are completely soluble in water without exception.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L059Q7",
+    "question": "What is the water chemically bound into the crystal structure of a salt called?",
+    "options": [
+      "Atmospheric moisture",
+      "Interstitial solvent",
+      "Hydrolyzed vapor",
+      "Water of crystallization"
+    ],
+    "answer": 3,
+    "explanation": "Water of crystallization refers to water molecules stoichiometrically integrated into a salt's crystal lattice (hydrates).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L059Q8",
+    "question": "What term describes a salt that has lost all its water of crystallization by heating?",
+    "options": [
+      "Anhydrous salt",
+      "Efflorescent salt",
+      "Deliquescent salt",
+      "Hygroscopic salt"
+    ],
+    "answer": 0,
+    "explanation": "An anhydrous salt is a substance that contains no water molecules within its crystal lattice.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L059Q9",
+    "question": "Which group of salts are all completely soluble in water?",
+    "options": [
+      "Lead and barium salts",
+      "Carbonate and oxide salts",
+      "Sodium, potassium, and ammonium salts",
+      "Silver and mercury salts"
+    ],
+    "answer": 2,
+    "explanation": "All Group 1 alkali metal salts and ammonium (NH4+) salts are soluble in water.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L059Q10",
+    "question": "What color change occurs when blue hydrated copper(II) sulfate is heated to drive off water?",
+    "options": [
+      "Turns bright green",
+      "Turns white powder",
+      "Turns yellow liquid",
+      "Turns dark purple"
+    ],
+    "answer": 1,
+    "explanation": "Hydrated copper sulfate (CuSO4 * 5H2O) loses water to become white anhydrous copper sulfate (CuSO4).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L042Q1",
+    "question": "What are the standard SI derived units for molar mass?",
+    "options": [
+      "Grams per liter (g/L)",
+      "Grams per mole (g/mol)",
+      "Moles per gram (mol/g)",
+      "Atomic mass units (amu)"
+    ],
+    "answer": 1,
+    "explanation": "Molar mass expresses the mass in grams of one mole of substance (units: g/mol).",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L042Q2",
+    "question": "What is the molar mass of pure water (H2O), given H = 1.01 g/mol and O = 16.00 g/mol?",
+    "options": [
+      "17.01 g/mol",
+      "33.02 g/mol",
+      "18.02 g/mol",
+      "16.00 g/mol"
+    ],
+    "answer": 2,
+    "explanation": "2(1.01) + 16.00 = 18.02 g/mol.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L042Q3",
+    "question": "How many moles of carbon dioxide (CO2, molar mass 44.01 g/mol) are in an 88.02 g sample?",
+    "options": [
+      "0.50 moles",
+      "1.00 mole",
+      "4.00 moles",
+      "2.00 moles"
+    ],
+    "answer": 3,
+    "explanation": "n = m / M = 88.02 g / 44.01 g/mol = 2.00 moles.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L042Q4",
+    "question": "What is the mass in grams of 3.0 moles of elemental neon (Ne, molar mass 20.18 g/mol)?",
+    "options": [
+      "60.54 grams",
+      "20.18 grams",
+      "6.73 grams",
+      "120.0 grams"
+    ],
+    "answer": 0,
+    "explanation": "m = n * M = 3.0 mol * 20.18 g/mol = 60.54 grams.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L042Q5",
+    "question": "Which mathematical formula correctly relates mass (m), moles (n), and molar mass (M)?",
+    "options": [
+      "n = m * M",
+      "n = m / M",
+      "n = M / m",
+      "n = m + M"
+    ],
+    "answer": 1,
+    "explanation": "Dividing sample mass in grams by molar mass in g/mol yields the number of moles.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L042Q6",
+    "question": "What is the molar mass of sodium hydroxide (NaOH), given Na = 23.0, O = 16.0, H = 1.0?",
+    "options": [
+      "39.0 g/mol",
+      "58.5 g/mol",
+      "40.0 g/mol",
+      "24.0 g/mol"
+    ],
+    "answer": 2,
+    "explanation": "23.0 + 16.0 + 1.0 = 40.0 g/mol.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L042Q7",
+    "question": "How does the numerical value of an element's molar mass in g/mol compare to its atomic mass in amu?",
+    "options": [
+      "Molar mass is 6.022 * 10^23 times larger",
+      "Molar mass is always half the atomic mass",
+      "Molar mass depends on gravitational field",
+      "They have the exact same numerical value"
+    ],
+    "answer": 3,
+    "explanation": "By the definition of the mole, atomic mass in amu and molar mass in g/mol share identical numerical values.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L042Q8",
+    "question": "How many moles of magnesium (Mg, molar mass 24.31 g/mol) are in 12.15 g of magnesium ribbon?",
+    "options": [
+      "0.50 moles",
+      "2.00 moles",
+      "1.00 mole",
+      "0.25 moles"
+    ],
+    "answer": 0,
+    "explanation": "n = 12.15 g / 24.31 g/mol approx 0.50 moles.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L042Q9",
+    "question": "What is the molar mass of calcium carbonate (CaCO3), given Ca = 40.08, C = 12.01, O = 16.00?",
+    "options": [
+      "68.09 g/mol",
+      "84.09 g/mol",
+      "100.09 g/mol",
+      "120.08 g/mol"
+    ],
+    "answer": 2,
+    "explanation": "40.08 + 12.01 + 3(16.00) = 100.09 g/mol.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L042Q10",
+    "question": "Which has a greater mass: 1 mole of iron (Fe) or 1 mole of aluminum (Al)?",
+    "options": [
+      "1 mole of aluminum has greater mass",
+      "1 mole of iron has greater mass",
+      "Both have the exact same mass",
+      "Mass depends on the temperature"
+    ],
+    "answer": 1,
+    "explanation": "Iron has a molar mass of 55.85 g/mol, while aluminum is only 26.98 g/mol.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  }
+]

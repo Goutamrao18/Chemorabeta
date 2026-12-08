@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L024Q1",
+    "question": "Which element in Group 14 is the foundational backbone of organic chemistry?",
+    "options": [
+      "Silicon",
+      "Germanium",
+      "Tin",
+      "Carbon"
+    ],
+    "answer": 3,
+    "explanation": "Carbon's ability to form four stable covalent bonds allows it to build the complex macromolecules of life.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L024Q2",
+    "question": "Which of the following elements is classified as a metalloid?",
+    "options": [
+      "Silicon",
+      "Aluminum",
+      "Sulfur",
+      "Phosphorus"
+    ],
+    "answer": 0,
+    "explanation": "Silicon exhibits properties intermediate between metals and nonmetals, making it a classic metalloid semiconductor.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L024Q3",
+    "question": "How many valence electrons do elements in Group 15 (nitrogen family) possess?",
+    "options": [
+      "3 valence electrons",
+      "5 valence electrons",
+      "15 valence electrons",
+      "7 valence electrons"
+    ],
+    "answer": 1,
+    "explanation": "Group 15 elements have an outer electron configuration of ns2 np3, giving 5 valence electrons.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L024Q4",
+    "question": "Which gas makes up approximately 78% of Earth's atmosphere by volume?",
+    "options": [
+      "Oxygen gas",
+      "Carbon dioxide",
+      "Nitrogen gas",
+      "Argon gas"
+    ],
+    "answer": 2,
+    "explanation": "Diatomic nitrogen (N2) comprises roughly 78% of clean dry atmospheric air.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L024Q5",
+    "question": "What is the common family name for the elements in Group 16?",
+    "options": [
+      "Halogens",
+      "Pnictogens",
+      "Alkali metals",
+      "Chalcogens"
+    ],
+    "answer": 3,
+    "explanation": "Group 16 elements (oxygen, sulfur, selenium, tellurium) are called chalcogens (ore-formers).",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L024Q6",
+    "question": "Which element in Group 13 is the most abundant metal in Earth's crust?",
+    "options": [
+      "Aluminum",
+      "Boron",
+      "Gallium",
+      "Indium"
+    ],
+    "answer": 0,
+    "explanation": "Aluminum is the third most abundant element and the most abundant metal in Earth's crust.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L024Q7",
+    "question": "What are different structural forms of the same pure element called (such as diamond and graphite)?",
+    "options": [
+      "Isotopes",
+      "Allotropes",
+      "Isomers",
+      "Isobars"
+    ],
+    "answer": 1,
+    "explanation": "Allotropes are distinct physical forms of the same element in the same state, differing in atomic bonding.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L024Q8",
+    "question": "Why is solid sulfur yellow at room temperature while oxygen is a colorless gas?",
+    "options": [
+      "Sulfur atoms lack valence shells",
+      "Oxygen contains more nuclear protons",
+      "Sulfur forms eight-atom ring molecules",
+      "Oxygen bonds into giant network grids"
+    ],
+    "answer": 2,
+    "explanation": "Sulfur forms crown-shaped S8 rings that pack into a solid crystal lattice, whereas oxygen forms small O2 gas molecules.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L024Q9",
+    "question": "How does metallic character change when moving down any main group from top to bottom?",
+    "options": [
+      "Metallic character increases",
+      "Metallic character decreases",
+      "Metallic character disappears",
+      "Metallic character stays equal"
+    ],
+    "answer": 0,
+    "explanation": "As atoms grow larger down a group, valence electrons are held less tightly, increasing metallic properties.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L024Q10",
+    "question": "Which metal in Group 13 has such a low melting point (30 °C) that it can melt in your hand?",
+    "options": [
+      "Aluminum",
+      "Thallium",
+      "Boron",
+      "Gallium"
+    ],
+    "answer": 3,
+    "explanation": "Gallium melts at 29.76 °C, just below normal human body temperature.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  }
+]

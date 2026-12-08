@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L014Q1",
+    "question": "What are isotopes of an element?",
+    "options": [
+      "Atoms with different numbers of protons",
+      "Atoms that have gained outer electrons",
+      "Atoms with different chemical reactions",
+      "Atoms with different numbers of neutrons"
+    ],
+    "answer": 3,
+    "explanation": "Isotopes are atoms of the same element with identical proton counts but different neutron counts.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L014Q2",
+    "question": "Why do isotopes of the same element display identical chemical behavior?",
+    "options": [
+      "They have identical electron configurations",
+      "They contain identical numbers of neutrons",
+      "Their nuclei have identical total masses",
+      "Their strong nuclear forces are identical"
+    ],
+    "answer": 0,
+    "explanation": "Chemical properties depend on electron arrangements, which are identical across isotopes.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L014Q3",
+    "question": "How do carbon-12 and carbon-14 differ from one another?",
+    "options": [
+      "Carbon-14 has two more protons than carbon-12",
+      "Carbon-14 has two more neutrons than carbon-12",
+      "Carbon-14 has two more electrons than carbon-12",
+      "Carbon-14 has a higher positive atomic charge"
+    ],
+    "answer": 1,
+    "explanation": "Both have 6 protons, but carbon-12 has 6 neutrons while carbon-14 has 8 neutrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L014Q4",
+    "question": "Which property is different between two isotopes of the same element?",
+    "options": [
+      "Atomic number",
+      "Valence state",
+      "Physical density",
+      "Chemical bonds"
+    ],
+    "answer": 2,
+    "explanation": "Because isotopes have different masses, physical properties such as density and boiling point can differ slightly.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L014Q5",
+    "question": "What do the isotopes hydrogen-1 (protium) and hydrogen-2 (deuterium) have in common?",
+    "options": [
+      "Equal numbers of neutrons",
+      "Equal atomic mass values",
+      "Zero nuclear particles",
+      "Equal numbers of protons"
+    ],
+    "answer": 3,
+    "explanation": "All isotopes of hydrogen contain exactly one proton in their nucleus.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L014Q6",
+    "question": "How many neutrons are in a uranium-235 atom if uranium's atomic number is 92?",
+    "options": [
+      "143 neutrons",
+      "92 neutrons",
+      "235 neutrons",
+      "146 neutrons"
+    ],
+    "answer": 0,
+    "explanation": "Neutrons = 235 - 92 = 143 neutrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L014Q7",
+    "question": "Which isotope of hydrogen contains no neutrons in its nucleus?",
+    "options": [
+      "Deuterium",
+      "Protium",
+      "Tritium",
+      "Helium"
+    ],
+    "answer": 1,
+    "explanation": "Protium (^1H) consists of a single proton and zero neutrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L014Q8",
+    "question": "Why does the atomic mass on the periodic table usually appear as a decimal?",
+    "options": [
+      "Electrons add fractional mass to atoms",
+      "Protons lose mass during nuclear binding",
+      "It is a weighted average of all isotopes",
+      "Measurement devices have roundoff errors"
+    ],
+    "answer": 2,
+    "explanation": "Periodic table atomic weights reflect the natural abundance-weighted average of an element's isotopes.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L014Q9",
+    "question": "If chlorine-35 accounts for 75% and chlorine-37 for 25%, what is chlorine's approximate atomic mass?",
+    "options": [
+      "35.5 amu",
+      "36.0 amu",
+      "37.0 amu",
+      "34.5 amu"
+    ],
+    "answer": 0,
+    "explanation": "(0.75 * 35) + (0.25 * 37) = 26.25 + 9.25 = 35.5 amu.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L014Q10",
+    "question": "What is an unstable isotope that spontaneously emits radiation called?",
+    "options": [
+      "An isobar",
+      "An allotope",
+      "An isomer",
+      "A radioisotope"
+    ],
+    "answer": 3,
+    "explanation": "Radioisotopes have unstable nuclei that decay over time by releasing ionizing radiation.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  }
+]

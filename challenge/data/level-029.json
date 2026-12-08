@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L029Q1",
+    "question": "What is the first ionization energy of an atom?",
+    "options": [
+      "Energy released when an atom gains an electron",
+      "Energy required to remove the outermost electron",
+      "Energy needed to break all atomic nuclear bonds",
+      "Energy absorbed when an atom condenses to solid"
+    ],
+    "answer": 1,
+    "explanation": "First ionization energy is the minimum energy required to remove the most loosely held valence electron from a gaseous atom.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L029Q2",
+    "question": "What is the general trend in first ionization energy across a period from left to right?",
+    "options": [
+      "Ionization energy decreases steadily",
+      "Ionization energy remains identical",
+      "Ionization energy increases generally",
+      "Ionization energy drops to zero level"
+    ],
+    "answer": 2,
+    "explanation": "Increasing effective nuclear charge binds valence electrons more tightly, requiring more energy to remove them.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L029Q3",
+    "question": "Why does first ionization energy decrease when descending a group?",
+    "options": [
+      "Nuclear charge decreases down a group",
+      "Inner shells pull electrons in closer",
+      "Neutron counts repel incoming photons",
+      "Outer electrons are shielded farther out"
+    ],
+    "answer": 3,
+    "explanation": "Additional electron shells increase shielding and distance from the nucleus, weakening the electrostatic attraction.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L029Q4",
+    "question": "Which element on the periodic table has the highest first ionization energy?",
+    "options": [
+      "Helium",
+      "Fluorine",
+      "Hydrogen",
+      "Francium"
+    ],
+    "answer": 0,
+    "explanation": "Helium has a 1s full shell held very close to its nucleus by 2 protons without any inner shielding.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L029Q5",
+    "question": "Why does boron have a slightly lower first ionization energy than beryllium, contrary to the general trend?",
+    "options": [
+      "Boron has fewer nuclear protons than beryllium",
+      "Boron's 2p electron is higher in energy than 2s",
+      "Beryllium forms covalent giant molecules easily",
+      "Boron's outer valence shell is completely full"
+    ],
+    "answer": 1,
+    "explanation": "Boron's single 2p electron is shielded by the filled 2s subshell and resides at a higher energy level.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L029Q6",
+    "question": "What happens to the energy required when removing successive electrons (IE1 < IE2 < IE3)?",
+    "options": [
+      "Successive ionization energies decrease",
+      "Successive ionization energies stay equal",
+      "Successive ionization energies increase",
+      "Ionization energy alternates up and down"
+    ],
+    "answer": 2,
+    "explanation": "Each successive electron is pulled from a more positively charged ion with fewer repulsions, demanding greater energy.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L029Q7",
+    "question": "Why does sodium show a massive leap between its first and second ionization energy (IE1 << IE2)?",
+    "options": [
+      "Sodium loses mass during the first ionization",
+      "The second electron is shielded by three shells",
+      "Sodium's nucleus decays after first ionization",
+      "The second electron comes from a full core shell"
+    ],
+    "answer": 3,
+    "explanation": "Removing a second electron disrupts the stable, inner noble-gas neon core (2p6), requiring huge energy.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L029Q8",
+    "question": "What is defined as electron affinity?",
+    "options": [
+      "Energy change when an electron is added to gas",
+      "Energy required to split an atom into nucleons",
+      "Force holding protons together inside nucleus",
+      "Tendency of an atom to attract shared bonding"
+    ],
+    "answer": 0,
+    "explanation": "Electron affinity measures the energy change that occurs when an electron is acquired by an isolated neutral gaseous atom.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L029Q9",
+    "question": "Which group of elements has essentially zero or positive (unfavorable) electron affinities?",
+    "options": [
+      "Halogens",
+      "Alkali metals",
+      "Noble gases",
+      "Chalcogens"
+    ],
+    "answer": 2,
+    "explanation": "Noble gases already have completely filled valence shells; adding another electron requires occupying a new higher shell.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L029Q10",
+    "question": "Which halogen releases the greatest amount of energy when gaining an electron (highest electron affinity)?",
+    "options": [
+      "Fluorine",
+      "Chlorine",
+      "Bromine",
+      "Iodine"
+    ],
+    "answer": 1,
+    "explanation": "Chlorine has the highest electron affinity; fluorine's tiny 2p shell experiences intense electron-electron repulsion.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  }
+]

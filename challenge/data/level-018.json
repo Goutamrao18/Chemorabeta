@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L018Q1",
+    "question": "What are valence electrons?",
+    "options": [
+      "Electrons in the inner nuclear core",
+      "Electrons with positive charge",
+      "Electrons lost to form an anion",
+      "Electrons in the outermost shell"
+    ],
+    "answer": 3,
+    "explanation": "Valence electrons reside in the outermost shell and participate in chemical reactions.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L018Q2",
+    "question": "How many valence electrons does a neutral carbon atom (atomic number 6) have?",
+    "options": [
+      "4 valence electrons",
+      "2 valence electrons",
+      "6 valence electrons",
+      "8 valence electrons"
+    ],
+    "answer": 0,
+    "explanation": "Carbon has the electron configuration 2, 4, so it possesses 4 valence electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L018Q3",
+    "question": "According to the octet rule, how many valence electrons do most main-group atoms need for stability?",
+    "options": [
+      "2 electrons",
+      "8 electrons",
+      "18 electrons",
+      "6 electrons"
+    ],
+    "answer": 1,
+    "explanation": "The octet rule states that atoms are most stable when their outermost shell holds eight valence electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L018Q4",
+    "question": "Why are noble gases like helium and neon chemically inert under standard conditions?",
+    "options": [
+      "Their nuclei have zero nuclear charge",
+      "They completely lack electron shells",
+      "They possess full outer electron shells",
+      "Their valence electrons cannot move"
+    ],
+    "answer": 2,
+    "explanation": "Noble gases have complete valence shells, making them exceptionally stable and unreactive.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L018Q5",
+    "question": "How many valence electrons do alkali metals in Group 1 have?",
+    "options": [
+      "7 valence electrons",
+      "2 valence electrons",
+      "8 valence electrons",
+      "1 valence electron"
+    ],
+    "answer": 3,
+    "explanation": "All Group 1 alkali metals (lithium, sodium, potassium) have 1 valence electron.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L018Q6",
+    "question": "Why do Group 17 halogens react vigorously with Group 1 metals?",
+    "options": [
+      "Halogens need one electron for an octet",
+      "Halogens must lose seven outer electrons",
+      "Halogens transfer protons to the metals",
+      "Halogens share identical nuclear radii"
+    ],
+    "answer": 0,
+    "explanation": "Halogens have 7 valence electrons and readily gain 1 electron from alkali metals to achieve a stable octet.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L018Q7",
+    "question": "How many valence electrons does an oxygen atom (atomic number 8) have?",
+    "options": [
+      "8 valence electrons",
+      "6 valence electrons",
+      "2 valence electrons",
+      "4 valence electrons"
+    ],
+    "answer": 1,
+    "explanation": "With an electron configuration of 2, 6, oxygen has 6 valence electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L018Q8",
+    "question": "Which diagram represents valence electrons as dots arranged around an elemental symbol?",
+    "options": [
+      "Bohr orbital diagram",
+      "Periodic block chart",
+      "Lewis electron dot structure",
+      "Rutherford track schematic"
+    ],
+    "answer": 2,
+    "explanation": "Lewis dot diagrams use dots around the chemical symbol to represent valence electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L018Q9",
+    "question": "What do elements in the same group of the periodic table share?",
+    "options": [
+      "The same number of valence electrons",
+      "The same total number of electrons",
+      "The same mass number and neutrons",
+      "The same number of nuclear protons"
+    ],
+    "answer": 0,
+    "explanation": "Elements within the same periodic group have identical valence electron counts, giving them similar chemical properties.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L018Q10",
+    "question": "How many valence electrons does a neutral nitrogen atom (atomic number 7) possess?",
+    "options": [
+      "2 valence electrons",
+      "7 valence electrons",
+      "3 valence electrons",
+      "5 valence electrons"
+    ],
+    "answer": 3,
+    "explanation": "Nitrogen has 7 electrons arranged as 2, 5, giving it 5 valence electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  }
+]

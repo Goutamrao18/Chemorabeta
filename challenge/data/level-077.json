@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L077Q1",
+    "question": "Which laboratory test confirms the presence of hydrogen gas (H2)?",
+    "options": [
+      "It turns damp red litmus paper to deep blue instantaneously",
+      "It burns with a squeaky pop when tested with a lighted splint",
+      "It relights a glowing wooden splint placed in the tube",
+      "It turns acidified potassium dichromate from orange to green"
+    ],
+    "answer": 1,
+    "explanation": "Hydrogen gas mixes with atmospheric oxygen to burn with a distinctive 'squeaky pop' when exposed to a burning wooden splint.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L077Q2",
+    "question": "What observation confirms the presence of oxygen gas (O2)?",
+    "options": [
+      "It extinguishes a lighted splint with a distinct popping sound",
+      "It turns moist universal indicator paper bright red",
+      "It relights a glowing wooden splint inserted into the gas",
+      "It produces dense white fumes with concentrated ammonia"
+    ],
+    "answer": 2,
+    "explanation": "Oxygen supports combustion; inserting a glowing wooden splint into oxygen gas causes it to burst back into flame (relight).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L077Q3",
+    "question": "What visual effect confirms chlorine gas (Cl2) using damp indicator paper?",
+    "options": [
+      "Damp red litmus turns blue then bleaches permanently white",
+      "Damp universal indicator turns permanently green",
+      "Damp starch-iodide paper remains snow white",
+      "Damp blue litmus turns red then rapidly bleaches white"
+    ],
+    "answer": 3,
+    "explanation": "Chlorine dissolves in water forming acidic HCl and bleaching HClO; it turns damp blue litmus red before rapidly bleaching it white.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L077Q4",
+    "question": "Which alkaline laboratory gas turns damp red litmus paper blue?",
+    "options": [
+      "Ammonia gas (NH3)",
+      "Carbon dioxide gas (CO2)",
+      "Sulfur dioxide gas (SO2)",
+      "Nitrogen dioxide gas (NO2)"
+    ],
+    "answer": 0,
+    "explanation": "Ammonia is the only common alkaline gas; it dissolves in moisture on red litmus paper to form OH- ions, turning it blue.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L077Q5",
+    "question": "What visual confirmation occurs when ammonia gas encounters vapours of concentrated hydrochloric acid?",
+    "options": [
+      "A pale lilac flame appears spontaneously",
+      "Dense white smoke of ammonium chloride forms",
+      "A dark brown oily liquid condenses on the walls",
+      "Vigorous effervescence produces nitrogen bubbles"
+    ],
+    "answer": 1,
+    "explanation": "Gaseous ammonia reacts with hydrogen chloride vapour to form fine solid particles of ammonium chloride: NH3(g) + HCl(g) → NH4Cl(s).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L077Q6",
+    "question": "What physical appearance and smell identify nitrogen dioxide (NO2) gas?",
+    "options": [
+      "A colourless gas with a sweet floral aroma",
+      "A pale yellow gas with a faint rotten egg smell",
+      "A pungent reddish-brown toxic gas with a choking odour",
+      "A brilliant green odorless gas under standard conditions"
+    ],
+    "answer": 2,
+    "explanation": "Nitrogen dioxide is a toxic, choking reddish-brown gas formed during reactions with concentrated nitric acid.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L077Q7",
+    "question": "Which gas with a characteristic rotten-egg smell turns damp lead(II) acetate paper black?",
+    "options": [
+      "Methane gas (CH4)",
+      "Carbon monoxide (CO)",
+      "Sulfur dioxide gas (SO2)",
+      "Hydrogen sulfide (H2S)"
+    ],
+    "answer": 3,
+    "explanation": "Hydrogen sulfide (H2S) has a foul rotten-egg odour and reacts with lead(II) ions to form a black precipitate of lead(II) sulfide (PbS).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L077Q8",
+    "question": "How can oxygen gas be collected over water in an inverted gas jar?",
+    "options": [
+      "Because oxygen is only sparingly soluble in cold water",
+      "Because oxygen has a much lower molar mass than water vapour",
+      "Because oxygen reacts chemically with water to form a barrier",
+      "Because liquid water dissolves oxygen solely under high pressure"
+    ],
+    "answer": 0,
+    "explanation": "Oxygen has very low solubility in water, making downward displacement of water an effective collection method.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L077Q9",
+    "question": "Why cannot ammonia gas be collected over water using downward displacement?",
+    "options": [
+      "Ammonia reacts violently with water to evolve hydrogen gas",
+      "Ammonia is extremely soluble in water due to hydrogen bonding",
+      "Ammonia has a greater density than water and sinks to the bottom",
+      "Ammonia solidifies immediately upon contacting liquid water"
+    ],
+    "answer": 1,
+    "explanation": "Ammonia forms extensive hydrogen bonds with water, dissolving up to 700 volumes in 1 volume of water; it must be collected by upward delivery.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L077Q10",
+    "question": "Which drying agent is appropriate for drying moist ammonia gas?",
+    "options": [
+      "Concentrated sulfuric acid (H2SO4)",
+      "Anhydrous phosphorus(V) oxide (P4O10)",
+      "Quicklime (calcium oxide, CaO)",
+      "Fused calcium chloride pellets (CaCl2)"
+    ],
+    "answer": 2,
+    "explanation": "Being basic, ammonia reacts with acidic drying agents (H2SO4, P4O10) and forms a complex with CaCl2; basic CaO (quicklime) dries it safely.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  }
+]

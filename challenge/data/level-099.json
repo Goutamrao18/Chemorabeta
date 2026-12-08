@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L099Q1",
+    "question": "How is percentage atom economy calculated for a chemical manufacturing process?",
+    "options": [
+      "(Actual yield / Theoretical yield) × 100%",
+      "(Molar mass of desired product / Molar mass of all reactants) × 100%",
+      "(Mass of organic solvent / Total reaction mass) × 100%",
+      "(Energy consumed in reaction / Theoretical enthalpy) × 100%"
+    ],
+    "answer": 1,
+    "explanation": "Atom economy measures reaction efficiency: (molecular weight of desired product / sum of molecular weights of all reactants in stoichiometry) × 100%.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L099Q2",
+    "question": "What is the primary difference between high chemical yield and high atom economy?",
+    "options": [
+      "Yield measures reactant mass; atom economy measures price",
+      "High yield requires catalysts; atom economy requires heat",
+      "High yield can still produce vast stoichiometric waste byproducts",
+      "Atom economy only applies to biological fermentation processes"
+    ],
+    "answer": 2,
+    "explanation": "A reaction can achieve 100% yield while having low atom economy if large stoichiometric waste byproducts (e.g., salts) are generated.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L099Q3",
+    "question": "Why do chlorofluorocarbons (CFCs) cause catalytic destruction of the stratospheric ozone layer?",
+    "options": [
+      "CFCs dissolve directly in stratospheric clouds to form acid rain",
+      "CFCs absorb infrared radiation, warming the lower troposphere",
+      "CFC molecules oxidize nitrogen gas into toxic nitric oxide",
+      "UV light releases chlorine radicals that catalytically break down O3"
+    ],
+    "answer": 3,
+    "explanation": "Photodissociation produces chlorine radicals (Cl•), which destroy ozone via a catalytic cycle (Cl• + O3 → ClO• + O2; ClO• + O → Cl• + O2).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L099Q4",
+    "question": "Which greenhouse gas has a Global Warming Potential (GWP) roughly 28 times greater than CO2 over 100 years?",
+    "options": [
+      "Methane gas (CH4)",
+      "Water vapour (H2O)",
+      "Argon gas (Ar)",
+      "Oxygen gas (O2)"
+    ],
+    "answer": 0,
+    "explanation": "Methane is a potent greenhouse gas with a 100-year GWP ~28–30 times higher than carbon dioxide due to stronger infrared absorption bands.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L099Q5",
+    "question": "What chemical equilibrium causes ocean acidification when atmospheric carbon dioxide levels rise?",
+    "options": [
+      "CO2 reacts with sodium chloride to produce caustic soda",
+      "Dissolved CO2 forms H2CO3, which dissociates into H+ and lowers pH",
+      "CO2 reacts directly with dissolved oxygen to form ozone",
+      "CO2 precipitates solid calcium carbonate onto the ocean floor"
+    ],
+    "answer": 1,
+    "explanation": "CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3-. The increase in H+ ions lowers ocean pH and consumes carbonate ions (CO3 2-), harming calcifying organisms.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L099Q6",
+    "question": "Which of the following aligns directly with the Twelve Principles of Green Chemistry?",
+    "options": [
+      "Using stoichiometric reagents instead of catalytic processes",
+      "Maximizing consumption of non-renewable petroleum feedstocks",
+      "Designing synthetic methods to generate minimal hazardous waste",
+      "Conducting all chemical reactions in toxic halogenated solvents"
+    ],
+    "answer": 2,
+    "explanation": "Principle 1 of Green Chemistry is waste prevention: designing chemical processes that generate little to no toxic or hazardous waste.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L099Q7",
+    "question": "What pollutant produced during high-temperature engine combustion is removed by catalytic converters?",
+    "options": [
+      "Sulfur trioxide (SO3)",
+      "Water vapour (H2O)",
+      "Chlorofluorocarbons (CFCs)",
+      "Nitrogen oxides (NO and NO2)"
+    ],
+    "answer": 3,
+    "explanation": "Catalytic converters reduce nitrogen oxides (NOx) to harmless nitrogen gas (2 NO → N2 + O2) over platinum/rhodium catalysts.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L099Q8",
+    "question": "What chemical term describes supercritical carbon dioxide (scCO2) when used in industrial decaffeination?",
+    "options": [
+      "A green, non-toxic, recyclable solvent replacement",
+      "A corrosive mineral acid catalyst",
+      "A high-temperature oxidizing combustion fuel",
+      "A non-biodegradable synthetic polymer resin"
+    ],
+    "answer": 0,
+    "explanation": "Supercritical CO2 acts as an environmentally benign, non-toxic, non-flammable green solvent that leaves no toxic residues upon depressurization.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L099Q9",
+    "question": "Why do hydrofluoroalkanes (HFAs) serve as safer inhaler propellants than legacy CFCs?",
+    "options": [
+      "HFAs contain toxic heavy metals that prevent bacterial growth",
+      "HFAs decompose into ozone molecules in the upper atmosphere",
+      "HFAs lack chlorine atoms, preventing catalytic ozone breakdown",
+      "HFAs have zero boiling points and condense into solid salts"
+    ],
+    "answer": 2,
+    "explanation": "Because HFAs contain no chlorine or bromine atoms (only C, H, and F), they have zero Ozone Depletion Potential (ODP).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L099Q10",
+    "question": "What term describes the environmental process where toxic, fat-soluble compounds accumulate up food chains?",
+    "options": [
+      "Eutrophication of waterways",
+      "Thermal ocean stratification",
+      "Atmospheric photochemical smog",
+      "Biomagnification in trophic levels"
+    ],
+    "answer": 3,
+    "explanation": "Biomagnification is the increasing concentration of persistent, fat-soluble toxins (such as mercury or organochlorines) at successive trophic levels.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  }
+]

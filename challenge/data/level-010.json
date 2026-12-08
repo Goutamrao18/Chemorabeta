@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L010Q1",
+    "question": "Which Bunsen burner flame is the hottest and used for heating test tubes?",
+    "options": [
+      "The yellow flame with closed air hole",
+      "A flickering low orange flame",
+      "The roaring blue flame with open air hole",
+      "A smoky flame that leaves soot"
+    ],
+    "answer": 2,
+    "explanation": "Opening the air hole allows complete combustion, producing a hot, non-luminous blue flame.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L010Q2",
+    "question": "Why is the yellow flame on a Bunsen burner called the 'safety flame'?",
+    "options": [
+      "It cannot burn skin even if touched",
+      "It is bright and visible when idle",
+      "It releases pleasant scent into air",
+      "It operates without any gas supply"
+    ],
+    "answer": 1,
+    "explanation": "The yellow flame is luminous and easily seen, reducing the risk of accidental burns when idle.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L010Q3",
+    "question": "What is the proper way to read the liquid level in a glass graduated cylinder?",
+    "options": [
+      "Read at eye level with bottom of meniscus",
+      "Read from top edge where liquid climbs glass",
+      "Average the top and bottom meniscus levels",
+      "Tilt the cylinder to view markings clearly"
+    ],
+    "answer": 0,
+    "explanation": "Liquid volume is read at eye level along the bottom of the curved meniscus to avoid parallax error.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L010Q4",
+    "question": "Which piece of laboratory glassware gives the most precise measurement for titrating a liquid?",
+    "options": [
+      "A wide mouth glass beaker",
+      "A conical Erlenmeyer flask",
+      "A plastic transfer pipette",
+      "A calibrated glass burette"
+    ],
+    "answer": 3,
+    "explanation": "A burette is calibrated with fine graduations for accurate dispensing of variable liquid volumes.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L010Q5",
+    "question": "What does the hazard symbol showing liquid pouring onto a metal bar and hand mean?",
+    "options": [
+      "Flammable substance that ignites easily",
+      "Explosive substance under shock",
+      "Corrosive substance that burns skin and metal",
+      "Radioactive substance emitting rays"
+    ],
+    "answer": 2,
+    "explanation": "The corrosion pictogram warns of severe skin burns, eye damage, and destruction of metals.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L010Q6",
+    "question": "What is the key safety rule when diluting concentrated sulfuric acid with water?",
+    "options": [
+      "Pour water quickly into concentrated acid",
+      "Slowly pour acid into water while stirring",
+      "Heat the water to boiling before adding acid",
+      "Shake both liquids vigorously in a closed jar"
+    ],
+    "answer": 1,
+    "explanation": "Always add acid to water slowly with stirring; adding water to acid causes localized boiling and acid splattering.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L010Q7",
+    "question": "What safety equipment must always be worn over the eyes in a chemistry laboratory?",
+    "options": [
+      "Chemical splash safety goggles",
+      "Standard reading sunglasses",
+      "Magnifying reading spectacles",
+      "A paper dust mask over the eyes"
+    ],
+    "answer": 0,
+    "explanation": "Chemical splash goggles seal around the eyes to protect against hazardous splashes and projectiles.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L010Q8",
+    "question": "If an acid solution accidentally splashes onto your skin, what should you do first?",
+    "options": [
+      "Apply a strong base solution to neutralize it",
+      "Cover the skin with a dry sterile bandage",
+      "Coat the skin with thick petroleum jelly",
+      "Rinse immediately with running cold water"
+    ],
+    "answer": 3,
+    "explanation": "Immediately flush the affected skin with plenty of running cold water for at least 15 minutes.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L010Q9",
+    "question": "What hazard is indicated by a symbol showing an open flame over a circle?",
+    "options": [
+      "Cryogenic liquid at sub-zero temperatures",
+      "Oxidizing agent that intensifies fires",
+      "Biohazard containing infectious bacteria",
+      "Flammable gas stored under high pressure"
+    ],
+    "answer": 1,
+    "explanation": "The flame-over-circle symbol indicates an oxidizer, which releases oxygen and intensifies combustion.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L010Q10",
+    "question": "Why are beakers and conical flasks unsuitable for measuring exact liquid volumes?",
+    "options": [
+      "Their graduation marks are only rough estimates",
+      "Their glass dissolves when exposed to pure water",
+      "Their walls block ambient light from entering",
+      "Their shape causes liquids to evaporate instantly"
+    ],
+    "answer": 0,
+    "explanation": "Graduation markings on beakers and conical flasks are approximate guides with high tolerances (+/- 5%).",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  }
+]

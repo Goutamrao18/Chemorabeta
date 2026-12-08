@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L087Q1",
+    "question": "What fundamental thermodynamic principle is stated by Hess's Law?",
+    "options": [
+      "Reaction rate is independent of the number of reaction stages",
+      "Total enthalpy change is independent of the pathway taken",
+      "Entropy always decreases during exothermic chemical changes",
+      "Free energy change equals zero for all spontaneous processes"
+    ],
+    "answer": 1,
+    "explanation": "Hess's Law states that total enthalpy change for a reaction depends solely on initial and final states, regardless of intermediate reaction pathway.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L087Q2",
+    "question": "How is standard enthalpy of reaction calculated from standard enthalpies of formation (ΔHf°)?",
+    "options": [
+      "ΔH° = Σ ΔHf°(reactants) - Σ ΔHf°(products)",
+      "ΔH° = Σ ΔHf°(reactants) + Σ ΔHf°(products)",
+      "ΔH° = Σ ΔHf°(products) - Σ ΔHf°(reactants)",
+      "ΔH° = Σ ΔHf°(products) · Σ ΔHf°(reactants)"
+    ],
+    "answer": 2,
+    "explanation": "By Hess's law, standard reaction enthalpy equals the sum of formation enthalpies of products minus the sum of formation enthalpies of reactants.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L087Q3",
+    "question": "What energetic process occurs during bond breaking and bond making in a chemical reaction?",
+    "options": [
+      "Bond breaking and bond making both release heat energy",
+      "Bond breaking and bond making both absorb heat energy",
+      "Bond breaking releases energy; bond making absorbs energy",
+      "Bond breaking absorbs energy; bond making releases energy"
+    ],
+    "answer": 3,
+    "explanation": "Breaking chemical bonds requires energy input (endothermic), whereas forming stable new bonds releases energy (exothermic).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L087Q4",
+    "question": "How is reaction enthalpy estimated from mean bond enthalpies?",
+    "options": [
+      "ΔH = Σ (bonds broken) - Σ (bonds formed)",
+      "ΔH = Σ (bonds formed) - Σ (bonds broken)",
+      "ΔH = Σ (bonds broken) + Σ (bonds formed)",
+      "ΔH = Σ (bonds broken) / Σ (bonds formed)"
+    ],
+    "answer": 0,
+    "explanation": "Reaction enthalpy equals the total energy absorbed to break bonds in reactants minus the total energy released when products form.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L087Q5",
+    "question": "Why do reaction enthalpies calculated from mean bond enthalpies often differ slightly from experimental values?",
+    "options": [
+      "Bond enthalpies do not obey the conservation of energy",
+      "Mean bond enthalpies are averaged over various environments",
+      "Bond enthalpy calculations ignore the presence of electrons",
+      "Experimental calorimetry cannot measure temperature changes"
+    ],
+    "answer": 1,
+    "explanation": "Mean bond enthalpies are averages measured over many gaseous compounds; specific chemical environments in individual molecules vary slightly.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L087Q6",
+    "question": "In what physical state must all species be when defining bond dissociation enthalpy?",
+    "options": [
+      "Aqueous solution at 1.0 M state",
+      "Liquid state at boiling pt",
+      "Gaseous state for all species",
+      "Crystalline solid lattice"
+    ],
+    "answer": 2,
+    "explanation": "Bond enthalpy is defined as the energy required to break one mole of covalent bonds in gaseous molecules into gaseous atoms.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L087Q7",
+    "question": "If H2(g) + 0.5 O2(g) → H2O(l) has ΔH = -286 kJ/mol, what is ΔH for decomposing 2 moles of liquid water into gases?",
+    "options": [
+      "- 286 kJ total energy",
+      "- 572 kJ total energy",
+      "+ 286 kJ total energy",
+      "+ 572 kJ total energy"
+    ],
+    "answer": 3,
+    "explanation": "Reversing the reaction changes the sign (+286 kJ/mol); multiplying by 2 for two moles yields 2 × (+286) = +572 kJ.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L087Q8",
+    "question": "What term describes the enthalpy change when 1 mole of an ionic lattice is separated into its constituent gaseous ions?",
+    "options": [
+      "Lattice dissociation enthalpy",
+      "Enthalpy of hydration",
+      "Electron affinity enthalpy",
+      "Standard enthalpy of solution"
+    ],
+    "answer": 0,
+    "explanation": "Lattice dissociation enthalpy is the energy required to completely separate one mole of a solid ionic compound into isolated gaseous ions.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L087Q9",
+    "question": "Which thermodynamic cycle is used to calculate experimental lattice enthalpies using Hess's Law?",
+    "options": [
+      "Carnot thermodynamic cycle",
+      "Born-Haber enthalpy cycle",
+      "Calvin photosynthetic cycle",
+      "Rankine steam power cycle"
+    ],
+    "answer": 1,
+    "explanation": "A Born-Haber cycle applies Hess's law to relate lattice enthalpy to ionization energy, electron affinity, atomization, and formation enthalpies.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L087Q10",
+    "question": "Why is the experimental lattice enthalpy of silver chloride (AgCl) higher than that predicted by the purely ionic model?",
+    "options": [
+      "Silver chloride is completely covalent like methane",
+      "Silver ions undergo nuclear decay in crystal lattices",
+      "Covalent character arising from cation polarization of the anion",
+      "AgCl contains delocalized metallic conduction electrons"
+    ],
+    "answer": 2,
+    "explanation": "Polarization of large chloride anions by polarizing Ag+ cations introduces significant covalent bonding character, strengthening the lattice.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  }
+]

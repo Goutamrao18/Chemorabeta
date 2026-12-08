@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L032Q1",
+    "question": "What electrostatic force holds ions together in an ionic compound?",
+    "options": [
+      "Gravitational attraction between atomic masses",
+      "Coulombic attraction between opposite charges",
+      "Strong nuclear force across electron clouds",
+      "Magnetic dipole alignment between orbitals"
+    ],
+    "answer": 1,
+    "explanation": "Ionic bonds are held together by Coulombic electrostatic attractions between positive cations and negative anions.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L032Q2",
+    "question": "What geometric structure is formed by solid sodium chloride?",
+    "options": [
+      "Isolated pairs of neutral gaseous NaCl molecules",
+      "A flat two-dimensional honeycomb sheet",
+      "A three-dimensional continuous crystal lattice",
+      "Random disordered clusters of atomic nuclei"
+    ],
+    "answer": 2,
+    "explanation": "Ionic solids form rigid, repeating 3D crystal lattices where every ion is surrounded symmetrically by oppositely charged ions.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L032Q3",
+    "question": "In a solid sodium chloride crystal lattice, how many chloride ions coordinate each sodium ion?",
+    "options": [
+      "2 chloride ions",
+      "4 chloride ions",
+      "8 chloride ions",
+      "6 chloride ions"
+    ],
+    "answer": 3,
+    "explanation": "In the face-centered cubic rock salt lattice, each Na+ cation is surrounded octahedrally by 6 Cl- anions.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L032Q4",
+    "question": "What is lattice energy in an ionic crystal?",
+    "options": [
+      "Energy released when gaseous ions form a solid lattice",
+      "Energy required to melt a liquid ionic salt into gas",
+      "Heat absorbed when solid crystals dissolve into water",
+      "Kinetic energy of orbiting electrons in ionic shells"
+    ],
+    "answer": 0,
+    "explanation": "Lattice energy is the energy released when separated gaseous ions assemble into one mole of a solid ionic crystal.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L032Q5",
+    "question": "Which ionic compound would you predict to have the highest lattice energy?",
+    "options": [
+      "NaCl",
+      "MgO",
+      "KBr",
+      "CsI"
+    ],
+    "answer": 1,
+    "explanation": "MgO has divalent ions (+2 and -2) and small ionic radii, producing much stronger Coulombic attraction than monovalent salts.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L032Q6",
+    "question": "Why do ionic compounds typically have high melting and boiling points?",
+    "options": [
+      "They consist of heavy diatomic gas molecules",
+      "Covalent electron pairs require high heat to turn",
+      "Strong electrostatic lattice attractions must be overcome",
+      "Nuclear forces must be cleaved during phase changes"
+    ],
+    "answer": 2,
+    "explanation": "Melting an ionic solid requires overcoming extensive, high-energy electrostatic attractions throughout the 3D lattice.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L032Q7",
+    "question": "What is the empirical formula of the ionic compound formed between calcium (Ca2+) and fluoride (F-)?",
+    "options": [
+      "CaF",
+      "Ca2F",
+      "Ca2F3",
+      "CaF2"
+    ],
+    "answer": 3,
+    "explanation": "Two fluoride anions (-1 each) are required to balance one calcium cation (+2) for electrical neutrality, giving CaF2.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L032Q8",
+    "question": "What is the formula of the ionic compound formed from aluminum (Al3+) and oxygen (O2-)?",
+    "options": [
+      "Al2O3",
+      "AlO",
+      "Al3O2",
+      "AlO2"
+    ],
+    "answer": 0,
+    "explanation": "Cross-multiplying charges gives 2(+3) + 3(-2) = 0, producing the neutral empirical formula Al2O3.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L032Q9",
+    "question": "Why do pure ionic solids not conduct electricity at room temperature?",
+    "options": [
+      "They contain no charged particles whatsoever",
+      "Their valence electrons move too quickly to track",
+      "Their ions are locked rigidly in fixed positions",
+      "Their crystal surfaces repel all voltage sources"
+    ],
+    "answer": 2,
+    "explanation": "Electrical conduction requires mobile charge carriers; in solid lattices, ions are locked in fixed positions.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L032Q10",
+    "question": "According to Coulomb's Law, what factors maximize the force of attraction between two ions?",
+    "options": [
+      "Lower ionic charges and larger ionic distance",
+      "Higher ionic charges and smaller ionic distance",
+      "Equal ionic masses and matching electronegativity",
+      "Greater numbers of total neutrons in the core"
+    ],
+    "answer": 1,
+    "explanation": "Coulomb's Law (F proportional to q1*q2 / r^2) states that force increases with greater charges and smaller interionic distances.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  }
+]

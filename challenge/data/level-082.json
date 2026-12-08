@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L082Q1",
+    "question": "If doubling the concentration of reactant A quadruples the initial rate, what is the reaction order with respect to A?",
+    "options": [
+      "Zero order kinetic step",
+      "First order reaction",
+      "Second order reaction",
+      "Third order reaction"
+    ],
+    "answer": 2,
+    "explanation": "Rate ∝ [A]^n. If rate changes by factor of 4 when [A] doubles (2^n = 4), then n = 2, so the reaction is second order.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L082Q2",
+    "question": "What are the SI units of the rate constant (k) for a first-order reaction?",
+    "options": [
+      "mol · L^-1 · s^-1 units",
+      "L · mol^-1 · s^-1 units",
+      "L^2 · mol^-2 units",
+      "s^-1 (reciprocal seconds)"
+    ],
+    "answer": 3,
+    "explanation": "Rate = k[A]. Units: (mol·L^-1·s^-1) = k(mol·L^-1), which simplifies to k having units of s^-1.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L082Q3",
+    "question": "What are the SI units of the rate constant (k) for a second-order overall reaction?",
+    "options": [
+      "L · mol^-1 · s^-1 units",
+      "mol · L^-1 · s^-1 units",
+      "s^-1 (reciprocal seconds)",
+      "L^2 · mol^-2 · s^-1 units"
+    ],
+    "answer": 0,
+    "explanation": "Rate = k[A]^2. Units: (mol·L^-1·s^-1) = k(mol^2·L^-2), yielding k = L·mol^-1·s^-1.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L082Q4",
+    "question": "Which characteristic feature uniquely identifies a first-order chemical reaction?",
+    "options": [
+      "The reaction rate remains completely constant over time",
+      "The half-life (t1/2) is constant and independent of concentration",
+      "A plot of concentration versus time yields a straight line",
+      "The reaction order must match the stoichiometric equation sum"
+    ],
+    "answer": 1,
+    "explanation": "For first-order kinetics, t1/2 = ln(2)/k, which is completely independent of initial reactant concentration.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L082Q5",
+    "question": "For a zero-order reaction with respect to reactant B, how does changing [B] affect the rate?",
+    "options": [
+      "Doubling [B] doubles rate",
+      "Doubling [B] quadruples rate",
+      "Rate is unaffected by [B]",
+      "Rate drops inversely with [B]"
+    ],
+    "answer": 2,
+    "explanation": "Because [B]^0 = 1, the reaction rate is completely independent of the concentration of B as long as some B remains.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L082Q6",
+    "question": "How can the reaction order with respect to each reactant be determined accurately?",
+    "options": [
+      "Directly from the stoichiometric coefficients of balanced equation",
+      "By measuring the enthalpy change (ΔH) of the reaction mixture",
+      "By calculating the molecular weights of all reactant species",
+      "Solely through controlled laboratory kinetic experiments"
+    ],
+    "answer": 3,
+    "explanation": "Reaction orders reflect the microscopic mechanism and can never be deduced from the stoichiometric equation; they must be measured experimentally.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L082Q7",
+    "question": "What plot of first-order kinetic data produces a straight line with slope equal to -k?",
+    "options": [
+      "Natural logarithm of concentration ln[A] versus time (t)",
+      "Reciprocal concentration 1/[A] versus reaction time (t)",
+      "Direct reactant concentration [A] versus reaction time (t)",
+      "Square root of concentration [A]^0.5 versus reaction time (t)"
+    ],
+    "answer": 0,
+    "explanation": "Integrated first-order rate law is ln[A] = -kt + ln[A]0, yielding a straight line with slope -k and intercept ln[A]0.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L082Q8",
+    "question": "What plot of second-order kinetic data produces a straight line with slope equal to +k?",
+    "options": [
+      "ln[A] versus reaction time (t)",
+      "1/[A] versus reaction time (t)",
+      "[A] versus reaction time (t)",
+      "[A]^2 versus reaction time (t)"
+    ],
+    "answer": 1,
+    "explanation": "Integrated second-order rate law is 1/[A] = kt + 1/[A]0, which gives a straight line with positive gradient +k.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L082Q9",
+    "question": "If a first-order reaction has a rate constant k = 0.0693 min^-1, what is its half-life?",
+    "options": [
+      "1.00 minute half-life",
+      "5.00 minutes half-life",
+      "10.0 minutes half-life",
+      "20.0 minutes half-life"
+    ],
+    "answer": 2,
+    "explanation": "Half-life t1/2 = ln(2)/k = 0.693 / 0.0693 min^-1 = 10.0 minutes.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L082Q10",
+    "question": "How does the numerical value of the rate constant (k) change when temperature increases?",
+    "options": [
+      "It decreases exponentially according to Graham's diffusion law",
+      "It remains strictly unchanged because k is a universal constant",
+      "It oscillates periodically with changes in reaction enthalpy",
+      "It increases according to the Arrhenius equation: k = A e^(-Ea/RT)"
+    ],
+    "answer": 3,
+    "explanation": "The rate constant k increases with temperature as described by the Arrhenius equation due to an increased fraction of collisions exceeding Ea.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  }
+]

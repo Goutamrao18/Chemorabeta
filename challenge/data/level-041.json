@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L041Q1",
+    "question": "What is the SI base unit used to measure the amount of substance in chemistry?",
+    "options": [
+      "The mole (mol)",
+      "The gram (g)",
+      "The liter (L)",
+      "The Dalton (Da)"
+    ],
+    "answer": 0,
+    "explanation": "The mole is the International System of Units (SI) base unit for measuring amount of chemical substance.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L041Q2",
+    "question": "What is the approximate numerical value of Avogadro's constant (NA)?",
+    "options": [
+      "3.00 * 10^8 particles per mole",
+      "6.022 * 10^23 particles per mole",
+      "1.602 * 10^-19 particles per mole",
+      "9.81 * 10^2 particles per mole"
+    ],
+    "answer": 1,
+    "explanation": "Avogadro's number (6.022 * 10^23 mol-1) is the number of constituent entities in exactly one mole.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L041Q3",
+    "question": "What reference isotope defines the standard mass of one mole of substance?",
+    "options": [
+      "Hydrogen-1",
+      "Oxygen-16",
+      "Carbon-12",
+      "Uranium-238"
+    ],
+    "answer": 2,
+    "explanation": "One mole is historically defined as the number of atoms contained in exactly 12 grams of pure carbon-12.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L041Q4",
+    "question": "How many atoms are in one mole of pure elemental helium gas?",
+    "options": [
+      "1.204 * 10^24 atoms",
+      "3.011 * 10^23 atoms",
+      "12.00 atoms",
+      "6.022 * 10^23 atoms"
+    ],
+    "answer": 3,
+    "explanation": "Because helium is a monatomic gas, one mole contains exactly Avogadro's number of helium atoms.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L041Q5",
+    "question": "Why do chemists use the mole rather than counting individual atoms directly?",
+    "options": [
+      "Atoms are far too small and numerous to count",
+      "Individual atoms have zero measurable mass",
+      "The mole changes depending on reaction temp",
+      "Atoms merge into single continuous fluids"
+    ],
+    "answer": 0,
+    "explanation": "Atoms are so infinitesimally small that counting in mole units bridges macroscopic masses with microscopic atoms.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L041Q6",
+    "question": "How many water molecules (H2O) are present in 2.0 moles of pure water?",
+    "options": [
+      "6.022 * 10^23 molecules",
+      "1.204 * 10^24 molecules",
+      "3.011 * 10^23 molecules",
+      "1.806 * 10^24 molecules"
+    ],
+    "answer": 1,
+    "explanation": "2.0 moles * 6.022 * 10^23 molecules/mol = 1.204 * 10^24 molecules.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L041Q7",
+    "question": "Which of the following contains the greatest total number of atoms?",
+    "options": [
+      "1 mole of He gas",
+      "1 mole of O2 gas",
+      "1 mole of CH4 gas",
+      "1 mole of H2O gas"
+    ],
+    "answer": 2,
+    "explanation": "One mole of CH4 contains 5 moles of atoms (1 carbon + 4 hydrogens), or 3.011 * 10^24 total atoms.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L041Q8",
+    "question": "What is the mass of one mole of pure carbon-12 atoms?",
+    "options": [
+      "1.000 gram",
+      "6.022 grams",
+      "24.00 grams",
+      "12.00 grams"
+    ],
+    "answer": 3,
+    "explanation": "By definition, one mole of carbon-12 has a mass of exactly 12.00 grams.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L041Q9",
+    "question": "What is the term for the mass of one mole of any chemical substance?",
+    "options": [
+      "Molar mass",
+      "Atomic ratio",
+      "Formula index",
+      "Density weight"
+    ],
+    "answer": 0,
+    "explanation": "Molar mass is the mass in grams per mole of a given substance.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L041Q10",
+    "question": "How many formula units are present in 0.50 moles of solid sodium chloride (NaCl)?",
+    "options": [
+      "6.022 * 10^23 formula units",
+      "3.011 * 10^23 formula units",
+      "1.204 * 10^24 formula units",
+      "5.844 * 10^22 formula units"
+    ],
+    "answer": 1,
+    "explanation": "0.50 mol * 6.022 * 10^23 units/mol = 3.011 * 10^23 formula units.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  }
+]

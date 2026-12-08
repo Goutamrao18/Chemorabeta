@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L084Q1",
+    "question": "What defines a system at dynamic chemical equilibrium?",
+    "options": [
+      "The concentrations of reactants and products are strictly equal",
+      "Forward and reverse rates are equal, concentrations constant",
+      "All chemical reaction activity has completely ceased at atomic level",
+      "The reaction has reached one hundred percent completion to products"
+    ],
+    "answer": 1,
+    "explanation": "Dynamic equilibrium means both forward and backward reactions continue at identical rates, resulting in macroscopic concentrations remaining constant.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L084Q2",
+    "question": "According to Le Chatelier's principle, how does an exothermic equilibrium system respond to heating?",
+    "options": [
+      "It shifts toward products to produce more thermal energy",
+      "The equilibrium constant increases exponentially with heat",
+      "The concentrations of both reactants and products increase",
+      "It shifts toward reactants in the endothermic direction"
+    ],
+    "answer": 3,
+    "explanation": "Heating adds thermal energy; Le Chatelier's principle states the system shifts in the endothermic direction (reverse) to absorb added heat.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L084Q3",
+    "question": "For the gas equilibrium N2(g) + 3 H2(g) ⇌ 2 NH3(g), how does increasing overall pressure shift equilibrium?",
+    "options": [
+      "It shifts right toward fewer gas moles (2 vs 4 moles)",
+      "It shifts left toward greater gas moles (4 vs 2 moles)",
+      "It has zero effect because all species are in the gas phase",
+      "It causes complete irreversible decomposition into elements"
+    ],
+    "answer": 0,
+    "explanation": "Increasing pressure favors the side with fewer moles of gas (2 moles of NH3 vs 4 moles of reactants), shifting the equilibrium to the right.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L084Q4",
+    "question": "What effect does adding a catalyst have on the position of chemical equilibrium?",
+    "options": [
+      "It shifts equilibrium toward the side with higher entropy",
+      "It has no effect on equilibrium position; it accelerates both rates",
+      "It increases the numerical value of the equilibrium constant",
+      "It decreases product yield by destroying intermediate states"
+    ],
+    "answer": 1,
+    "explanation": "A catalyst lowers activation energy equally for both forward and reverse reactions, increasing rate of approach without altering equilibrium yield.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L084Q5",
+    "question": "For the system H2(g) + I2(g) ⇌ 2 HI(g), how does reducing container volume at constant temperature affect equilibrium?",
+    "options": [
+      "Shifts left toward reactants",
+      "Shifts right toward products",
+      "Has no effect on equilibrium",
+      "Causes iodine condensation"
+    ],
+    "answer": 2,
+    "explanation": "Both sides have exactly 2 moles of gas (1 + 1 = 2); changing pressure/volume has no effect on the equilibrium position.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L084Q6",
+    "question": "What happens when an inert gas (e.g., argon) is added to a gaseous equilibrium at constant volume?",
+    "options": [
+      "Equilibrium shifts to the side with fewer moles of gas",
+      "Equilibrium shifts to the side with greater moles of gas",
+      "The reaction stops entirely due to collision quenching",
+      "Equilibrium position is unchanged as partial pressures stay constant"
+    ],
+    "answer": 3,
+    "explanation": "At constant volume, adding an inert gas raises total pressure but leaves reactant/product partial pressures unchanged, so equilibrium does not shift.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L084Q7",
+    "question": "For an endothermic reaction (ΔH > 0), how does increasing the temperature affect the equilibrium constant Kc?",
+    "options": [
+      "Kc increases, favoring product formation at equilibrium",
+      "Kc decreases, favoring reactant formation at equilibrium",
+      "Kc remains strictly constant at all applied temperatures",
+      "Kc drops to zero as all chemical reactions cease"
+    ],
+    "answer": 0,
+    "explanation": "For endothermic reactions, increasing temperature shifts equilibrium to the right, increasing product concentrations and raising Kc.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L084Q8",
+    "question": "In the brown/colourless equilibrium 2 NO2(g) [brown] ⇌ N2O4(g) [colourless] (ΔH < 0), what does cooling produce?",
+    "options": [
+      "A darker brown colour due to NO2 production in gas",
+      "A paler colour due to shift toward colourless N2O4",
+      "Dense black carbon soot deposited on the walls",
+      "No change in colour or molecular composition"
+    ],
+    "answer": 1,
+    "explanation": "The forward reaction is exothermic; cooling shifts equilibrium in the forward exothermic direction, forming more colourless N2O4.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L084Q9",
+    "question": "What happens if a product is continuously removed from an industrial equilibrium reactor?",
+    "options": [
+      "The catalyst becomes permanently deactivated",
+      "The reaction reaches a frozen deadlock state",
+      "Equilibrium continually shifts right, boosting conversion",
+      "The activation energy barrier increases markedly"
+    ],
+    "answer": 2,
+    "explanation": "Continuous removal of product prevents the reverse reaction from matching forward rate, driving continuous conversion of reactants.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L084Q10",
+    "question": "Why is a compromised moderate temperature (450 °C) used industrially in the exothermic Haber process?",
+    "options": [
+      "Higher temperatures cause the steel reactor vessel to melt",
+      "Lower temperatures make the iron catalyst completely insoluble",
+      "Higher temperatures reverse the polarity of the ammonia bonds",
+      "Low temp favors yield, but higher temp gives acceptable rate"
+    ],
+    "answer": 3,
+    "explanation": "Low temperature favors high equilibrium yield (exothermic), but reaction rate would be prohibitively slow; 400–450 °C balances yield and rate.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  }
+]

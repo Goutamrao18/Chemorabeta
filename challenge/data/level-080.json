@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L080Q1",
+    "question": "What laboratory procedure ensures that a hydrated salt crystal has lost all its water of crystallization?",
+    "options": [
+      "Heating to constant mass with repeated cooling and weighing",
+      "Heating until the crystals visibly melt into a clear liquid pool",
+      "Weighing the hot crucible directly on an electronic balance",
+      "Adding excess water and observing whether effervescence occurs"
+    ],
+    "answer": 0,
+    "explanation": "Heating to constant mass (repeating heating, desiccator cooling, and weighing until consecutive masses agree within 0.002 g) ensures complete dryness.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L080Q2",
+    "question": "Why must a hot crucible never be weighed directly on a high-precision analytical balance?",
+    "options": [
+      "Hot porcelain reacts with atmospheric nitrogen to form nitride",
+      "Convection currents create buoyant forces, understating mass",
+      "The crucible permanently demagnetizes internal balance components",
+      "Heat causes the electronic display screen to malfunction instantly"
+    ],
+    "answer": 1,
+    "explanation": "Hot objects heat surrounding air, creating upward convection currents and buoyancy that cause the balance to register a fluctuating, lower mass.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L080Q3",
+    "question": "Which type of error consistently shifts all experimental measurements in one direction?",
+    "options": [
+      "Random reading fluctuation error",
+      "Human reaction timing error",
+      "Systematic instrumental error",
+      "Uncontrollable ambient error"
+    ],
+    "answer": 2,
+    "explanation": "Systematic errors (such as an unzeroed balance or poorly calibrated glassware) cause all readings to deviate consistently in the same direction.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L080Q4",
+    "question": "How can experimental random errors be minimized during quantitative laboratory work?",
+    "options": [
+      "By recalibrating the balance against a single heavier standard",
+      "By replacing all glassware with metal volumetric containers",
+      "By discarding readings that deviate from theoretical values",
+      "By taking multiple repeat measurements and calculating the mean"
+    ],
+    "answer": 3,
+    "explanation": "Random errors fluctuate unpredictably in either direction; taking multiple repeats and averaging reduces their impact on the final result.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L080Q5",
+    "question": "A balance has an uncertainty of ± 0.01 g. What is the percentage uncertainty in measuring a 2.00 g sample?",
+    "options": [
+      "0.50% uncertainty",
+      "1.00% uncertainty",
+      "0.05% uncertainty",
+      "2.00% uncertainty"
+    ],
+    "answer": 0,
+    "explanation": "Percentage uncertainty = (0.01 g / 2.00 g) × 100% = 0.50%.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L080Q6",
+    "question": "If a burette reading has an uncertainty of ± 0.05 cm³ per reading, what is the total uncertainty for a titre (initial and final reading)?",
+    "options": [
+      "± 0.05 cm³ uncertainty",
+      "± 0.10 cm³ uncertainty",
+      "± 0.025 cm³ uncertainty",
+      "± 0.20 cm³ uncertainty"
+    ],
+    "answer": 1,
+    "explanation": "A titre requires two readings (initial and final); absolute uncertainties add together: 0.05 + 0.05 = ± 0.10 cm³.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L080Q7",
+    "question": "Which action reduces the percentage uncertainty in a titration experiment?",
+    "options": [
+      "Using a smaller analyte volume so that the titration finishes faster",
+      "Adding several drops of indicator solution beyond the recipe",
+      "Using a more dilute titrant so that a larger titre volume is required",
+      "Reading the burette from above horizontal eye level"
+    ],
+    "answer": 2,
+    "explanation": "A larger titre volume means the fixed absolute burette uncertainty (± 0.10 cm³) constitutes a smaller percentage of the total measured volume.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L080Q8",
+    "question": "In gravimetric analysis, why is an ashless filter paper used when incinerating a precipitate in a crucible?",
+    "options": [
+      "It burns at a much lower temperature than normal paper",
+      "It acts as a chemical reducing agent for metal oxide precipitates",
+      "It prevents flammable gases from accumulating inside the crucible",
+      "It leaves negligible residual ash, eliminating mass error"
+    ],
+    "answer": 3,
+    "explanation": "Ashless filter paper burns away almost completely (residual ash < 0.0001 g), leaving no significant weight to alter the precipitate mass.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L080Q9",
+    "question": "How many significant figures should be quoted for a calculated molarity derived from 0.0250 mol and 0.2000 L?",
+    "options": [
+      "Three significant figures",
+      "Four distinct figures count",
+      "Two significant figures",
+      "Five significant figures"
+    ],
+    "answer": 0,
+    "explanation": "When dividing, the result takes the least number of significant figures: 0.0250 has 3 sig figs, so the answer must be quoted to 3 sig figs.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L080Q10",
+    "question": "What distinction separates the accuracy of a measurement from its precision?",
+    "options": [
+      "Accuracy is repeat reproducibility; precision is proximity to truth",
+      "Accuracy is closeness to true value; precision is repeat agreement",
+      "Precision is measured in volume; accuracy is measured in mass",
+      "Accuracy depends on the observer; precision on ambient pressure"
+    ],
+    "answer": 1,
+    "explanation": "Accuracy measures how close a result is to the accepted true value; precision measures how close repeated measurements are to one another.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  }
+]

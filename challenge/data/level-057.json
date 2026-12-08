@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L057Q1",
+    "question": "What products are formed in a classic Arrhenius neutralization reaction between an acid and a base?",
+    "options": [
+      "An element and hydrogen gas",
+      "A precipitate and oxygen gas",
+      "A salt and water",
+      "An oxide and carbon dioxide"
+    ],
+    "answer": 2,
+    "explanation": "The general neutralization equation is: Acid + Base -> Salt + Water.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L057Q2",
+    "question": "What is the net ionic equation for the reaction between strong acid HCl and strong base NaOH?",
+    "options": [
+      "Na+ + Cl- -> NaCl",
+      "HCl + NaOH -> NaCl + H2O",
+      "Na+ + OH- -> NaOH",
+      "H+ + OH- -> H2O"
+    ],
+    "answer": 3,
+    "explanation": "Spectator ions (Na+ and Cl-) cancel, leaving the net ionic neutralization: H+ + OH- -> H2O.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L057Q3",
+    "question": "What is the thermal character of an acid-base neutralization reaction?",
+    "options": [
+      "Exothermic (releases heat)",
+      "Endothermic (absorbs heat)",
+      "Isothermal (zero heat flow)",
+      "Adiabatic (pressure drop)"
+    ],
+    "answer": 0,
+    "explanation": "Neutralization is exothermic, releasing approximately -57.3 kJ/mol of enthalpy as water forms.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L057Q4",
+    "question": "What is the equivalence point in an acid-base titration?",
+    "options": [
+      "When the indicator turns completely pink",
+      "When stoichiometric amounts of acid and base react",
+      "When all liquid solvent has been vaporized",
+      "When the solution reaches maximum density"
+    ],
+    "answer": 1,
+    "explanation": "The equivalence point is reached when exactly enough titrant base has been added to neutralize all acid moles present.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L057Q5",
+    "question": "What salt is produced by the neutralization of sulfuric acid (H2SO4) with potassium hydroxide (KOH)?",
+    "options": [
+      "Potassium sulfite (K2SO3)",
+      "Potassium sulfide (K2S)",
+      "Potassium sulfate (K2SO4)",
+      "Potassium chloride (KCl)"
+    ],
+    "answer": 2,
+    "explanation": "H2SO4 + 2KOH -> K2SO4 + 2H2O produces potassium sulfate.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L057Q6",
+    "question": "What salt is formed by the reaction of nitric acid (HNO3) with sodium hydroxide (NaOH)?",
+    "options": [
+      "Sodium nitrite (NaNO2)",
+      "Sodium nitride (Na3N)",
+      "Sodium chloride (NaCl)",
+      "Sodium nitrate (NaNO3)"
+    ],
+    "answer": 3,
+    "explanation": "HNO3 + NaOH -> NaNO3 + H2O produces sodium nitrate.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L057Q7",
+    "question": "What is the pH at the equivalence point of a strong acid - strong base titration at 25 °C?",
+    "options": [
+      "pH 7.0 (neutral)",
+      "pH 1.0 (acidic)",
+      "pH 14.0 (basic)",
+      "pH 4.5 (buffered)"
+    ],
+    "answer": 0,
+    "explanation": "Neither spectator ion (Na+ or Cl-) hydrolyzes in water, resulting in a perfectly neutral pH of 7.0.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L057Q8",
+    "question": "Why is the equivalence point pH of a weak acid - strong base titration greater than 7 (basic)?",
+    "options": [
+      "Excess unreacted base always remains",
+      "The conjugate base hydrolyzes water to form OH-",
+      "The salt precipitate decomposes into metal",
+      "Water molecules absorb protons from air"
+    ],
+    "answer": 1,
+    "explanation": "The conjugate base anion (e.g. CH3COO-) reacts with water (A- + H2O <=> HA + OH-), generating excess OH-.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L057Q9",
+    "question": "What happens when stomach acid (HCl) is neutralized by baking soda (NaHCO3)?",
+    "options": [
+      "Toxic chlorine gas is evolved",
+      "No chemical reaction occurs",
+      "The solution turns into lye",
+      "CO2 gas, water, and NaCl salt form"
+    ],
+    "answer": 3,
+    "explanation": "HCl + NaHCO3 -> NaCl + H2O + CO2 forms salt, water, and effervescent carbon dioxide gas.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L057Q10",
+    "question": "What is a spectator ion in a neutralization reaction?",
+    "options": [
+      "An ion that speeds up reaction rates",
+      "An ion that forms an insoluble solid",
+      "An ion that remains unchanged in solution",
+      "An ion that donates an electron pair"
+    ],
+    "answer": 2,
+    "explanation": "Spectator ions exist as dissolved ions on both sides of the equation and do not participate in bond formation.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  }
+]

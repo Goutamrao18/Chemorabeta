@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L019Q1",
+    "question": "In standard isotopic notation (AX), what does the superscript A represent?",
+    "options": [
+      "The atomic number",
+      "The mass number",
+      "The net charge",
+      "The neutron count"
+    ],
+    "answer": 1,
+    "explanation": "The superscript A represents the mass number, which is the sum of protons and neutrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L019Q2",
+    "question": "In standard isotopic notation (ZX), what does the subscript Z indicate?",
+    "options": [
+      "The total nucleon count",
+      "The neutron quantity",
+      "The atomic number",
+      "The ionic charge"
+    ],
+    "answer": 2,
+    "explanation": "The subscript Z denotes the atomic number, which is the number of protons in the nucleus.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L019Q3",
+    "question": "How many neutrons are in an atom represented by carbon-13 with atomic number 6?",
+    "options": [
+      "13 neutrons",
+      "6 neutrons",
+      "19 neutrons",
+      "7 neutrons"
+    ],
+    "answer": 3,
+    "explanation": "Subtracting atomic number 6 from mass number 13 gives 7 neutrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L019Q4",
+    "question": "How many protons, neutrons, and electrons are in a neutral sodium-23 atom with atomic number 11?",
+    "options": [
+      "11 protons, 12 neutrons, 11 electrons",
+      "11 protons, 23 neutrons, 11 electrons",
+      "12 protons, 11 neutrons, 12 electrons",
+      "23 protons, 12 neutrons, 11 electrons"
+    ],
+    "answer": 0,
+    "explanation": "Z = 11 protons; neutrons = 23 - 11 = 12; neutral atom has 11 electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L019Q5",
+    "question": "What is the nuclear symbol representation for an isotope with 8 protons and 10 neutrons?",
+    "options": [
+      "Oxygen-10",
+      "Oxygen-18",
+      "Neon-18",
+      "Oxygen-8"
+    ],
+    "answer": 1,
+    "explanation": "8 protons defines oxygen (O); mass number A = 8 + 10 = 18, so the isotope is oxygen-18.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L019Q6",
+    "question": "How many electrons does a fluoride ion (F-) contain if fluorine's atomic number is 9?",
+    "options": [
+      "9 electrons",
+      "8 electrons",
+      "10 electrons",
+      "19 electrons"
+    ],
+    "answer": 2,
+    "explanation": "Neutral fluorine has 9 electrons; the -1 charge indicates it has gained 1 electron, totaling 10.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L019Q7",
+    "question": "How many electrons does a calcium ion (Ca2+) possess if calcium's atomic number is 20?",
+    "options": [
+      "22 electrons",
+      "20 electrons",
+      "40 electrons",
+      "18 electrons"
+    ],
+    "answer": 3,
+    "explanation": "Calcium has 20 protons; a +2 charge means it lost 2 electrons, leaving 18 electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L019Q8",
+    "question": "Which pair represents isotopes of the same element?",
+    "options": [
+      "Carbon-12 and Carbon-14",
+      "Carbon-14 and Nitrogen-14",
+      "Oxygen-16 and Nitrogen-14",
+      "Potassium-40 and Calcium-40"
+    ],
+    "answer": 0,
+    "explanation": "Both are carbon atoms with 6 protons, but they have different mass numbers (12 and 14).",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L019Q9",
+    "question": "What does the hyphen notation carbon-14 represent?",
+    "options": [
+      "A carbon atom with 14 protons",
+      "A carbon atom with 14 electrons",
+      "A carbon atom with mass number 14",
+      "A carbon ion with a +14 charge"
+    ],
+    "answer": 2,
+    "explanation": "Hyphen notation lists the element name followed by its mass number.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L019Q10",
+    "question": "In the iron isotope iron-56, what does the number 56 designate?",
+    "options": [
+      "The atomic number",
+      "The total nucleons",
+      "The net charge",
+      "The total electrons"
+    ],
+    "answer": 1,
+    "explanation": "56 is the mass number, which is the total count of nucleons (protons + neutrons) in iron.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  }
+]

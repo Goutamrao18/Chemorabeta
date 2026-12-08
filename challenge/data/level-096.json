@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L096Q1",
+    "question": "What information does the molecular ion peak (M+) provide in mass spectrometry?",
+    "options": [
+      "The number of double bonds in the hydrocarbon backbone",
+      "The exact vibrational stretching frequency of carbonyls",
+      "The position of hydroxyl functional groups on chains",
+      "The nominal or high-resolution relative molecular mass"
+    ],
+    "answer": 3,
+    "explanation": "The molecular ion peak corresponds to the intact molecule minus one electron (M•+), giving the molecular mass of the compound.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L096Q2",
+    "question": "What characteristic isotopic peak pattern in mass spectrometry confirms the presence of one chlorine atom?",
+    "options": [
+      "Two peaks at M and M+2 with an intensity ratio of 3:1",
+      "Two peaks at M and M+2 with an intensity ratio of 1:1",
+      "A single sharp peak with zero fragmentation peaks",
+      "Three equal peaks spaced by two mass units"
+    ],
+    "answer": 0,
+    "explanation": "Chlorine has two stable isotopes: 35Cl (~75%) and 37Cl (~25%), producing twin molecular ion peaks at M and M+2 in a characteristic 3:1 ratio.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L096Q3",
+    "question": "What isotopic pattern in mass spectrometry confirms the presence of one bromine atom?",
+    "options": [
+      "Two peaks at M and M+2 with an intensity ratio of 3:1 exactly",
+      "Two peaks at M and M+2 with approximately equal 1:1 heights",
+      "A triplet of peaks at M, M+1, and M+2 in 1:2:1 ratio",
+      "A cluster of four peaks separated by 4 mass units"
+    ],
+    "answer": 1,
+    "explanation": "Bromine consists of 79Br (~50.7%) and 81Br (~49.3%), yielding twin molecular ion peaks at M and M+2 of virtually equal height (1:1 ratio).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L096Q4",
+    "question": "What characteristic infrared absorption band confirms the presence of a carbonyl group (C=O)?",
+    "options": [
+      "A very broad, rounded peak between 3200 and 3600 cm^-1",
+      "A weak, sharp single absorption peak at 2100 cm^-1",
+      "A strong, sharp absorption peak around 1680 - 1750 cm^-1",
+      "A series of jagged peaks between 600 - 800 cm^-1"
+    ],
+    "answer": 2,
+    "explanation": "The polar C=O double bond produces an intense, sharp absorption band in the region 1680–1750 cm^-1 due to bond stretching.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L096Q5",
+    "question": "How does the O-H absorption band of an alcohol differ from the O-H band of a carboxylic acid in IR spectroscopy?",
+    "options": [
+      "Alcohol O-H is sharp while carboxylic acid O-H is flat",
+      "Alcohol O-H absorbs at 1700 cm^-1 while carboxylic acid at 1200",
+      "Alcohol O-H absorbs solely in ultraviolet spectrum regions",
+      "Carboxylic acid O-H is extremely broad (2500-3300), overlapping C-H"
+    ],
+    "answer": 3,
+    "explanation": "Carboxylic acid O-H forms strong hydrogen-bonded dimers, producing a very broad trough (2500–3300 cm^-1) overlapping the C-H stretches.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L096Q6",
+    "question": "What compound is universally employed as the internal reference standard in 1H and 13C NMR spectroscopy?",
+    "options": [
+      "Tetramethylsilane (TMS, (CH3)4Si) set at δ = 0 ppm",
+      "Deuterium oxide (D2O) set at δ = 7.0 ppm",
+      "Trichloromethane (chloroform) defined at δ = 10.0 ppm",
+      "Pure liquid water set at δ = 4.8 ppm"
+    ],
+    "answer": 0,
+    "explanation": "Tetramethylsilane (TMS) is chemically inert, volatile, gives a single sharp 12-proton peak well upfield of most organic signals, and is defined as 0 ppm.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L096Q7",
+    "question": "According to the (n+1) splitting rule in 1H NMR, what multiplet is observed for a proton with two neighboring equivalent protons?",
+    "options": [
+      "A doublet peak pattern",
+      "A triplet peak pattern",
+      "A quartet peak pattern",
+      "A singlet peak pattern"
+    ],
+    "answer": 1,
+    "explanation": "By the (n+1) rule, two equivalent neighboring protons (n=2) split the signal into a triplet (2 + 1 = 3 peaks) in a 1:2:1 intensity ratio.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L096Q8",
+    "question": "How many 13C NMR resonance signals are observed for the symmetrical molecule propan-2-one (acetone)?",
+    "options": [
+      "One single resonance peak",
+      "Three distinct resonance peaks",
+      "Two distinct resonance peaks",
+      "Four distinct resonance peaks"
+    ],
+    "answer": 2,
+    "explanation": "Acetone has molecular symmetry: the two methyl carbons are chemically equivalent (1 signal), and the carbonyl carbon gives a second signal (2 total).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L096Q9",
+    "question": "What does the integrated peak area beneath a 1H NMR signal represent?",
+    "options": [
+      "The total molar mass of the functional group",
+      "The exact distance between non-bonded carbon atoms",
+      "The electronegativity difference across adjacent bonds",
+      "The relative number of equivalent protons causing that signal"
+    ],
+    "answer": 3,
+    "explanation": "Peak area (integral) is directly proportional to the number of hydrogen atoms (protons) in that specific chemical environment.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L096Q10",
+    "question": "Why is a deuterated solvent like CDCl3 used instead of normal CHCl3 when running 1H NMR spectra?",
+    "options": [
+      "Deuterium (2H) does not resonate at the proton (1H) frequency",
+      "Deuterated solvents dissolve polar compounds much faster",
+      "Deuterium converts organic molecules into free radicals",
+      "CDCl3 permanently shifts all organic signals by 10 ppm"
+    ],
+    "answer": 0,
+    "explanation": "Deuterium (2H) has a nuclear spin of 1 and resonates at a completely different frequency, preventing a massive solvent peak that would obscure sample signals.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  }
+]

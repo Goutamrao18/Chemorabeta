@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L065Q1",
+    "question": "What visual change confirms unsaturation when an alkene is shaken with bromine water?",
+    "options": [
+      "The orange-brown solution rapidly turns colourless",
+      "A dense white precipitate of silver bromide forms",
+      "Vigorous effervescence releases hydrogen gas bubbles",
+      "The solution turns deep purple then dark green"
+    ],
+    "answer": 0,
+    "explanation": "Electrophilic addition of bromine across the C=C double bond consumes molecular bromine, discharging the orange-brown colour.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L065Q2",
+    "question": "What reagent and catalyst convert ethene to ethanol in industrial production?",
+    "options": [
+      "Liquid water with activated charcoal at 20 °C",
+      "Steam with concentrated phosphoric acid catalyst",
+      "Hydrogen gas with platinum catalyst at high pressure",
+      "Aqueous sodium hydroxide under reflux conditions"
+    ],
+    "answer": 1,
+    "explanation": "Direct catalytic hydration of ethene uses steam (H2O) at 300 °C and 60 atm over an H3PO4 catalyst.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L065Q3",
+    "question": "According to Markovnikov's rule, where does the hydrogen atom attach when H-Br adds to propene?",
+    "options": [
+      "To the carbon with fewer hydrogen atoms attached",
+      "Equally to both double-bonded carbons at 50% ratio",
+      "To the double-bonded carbon with more hydrogen atoms",
+      "Exclusively to the terminal methyl carbon atom"
+    ],
+    "answer": 2,
+    "explanation": "Markovnikov's rule predicts that the electrophilic H+ adds to the sp2 carbon holding more hydrogens, forming the more stable secondary carbocation.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L065Q4",
+    "question": "What is the major organic product when propene reacts with hydrogen bromide (HBr)?",
+    "options": [
+      "1-Bromopropane isomer",
+      "1,2-Dibromopropane liquid",
+      "Cyclopropane hydrocarbon",
+      "2-Bromopropane isomer"
+    ],
+    "answer": 3,
+    "explanation": "Addition proceeds via the more stable secondary carbocation intermediate, yielding 2-bromopropane as the major product.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L065Q5",
+    "question": "What industrial process turns liquid vegetable oils into solid fats (margarine)?",
+    "options": [
+      "Catalytic hydrogenation of carbon-carbon double bonds",
+      "Thermal cracking into short-chain fatty acids",
+      "Acid-catalyzed hydrolysis into glycerol and water",
+      "Free radical halogenation under ultraviolet radiation"
+    ],
+    "answer": 0,
+    "explanation": "Hydrogenation adds H2 across alkene double bonds in vegetable oils using a nickel catalyst, raising the melting point to form solid fats.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L065Q6",
+    "question": "What intermediate forms during the addition of bromine (Br2) to an alkene in non-polar solvent?",
+    "options": [
+      "A planar carbanion intermediate",
+      "A cyclic bromonium ion intermediate",
+      "A resonance-stabilized free radical",
+      "An unstable pentavalent carbon species"
+    ],
+    "answer": 1,
+    "explanation": "Electrophilic attack by Br2 forms a bridged cyclic bromonium ion, which is then opened by bromide from the opposite face (anti-addition).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L065Q7",
+    "question": "What product forms when ethene is reacted with cold, dilute alkaline potassium manganate(VII)?",
+    "options": [
+      "Ethanoic acid solution",
+      "Carbon dioxide and water",
+      "Ethane-1,2-diol (glycol)",
+      "Epoxyethane (oxirane)"
+    ],
+    "answer": 2,
+    "explanation": "Cold dilute KMnO4 oxidizes ethene via syn-dihydroxylation to produce the diol ethane-1,2-diol (ethylene glycol).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L065Q8",
+    "question": "Why do alkenes undergo addition reactions readily whereas alkanes do not?",
+    "options": [
+      "Alkenes possess stronger covalent bonds than alkanes",
+      "Alkenes have lower density and disperse faster in solvent",
+      "Alkenes lack hydrogen atoms on their functional carbons",
+      "The pi bond is weaker and has exposed electron density"
+    ],
+    "answer": 3,
+    "explanation": "The sideways-overlap pi bond is weaker than a sigma bond and projects electron density above and below the molecular plane, attracting electrophiles.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L065Q9",
+    "question": "What product forms when ethene reacts with hydrogen gas in the presence of a nickel catalyst at 150 °C?",
+    "options": [
+      "Methane gas mixture",
+      "Ethane gas (alkane)",
+      "Ethyne gas (alkyne)",
+      "Polyethene plastic"
+    ],
+    "answer": 1,
+    "explanation": "Hydrogenation of ethene (C2H4) with H2 over a nickel catalyst saturates the double bond to form ethane (C2H6).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L065Q10",
+    "question": "What type of reaction converts propene (CH3-CH=CH2) into polypropene?",
+    "options": [
+      "Condensation polymerization",
+      "Free radical substitution",
+      "Addition polymerization",
+      "Electrophilic elimination"
+    ],
+    "answer": 2,
+    "explanation": "Alkenes undergo addition polymerization where monomer pi bonds break to link thousands of units into a long saturated polymer chain.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  }
+]

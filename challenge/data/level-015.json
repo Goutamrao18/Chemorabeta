@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L015Q1",
+    "question": "Which scientist proposed that atoms are hard, indivisible spheres?",
+    "options": [
+      "John Dalton",
+      "J.J. Thomson",
+      "Ernest Rutherford",
+      "Niels Bohr"
+    ],
+    "answer": 0,
+    "explanation": "Dalton's 1803 atomic theory modeled atoms as solid, indivisible spheres that combine in whole-number ratios.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L015Q2",
+    "question": "What did J.J. Thomson discover using the cathode ray tube experiment?",
+    "options": [
+      "The atomic nucleus",
+      "The negative electron",
+      "The neutral neutron",
+      "The positive proton"
+    ],
+    "answer": 1,
+    "explanation": "Thomson showed cathode rays consist of negatively charged subatomic particles, now known as electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L015Q3",
+    "question": "How did Thomson's plum pudding model describe the arrangement of an atom?",
+    "options": [
+      "Electrons orbit a dense nucleus",
+      "Protons and neutrons form a core",
+      "Electrons sit in positive sphere",
+      "Atoms are empty space with rings"
+    ],
+    "answer": 2,
+    "explanation": "Thomson visualized negative electrons embedded within a uniform sphere of positive charge.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L015Q4",
+    "question": "What surprising observation occurred during Rutherford's gold foil experiment?",
+    "options": [
+      "All alpha particles were absorbed",
+      "Electrons bounced back directly",
+      "Gold foil shattered into powder",
+      "A few alpha particles deflected"
+    ],
+    "answer": 3,
+    "explanation": "A tiny fraction of alpha particles bounced back at large angles, proving a concentrated positive center existed.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L015Q5",
+    "question": "What major conclusion did Rutherford draw from his gold foil experiment?",
+    "options": [
+      "Atoms are mostly empty space with a dense core",
+      "Electrons are embedded throughout positive mass",
+      "Atoms cannot be broken into smaller constituents",
+      "Electrons move in fixed circular energy levels"
+    ],
+    "answer": 0,
+    "explanation": "Because most particles passed straight through, Rutherford concluded atoms are mostly empty space with a dense nucleus.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L015Q6",
+    "question": "Which atomic model introduced the idea of quantized circular orbits for electrons?",
+    "options": [
+      "The Dalton model",
+      "The Bohr model",
+      "The Thomson model",
+      "The quantum cloud"
+    ],
+    "answer": 1,
+    "explanation": "Niels Bohr proposed that electrons travel in discrete circular orbits corresponding to specific energy levels.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L015Q7",
+    "question": "Who discovered the neutron in 1932 to complete the basic nuclear model?",
+    "options": [
+      "Marie Curie",
+      "Ernest Rutherford",
+      "James Chadwick",
+      "Robert Millikan"
+    ],
+    "answer": 2,
+    "explanation": "James Chadwick proved the existence of the uncharged neutron in the nucleus through radiation experiments.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L015Q8",
+    "question": "What happens when an electron absorbs energy in the Bohr model?",
+    "options": [
+      "It falls into the atomic nucleus",
+      "It transforms into a positive ion",
+      "It stays fixed at ground level",
+      "It jumps to a higher energy orbit"
+    ],
+    "answer": 3,
+    "explanation": "Absorbing a quantum of energy excites an electron to transition to an orbit farther from the nucleus.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L015Q9",
+    "question": "What is emitted when an excited electron drops back to a lower energy level?",
+    "options": [
+      "A photon of light",
+      "A nuclear proton",
+      "A free neutron",
+      "An alpha particle"
+    ],
+    "answer": 0,
+    "explanation": "When an excited electron falls to a lower orbit, it releases the excess energy as a photon of electromagnetic radiation.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L015Q10",
+    "question": "Which scientist performed the oil drop experiment to measure the fundamental charge of an electron?",
+    "options": [
+      "John Dalton",
+      "Robert Millikan",
+      "J.J. Thomson",
+      "Niels Bohr"
+    ],
+    "answer": 1,
+    "explanation": "Robert Millikan determined the charge of a single electron in 1909 through his oil drop experiment.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  }
+]

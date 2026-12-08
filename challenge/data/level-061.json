@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L061Q1",
+    "question": "Which property allows carbon atoms to form vast chains and rings?",
+    "options": [
+      "Catenation via stable covalent bonds",
+      "High electronegativity in polar bonds",
+      "Rapid ionization to form quadrivalent ions",
+      "Large atomic radius with low electron shielding"
+    ],
+    "answer": 0,
+    "explanation": "Catenation is the ability of carbon atoms to form strong, stable covalent bonds with one another.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L061Q2",
+    "question": "What is the general molecular formula for non-cyclic alkanes?",
+    "options": [
+      "CnH2n (same as alkenes)",
+      "CnH2n+2 (fully saturated)",
+      "CnH2n-2 (same as alkynes)",
+      "CnH2n+4 (hyper-saturated)"
+    ],
+    "answer": 1,
+    "explanation": "Acyclic alkanes have the general molecular formula CnH2n+2 because each carbon atom forms four single bonds.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L061Q3",
+    "question": "What orbital hybridization is present in each carbon atom of ethane (C2H6)?",
+    "options": [
+      "sp hybridization with 180° bond angles",
+      "sp2 hybridization with 120° bond angles",
+      "sp3 hybridization with 109.5° angles",
+      "dsp2 hybridization with square planar geometry"
+    ],
+    "answer": 2,
+    "explanation": "Each carbon atom in ethane forms four single sigma bonds using sp3 hybridized atomic orbitals.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L061Q4",
+    "question": "Why are alkanes classified as saturated hydrocarbons?",
+    "options": [
+      "They dissolve completely in aqueous solutions",
+      "They react instantly with electrophilic reagents",
+      "They possess delocalized conjugated electron clouds",
+      "They contain only carbon-carbon single sigma bonds"
+    ],
+    "answer": 3,
+    "explanation": "Alkanes are saturated because every carbon-carbon bond is a single bond containing the maximum number of hydrogen atoms.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L061Q5",
+    "question": "What is the simplest alkyne and what is its common commercial name?",
+    "options": [
+      "Ethyne, commonly known as acetylene",
+      "Ethene, commonly known as ethylene",
+      "Propadiene, commonly called allene",
+      "Propyne, commonly called methylacetylene"
+    ],
+    "answer": 0,
+    "explanation": "Ethyne (C2H2) is the simplest alkyne with a carbon-carbon triple bond, commercially sold as acetylene.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L061Q6",
+    "question": "What type of bonds comprise the carbon-carbon double bond in ethene?",
+    "options": [
+      "Two orthogonal pi bonds without any sigma bond",
+      "One strong sigma bond and one weaker pi bond",
+      "Two identical sigma bonds sharing four electrons",
+      "One ionic bond reinforced by a coordinate covalent bond"
+    ],
+    "answer": 1,
+    "explanation": "A carbon-carbon double bond consists of one head-on sigma (σ) bond and one sideways-overlapping pi (π) bond.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L061Q7",
+    "question": "What distinguishes an aromatic hydrocarbon from an aliphatic hydrocarbon?",
+    "options": [
+      "Aromatic compounds must contain at least ten carbon atoms",
+      "Aromatic compounds dissolve completely in cold water",
+      "Aromatic compounds contain stable delocalized pi electron rings",
+      "Aromatic compounds burn cleanly without releasing carbon dioxide"
+    ],
+    "answer": 2,
+    "explanation": "Aromatic hydrocarbons such as benzene feature a cyclic, planar ring with cyclic delocalization of pi electrons obeying Hückel's rule.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L061Q8",
+    "question": "What is the physical state of the first four unbranched alkanes at room temperature?",
+    "options": [
+      "Viscous non-volatile liquids",
+      "Crystalline non-polar solids",
+      "Amorphous low-density gels",
+      "Colourless low-boiling gases"
+    ],
+    "answer": 3,
+    "explanation": "Methane, ethane, propane, and butane are all gases at standard room temperature and pressure due to small molecular mass and weak London dispersion forces.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L061Q9",
+    "question": "What general term describes a series of organic compounds with the same functional group differing by -CH2-?",
+    "options": [
+      "A homologous series",
+      "An enantiomeric pair",
+      "A stereoisomeric set",
+      "An allotropic mixture"
+    ],
+    "answer": 0,
+    "explanation": "A homologous series is a family of compounds sharing identical chemical properties and general formula, each member differing from the next by a -CH2- unit.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L061Q10",
+    "question": "Which trend is observed as the carbon chain length increases in a homologous series of alkanes?",
+    "options": [
+      "Combustion enthalpy per mole decreases progressively",
+      "Boiling point increases due to stronger dispersion forces",
+      "Water solubility increases due to hydrogen bonding",
+      "Chemical reactivity toward ionic substitution increases"
+    ],
+    "answer": 1,
+    "explanation": "As chain length grows, increased molecular surface area strengthens intermolecular London dispersion forces, raising the boiling point.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  }
+]

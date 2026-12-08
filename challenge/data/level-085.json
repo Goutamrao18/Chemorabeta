@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L085Q1",
+    "question": "Why are pure solid and pure liquid concentrations omitted from equilibrium constant (Kc) expressions?",
+    "options": [
+      "Their effective concentrations remain constant throughout reaction",
+      "They have zero mass and do not contribute to reaction dynamics",
+      "They do not obey standard thermodynamic temperature relations",
+      "Their activity coefficients fluctuate randomly during reaction"
+    ],
+    "answer": 0,
+    "explanation": "The concentration (density divided by molar mass) of a pure solid or liquid is constant and is incorporated directly into the value of Kc.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L085Q2",
+    "question": "What is the correct Kc expression for the heterogeneous equilibrium: CaCO3(s) ⇌ CaO(s) + CO2(g)?",
+    "options": [
+      "Kc = [CaO][CO2] / [CaCO3]",
+      "Kc = [CO2]",
+      "Kc = [CaCO3] / [CaO][CO2]",
+      "Kc = [CaO] / [CaCO3]"
+    ],
+    "answer": 1,
+    "explanation": "Because CaCO3(s) and CaO(s) are pure solids, their activities are unity, leaving simply Kc = [CO2].",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L085Q3",
+    "question": "How does the reaction quotient (Q) compare to the equilibrium constant (K) when a reaction shifts forward?",
+    "options": [
+      "Q is greater than K (Q > K)",
+      "Q is equal to K (Q = K)",
+      "Q is less than K (Q < K)",
+      "Q is unrelated to shift direction"
+    ],
+    "answer": 2,
+    "explanation": "When Q < K, the concentration ratio of products to reactants is less than at equilibrium; the reaction shifts forward to produce more products.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L085Q4",
+    "question": "Which single experimental factor alters the numerical value of the equilibrium constant (Kc)?",
+    "options": [
+      "Adding an active transition metal catalyst",
+      "Changing the initial reactant concentrations",
+      "Changing the volume of the reaction container",
+      "Changing the operating system temperature"
+    ],
+    "answer": 3,
+    "explanation": "Temperature is the only variable that changes the numerical value of K; changes in concentration or pressure shift positions but maintain K.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L085Q5",
+    "question": "What does an extremely large equilibrium constant (e.g., K = 10^15) indicate about a reaction?",
+    "options": [
+      "The reaction proceeds virtually to 100% completion to products",
+      "The reaction rate is extraordinarily rapid at room temperature",
+      "Reactants are thermodynamically far more stable than products",
+      "The reaction requires an enormous activation energy to occur"
+    ],
+    "answer": 0,
+    "explanation": "A very large K indicates equilibrium lies overwhelmingly to the right, meaning reactants are almost completely converted to products.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L085Q6",
+    "question": "What is the mathematical relationship between Kp and Kc for a gas-phase reaction?",
+    "options": [
+      "Kp = Kc / (RT)^Δn",
+      "Kp = Kc · (RT)^Δn",
+      "Kp = Kc + Δn · RT",
+      "Kp = Kc · ln(RT)"
+    ],
+    "answer": 1,
+    "explanation": "Using the ideal gas equation P = (n/V)RT = CRT leads directly to Kp = Kc(RT)^Δn, where Δn is change in gas moles.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L085Q7",
+    "question": "For which reaction is Kp numerically equal to Kc (i.e., Kp = Kc)?",
+    "options": [
+      "N2(g) + 3 H2(g) ⇌ 2 NH3(g)",
+      "2 SO2(g) + O2(g) ⇌ 2 SO3(g)",
+      "H2(g) + I2(g) ⇌ 2 HI(g)",
+      "PCl5(g) ⇌ PCl3(g) + Cl2(g)"
+    ],
+    "answer": 2,
+    "explanation": "For H2 + I2 ⇌ 2 HI, Δn = 2 - (1 + 1) = 0. Since (RT)^0 = 1, Kp = Kc.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L085Q8",
+    "question": "If a balanced chemical equation is multiplied by a factor of 2, how does its equilibrium constant K' relate to K?",
+    "options": [
+      "K' = 2 · K (doubled value)",
+      "K' = K / 2 (halved value)",
+      "K' = K + 2 (increased by 2)",
+      "K' = K^2 (squared value)"
+    ],
+    "answer": 3,
+    "explanation": "Multiplying coefficients by 2 squares each concentration term in the mass action expression, so the new constant K' = K^2.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L085Q9",
+    "question": "If the equilibrium constant for A ⇌ B is K, what is the equilibrium constant for the reverse reaction B ⇌ A?",
+    "options": [
+      "- K (negative value)",
+      "1 / K (reciprocal value)",
+      "1 - K (difference value)",
+      "K^0.5 (square root)"
+    ],
+    "answer": 1,
+    "explanation": "Inverting the chemical equation inverts the quotient expression: K_reverse = [A]/[B] = 1 / ([B]/[A]) = 1/K.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L085Q10",
+    "question": "How is the partial pressure (pA) of a gas in an equilibrium mixture calculated from total pressure (P_total)?",
+    "options": [
+      "pA = P_total divided by molecular mass of A",
+      "pA = P_total minus volume fraction of gas A",
+      "pA = mole fraction of A (xA) multiplied by P_total",
+      "pA = stoichiometric coefficient of A times P_total"
+    ],
+    "answer": 2,
+    "explanation": "Dalton's law states that the partial pressure of a gas equals its mole fraction (xA = nA / n_total) multiplied by the total pressure.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L053Q1",
+    "question": "What color change does blue litmus paper exhibit when dipped into an acidic solution?",
+    "options": [
+      "It turns bright yellow",
+      "It stays dark blue",
+      "It turns red",
+      "It bleaches to white"
+    ],
+    "answer": 2,
+    "explanation": "Acids turn blue litmus paper red.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L053Q2",
+    "question": "What color change occurs when red litmus paper is dipped into an alkaline (basic) solution?",
+    "options": [
+      "It turns bright green",
+      "It remains pale red",
+      "It turns deep orange",
+      "It turns blue"
+    ],
+    "answer": 3,
+    "explanation": "Bases turn red litmus paper blue.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L053Q3",
+    "question": "What color is phenolphthalein indicator in an acidic solution?",
+    "options": [
+      "Colorless",
+      "Bright pink",
+      "Deep yellow",
+      "Vivid blue"
+    ],
+    "answer": 0,
+    "explanation": "Phenolphthalein is completely colorless in acidic and neutral solutions below pH 8.2.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L053Q4",
+    "question": "What color does phenolphthalein become in a strongly basic solution (above pH 10)?",
+    "options": [
+      "Pale yellow",
+      "Vibrant magenta-pink",
+      "Cloudy brown",
+      "Completely colorless"
+    ],
+    "answer": 1,
+    "explanation": "In basic conditions (pH > 8.2), phenolphthalein deprotonates to an intensely pink/magenta conjugated form.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L053Q5",
+    "question": "What is an acid-base indicator chemically?",
+    "options": [
+      "A neutral insoluble salt crystal",
+      "A concentrated radioactive isotope",
+      "A weak organic acid with distinct conjugate color",
+      "A metallic enzyme that breaks chemical bonds"
+    ],
+    "answer": 2,
+    "explanation": "Indicators are weak acids whose protonated and deprotonated conjugate base forms absorb different light wavelengths.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L053Q6",
+    "question": "What color is methyl orange indicator in a strongly acidic solution (pH < 3.1)?",
+    "options": [
+      "Deep blue",
+      "Pale yellow",
+      "Colorless",
+      "Red"
+    ],
+    "answer": 3,
+    "explanation": "Methyl orange indicator is red in acidic solutions below pH 3.1 and yellow above pH 4.4.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L053Q7",
+    "question": "How does universal indicator differ from single indicators like litmus?",
+    "options": [
+      "It shows a rainbow of colors matching precise pH",
+      "It conducts electricity during acid neutralization",
+      "It reacts irreversibly with all dissolved salts",
+      "It works exclusively in hot boiling solutions"
+    ],
+    "answer": 0,
+    "explanation": "Universal indicator is a mixture of several indicators that transitions through a continuous spectrum of colors from pH 1 to 14.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L053Q8",
+    "question": "What color does universal indicator show in a neutral solution at pH 7?",
+    "options": [
+      "Bright red",
+      "Green",
+      "Deep purple",
+      "Dark orange"
+    ],
+    "answer": 1,
+    "explanation": "Universal indicator turns green in a neutral solution around pH 7.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L053Q9",
+    "question": "What natural pigment in red cabbage juice enables it to serve as a homemade pH indicator?",
+    "options": [
+      "Chlorophyll",
+      "Beta-carotene",
+      "Hemoglobin",
+      "Anthocyanin"
+    ],
+    "answer": 3,
+    "explanation": "Anthocyanins are plant pigments whose molecular structures change color across acidic and basic pH ranges.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L053Q10",
+    "question": "What is the endpoint in an acid-base titration?",
+    "options": [
+      "The moment all solvent has evaporated",
+      "The point where the salt precipitates",
+      "The point where the indicator changes color",
+      "The point where reaction stops completely"
+    ],
+    "answer": 2,
+    "explanation": "The endpoint is the visual point in a titration where an indicator permanently changes color.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  }
+]

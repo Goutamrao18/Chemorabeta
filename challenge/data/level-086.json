@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L086Q1",
+    "question": "What sign convention and thermal behaviour define an exothermic chemical reaction?",
+    "options": [
+      "ΔH > 0 and absorbs heat energy from surroundings",
+      "ΔH = 0 and causes no temperature variation",
+      "ΔH > 0 and releases energy to surroundings",
+      "ΔH < 0 and releases thermal energy to surroundings"
+    ],
+    "answer": 3,
+    "explanation": "Exothermic reactions transfer heat from the system to surroundings, so system enthalpy decreases, giving ΔH < 0.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L086Q2",
+    "question": "What standard thermodynamic conditions are defined for standard enthalpy changes (ΔH°)?",
+    "options": [
+      "298 K (25 °C) and 100 kPa pressure (1 bar)",
+      "273 K (0 °C) and 101.3 kPa pressure (1 atm)",
+      "373 K (100 °C) and standard atmospheric pressure",
+      "0 K (-273 °C) and absolute zero vacuum pressure"
+    ],
+    "answer": 0,
+    "explanation": "Standard state conditions are defined at 298.15 K (25 °C), 100 kPa (1 bar), and 1.0 mol·L^-1 for solutions.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L086Q3",
+    "question": "What formula calculates heat energy exchanged (q) in a solution calorimetry experiment?",
+    "options": [
+      "q = m · ΔH / c formula",
+      "q = m · c · ΔT formula",
+      "q = n · R · T formula",
+      "q = c · ΔT / m formula"
+    ],
+    "answer": 1,
+    "explanation": "Heat transferred is calculated as q = mcΔT, where m is mass, c is specific heat capacity, and ΔT is temperature change.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L086Q4",
+    "question": "What is the standard enthalpy of formation (ΔHf°) for any pure chemical element in its standard state?",
+    "options": [
+      "+ 100 kJ · mol^-1",
+      "- 285.8 kJ · mol^-1 energy",
+      "Strictly 0 kJ · mol^-1",
+      "+ 24.8 kJ · mol^-1"
+    ],
+    "answer": 2,
+    "explanation": "By thermodynamic convention, the standard enthalpy of formation of an element in its most stable physical form at 298 K is defined as zero.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L086Q5",
+    "question": "Why is the experimental enthalpy of combustion determined by simple spirit burner calorimetry lower than theoretical values?",
+    "options": [
+      "Atmospheric nitrogen reacts with the copper calorimeter walls",
+      "The thermometer absorbs all released combustion energy",
+      "Water in the calorimeter decomposes into hydrogen gas",
+      "Heat loss to surroundings and incomplete fuel combustion"
+    ],
+    "answer": 3,
+    "explanation": "Significant heat escapes to the air and container, and incomplete combustion forms soot/CO, both lowering measured enthalpy below literature values.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L086Q6",
+    "question": "What defines standard enthalpy of neutralisation for reaction between strong acids and strong bases?",
+    "options": [
+      "Enthalpy change when 1 mole of water forms from H+ and OH-",
+      "Enthalpy change when 1 mole of solid salt precipitates",
+      "Heat released when 1 mole of acid dissolves in water",
+      "Heat required to vaporize 1 mole of neutral solution"
+    ],
+    "answer": 0,
+    "explanation": "Standard enthalpy of neutralisation is the energy released when an acid and base react to form 1 mole of liquid water (~ -57 kJ·mol^-1).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L086Q7",
+    "question": "Why is the enthalpy of neutralisation of weak ethanoic acid with NaOH less exothermic than with HCl?",
+    "options": [
+      "Ethanoic acid forms an insoluble covalent precipitate",
+      "Energy is consumed to dissociate weak acid molecules fully",
+      "Sodium ethanoate decomposes violently into methane gas",
+      "Ethanoic acid neutralisation is an endothermic process"
+    ],
+    "answer": 1,
+    "explanation": "Ethanoic acid is only partially dissociated; some heat released during neutralisation is consumed in breaking O-H bonds to ionize remaining molecules.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L086Q8",
+    "question": "On an enthalpy profile diagram for an endothermic reaction, how do product and reactant energy levels compare?",
+    "options": [
+      "Reactants and products lie at identical energy levels",
+      "Reactants are higher in energy than products (ΔH < 0)",
+      "Products are higher in energy than reactants (ΔH > 0)",
+      "Products drop to absolute zero energy below the axis"
+    ],
+    "answer": 2,
+    "explanation": "In an endothermic reaction, the system absorbs energy, so product enthalpy is higher than reactant enthalpy, yielding a positive ΔH.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L086Q9",
+    "question": "What is specific heat capacity (c) of a substance?",
+    "options": [
+      "Total heat required to completely melt one mole of solid",
+      "Heat released when one gram of substance undergoes combustion",
+      "Temperature rise when one joule of electrical work is done",
+      "Energy needed to raise temperature of 1 g of substance by 1 K"
+    ],
+    "answer": 3,
+    "explanation": "Specific heat capacity is the amount of thermal energy required to increase the temperature of 1 gram of material by 1 Kelvin (or 1 °C).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L086Q10",
+    "question": "If 50.0 g of water (c = 4.18 J·g^-1·K^-1) warms by 10.0 K during a reaction, how much heat was absorbed by the water?",
+    "options": [
+      "2090 J (or 2.09 kJ)",
+      "418 J (or 0.418 kJ)",
+      "500 J (or 0.500 kJ)",
+      "20900 J (or 20.9 kJ)"
+    ],
+    "answer": 0,
+    "explanation": "q = mcΔT = 50.0 g × 4.18 J·g^-1·K^-1 × 10.0 K = 2090 J = 2.09 kJ.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  }
+]

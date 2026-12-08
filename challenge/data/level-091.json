@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L091Q1",
+    "question": "Which electronic characteristic defines a d-block transition metal element?",
+    "options": [
+      "It forms at least one stable ion with a partially filled d subshell",
+      "It contains completely filled d subshells in all oxidation states",
+      "It possesses unpaired electrons solely in outer valence p orbitals",
+      "It has a lower first ionization energy than alkali metal atoms"
+    ],
+    "answer": 0,
+    "explanation": "By IUPAC definition, a transition element is an element whose atom has a partially filled d subshell, or which can give rise to cations with an incomplete d subshell.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L091Q2",
+    "question": "Why are scandium(III) and zinc(II) compounds typically colourless in aqueous solution?",
+    "options": [
+      "Their aqueous ions absorb all frequencies of visible spectrum light",
+      "Sc3+ has 3d0 subshell while Zn2+ has completely full 3d10 subshell",
+      "Their ionic radii are too small to coordinate water ligand molecules",
+      "They form covalent polymer lattices that block electron excitation"
+    ],
+    "answer": 1,
+    "explanation": "D-d electron transitions require an incompletely filled d subshell; Sc3+ has 3d0 and Zn2+ has 3d10, so neither can undergo visible d-d transitions.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L091Q3",
+    "question": "What physical mechanism causes transition metal complex ions to exhibit vivid colours?",
+    "options": [
+      "Nuclear magnetic resonance transitions within the central metal ion",
+      "Continuous blackbody radiation emitted at room temperature",
+      "D-orbitals split in energy; electrons absorb visible light jumping",
+      "Rapid radioactive alpha decay producing fluorescent photons"
+    ],
+    "answer": 2,
+    "explanation": "Ligands split degenerate d-orbitals into different energy levels (Δoct); electrons absorb specific visible wavelengths to jump between split levels.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L091Q4",
+    "question": "What is a ligand in coordination chemistry?",
+    "options": [
+      "A positively charged metal ion that accepts lone electron pairs",
+      "A spectator counter-ion that balances crystal lattice charge",
+      "A non-polar solvent molecule that stabilizes metal crystals",
+      "A species with a lone pair that donates to a central metal ion"
+    ],
+    "answer": 3,
+    "explanation": "A ligand is an ion or molecule with at least one lone pair of electrons that forms dative (coordinate) covalent bonds with a central metal atom or ion.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L091Q5",
+    "question": "What is the coordination number and geometry of the hexaaquairon(III) ion, [Fe(H2O)6]3+?",
+    "options": [
+      "Coordination number 6 with an octahedral geometry",
+      "Coordination number 4 with a square planar geometry",
+      "Coordination number 6 with a hexagonal planar geometry",
+      "Coordination number 4 with a tetrahedral geometry"
+    ],
+    "answer": 0,
+    "explanation": "Six water ligands coordinate to the central iron(III) ion, giving a coordination number of 6 arranged in an octahedral geometry.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L091Q6",
+    "question": "What type of ligand is 1,2-diaminoethane (ethylenediamine, 'en')?",
+    "options": [
+      "A monodentate ligand donating one lone pair",
+      "A bidentate ligand donating two lone pairs",
+      "A hexadentate ligand forming cage complexes",
+      "A bridging ligand that only links metal ions"
+    ],
+    "answer": 1,
+    "explanation": "1,2-Diaminoethane possesses two nitrogen atoms each with a lone pair, allowing it to form two coordinate bonds as a bidentate chelating ligand.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L091Q7",
+    "question": "Why does substitution of monodentate ligands by polydentate ligands (the chelate effect) form more stable complexes?",
+    "options": [
+      "Polydentate ligands significantly weaken central metal-ligand bonds",
+      "Chelate complexes always precipitate as insoluble neutral salts",
+      "A large increase in entropy (ΔS > 0) occurs as more particles form",
+      "The coordination number of the central metal decreases to zero"
+    ],
+    "answer": 2,
+    "explanation": "Replacing multiple monodentate ligands with fewer polydentate ligands increases the total number of free molecules in solution, driving a favorable entropy increase.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L091Q8",
+    "question": "What geometry and isomerism are exhibited by the anti-cancer drug cisplatin, [Pt(NH3)2Cl2]?",
+    "options": [
+      "Tetrahedral geometry with optical enantiomerism",
+      "Octahedral geometry with fac-mer stereoisomerism",
+      "Linear geometry with rotational isomerism",
+      "Square planar geometry with cis-trans isomerism"
+    ],
+    "answer": 3,
+    "explanation": "Cisplatin is a square planar platinum(II) complex where the two chloride ligands lie adjacent (cis) to each other.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L091Q9",
+    "question": "What is the oxidation state of chromium in the orange dichromate ion, Cr2O7 2-?",
+    "options": [
+      "+6 oxidation state",
+      "+3 oxidation state",
+      "+7 oxidation state",
+      "+4 oxidation state"
+    ],
+    "answer": 0,
+    "explanation": "Let Cr = x. 2x + 7(-2) = -2 => 2x - 14 = -2 => 2x = 12 => x = +6.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L091Q10",
+    "question": "What colour change occurs when excess concentrated HCl is added to aqueous copper(II) sulfate?",
+    "options": [
+      "Pale blue turns to blood red",
+      "Pale blue turns to yellow-green",
+      "Pale blue turns to snow white",
+      "Pale blue turns into dark violet"
+    ],
+    "answer": 1,
+    "explanation": "Adding concentrated HCl replaces six water ligands with four chloride ligands, forming tetrahedral [CuCl4]2- which appears yellow-green.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L068Q1",
+    "question": "What functional group is present in all carboxylic acids?",
+    "options": [
+      "Carbonyl group (-CO-)",
+      "Hydroxyl group (-OH)",
+      "Alkoxy group (-O-R)",
+      "Carboxyl group (-COOH)"
+    ],
+    "answer": 3,
+    "explanation": "Carboxylic acids are defined by the carboxyl group (-COOH), composed of a carbonyl (C=O) and a hydroxyl (-OH) on the same carbon.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L068Q2",
+    "question": "What catalyst and conditions are used to synthesize an ester from a carboxylic acid and alcohol?",
+    "options": [
+      "Concentrated sulfuric acid catalyst under reflux",
+      "Dilute sodium hydroxide solution at ice temperature",
+      "Finely divided nickel catalyst under hydrogen gas",
+      "Anhydrous aluminium chloride catalyst under vacuum"
+    ],
+    "answer": 0,
+    "explanation": "Fischer esterification heats a carboxylic acid and alcohol under reflux with a catalytic amount of concentrated sulfuric acid as dehydrating catalyst.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L068Q3",
+    "question": "What ester is produced when ethanoic acid reacts with ethanol in the presence of acid catalyst?",
+    "options": [
+      "Methyl ethanoate fragrant",
+      "Ethyl ethanoate fragrant",
+      "Propyl methanoate solvent",
+      "Ethyl methanoate solvent"
+    ],
+    "answer": 1,
+    "explanation": "Reaction between ethanoic acid and ethanol yields the sweet-smelling ester ethyl ethanoate (CH3COOCH2CH3) and water.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L068Q4",
+    "question": "What distinct sensory property is characteristic of low molecular weight esters?",
+    "options": [
+      "Pungent stinging vinegar-like stench",
+      "Choking sharp rotten-fish aroma",
+      "Pleasant fruity or floral aromas",
+      "Completely odorless at room conditions"
+    ],
+    "answer": 2,
+    "explanation": "Volatile esters are widely recognized for their pleasant, sweet, fruity fragrances and are used in artificial flavorings and perfumes.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L068Q5",
+    "question": "What products are generated during the base hydrolysis (saponification) of an ester with hot NaOH?",
+    "options": [
+      "Carboxylic acid and an alkyl halide salt",
+      "An alkane gas and a metal carbonate solid",
+      "An aldehyde and an ether liquid mixture",
+      "A carboxylate sodium salt and an alcohol"
+    ],
+    "answer": 3,
+    "explanation": "Alkaline hydrolysis of an ester splits the molecule into a carboxylate salt (soap, if long-chain) and an alcohol.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L068Q6",
+    "question": "What gas is produced when ethanoic acid reacts with solid sodium carbonate?",
+    "options": [
+      "Carbon dioxide gas with effervescence",
+      "Flammable hydrogen gas with popping sound",
+      "Pungent sulfur dioxide choking gas",
+      "Pure atmospheric oxygen gas bubbles"
+    ],
+    "answer": 0,
+    "explanation": "Carboxylic acids react with carbonates to form a salt, water, and carbon dioxide gas (2 CH3COOH + Na2CO3 → 2 CH3COONa + H2O + CO2).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L068Q7",
+    "question": "Why do carboxylic acids have higher boiling points than alcohols of similar molecular mass?",
+    "options": [
+      "They form stronger covalent triple bonds in gas phase",
+      "They form stable hydrogen-bonded dimers in liquid state",
+      "They completely dissociate into gaseous ions on heating",
+      "They have symmetrical non-polar hydrocarbon skeletons"
+    ],
+    "answer": 1,
+    "explanation": "Carboxylic acid molecules form pairs of hydrogen bonds creating stable cyclic dimers, substantially increasing effective molar mass and boiling point.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L068Q8",
+    "question": "How is an ester named under systematic IUPAC nomenclature?",
+    "options": [
+      "Acid name first followed by the alcohol prefix",
+      "Longest carbon chain named as an ether derivative",
+      "Alkyl group from alcohol first, then alkanoate",
+      "Alphabetically combining both parent acid names"
+    ],
+    "answer": 2,
+    "explanation": "The alkyl group attached to the ester oxygen comes first, followed by the carboxylate parent ending in '-oate' (e.g., methyl propanoate).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L068Q9",
+    "question": "What organic acid is responsible for the sharp, pungent taste and smell of vinegar?",
+    "options": [
+      "Ethanoic acid (acetic acid)",
+      "Methanoic acid (formic acid)",
+      "Propanoic acid (propionic acid)",
+      "Butanoic acid (butyric acid)"
+    ],
+    "answer": 0,
+    "explanation": "Vinegar is an aqueous solution containing approximately 4% to 8% ethanoic acid (acetic acid) by volume.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L068Q10",
+    "question": "What reagent reduces ethanoic acid directly to ethanol in high yield?",
+    "options": [
+      "Sodium borohydride (NaBH4) in ethanol",
+      "Hydrogen gas over nickel at room temperature",
+      "Acidified potassium dichromate(VI) solution",
+      "Lithium aluminium hydride (LiAlH4) in dry ether"
+    ],
+    "answer": 3,
+    "explanation": "Lithium aluminium hydride (LiAlH4) is a powerful reducing agent capable of reducing carboxylic acids all the way to primary alcohols.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  }
+]

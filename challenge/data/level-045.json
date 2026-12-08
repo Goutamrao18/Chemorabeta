@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L045Q1",
+    "question": "What is Graham's Law of effusion and diffusion?",
+    "options": [
+      "Effusion rate is inversely proportional to sqrt(M)",
+      "Effusion rate increases directly with molar mass",
+      "All gases effuse at identical rates at given temp",
+      "Gas diffusion is completely independent of mass"
+    ],
+    "answer": 0,
+    "explanation": "Graham's Law states that the rate of effusion of a gas is inversely proportional to the square root of its molar mass.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L045Q2",
+    "question": "Which gas will diffuse the fastest through air under identical conditions?",
+    "options": [
+      "Oxygen (O2, 32 g/mol)",
+      "Methane (CH4, 16 g/mol)",
+      "Carbon dioxide (CO2, 44 g/mol)",
+      "Chlorine (Cl2, 71 g/mol)"
+    ],
+    "answer": 1,
+    "explanation": "Methane has the lowest molar mass (16 g/mol) and therefore the highest average molecular velocity.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L045Q3",
+    "question": "What classic experiment provides visible proof of discrete, moving molecules colliding?",
+    "options": [
+      "Cathode ray deflection",
+      "Gold foil scattering",
+      "Brownian motion of pollen",
+      "Oil drop charge balance"
+    ],
+    "answer": 2,
+    "explanation": "Brownian motion (jittery motion of microscopic pollen grains in water) confirmed continuous collisions by fluid molecules.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L045Q4",
+    "question": "In the classic reaction of NH3 (17 g/mol) and HCl (36.5 g/mol) in a tube, where does white NH4Cl form?",
+    "options": [
+      "Exactly in the middle of the tube",
+      "Right at the ammonia gas cotton plug",
+      "White powder does not form in tube",
+      "Closer to the heavier HCl source end"
+    ],
+    "answer": 3,
+    "explanation": "Lighter ammonia diffuses faster than heavier hydrogen chloride, so they meet closer to the HCl end.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L045Q5",
+    "question": "How much faster does helium (4 g/mol) effuse compared to sulfur dioxide (64 g/mol)?",
+    "options": [
+      "4 times faster",
+      "16 times faster",
+      "2 times faster",
+      "8 times faster"
+    ],
+    "answer": 0,
+    "explanation": "Rate ratio = sqrt(64 / 4) = sqrt(16) = 4 times faster.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L045Q6",
+    "question": "What does temperature measure on a microscopic molecular scale according to kinetic theory?",
+    "options": [
+      "Total potential energy stored in bonds",
+      "Average kinetic energy of the particles",
+      "The rate of nuclear decay in the atoms",
+      "Density of electrons in valence shells"
+    ],
+    "answer": 1,
+    "explanation": "Temperature is a direct measurement of the average translational kinetic energy of the particles in a substance.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L045Q7",
+    "question": "Why do balloons filled with helium deflate much faster than air-filled balloons?",
+    "options": [
+      "Helium reacts with the balloon latex",
+      "Air molecules stick to the rubber",
+      "Small, light He atoms effuse quickly",
+      "Helium molecules have zero pressure"
+    ],
+    "answer": 2,
+    "explanation": "Helium atoms are light and small, effusing through microscopic pores in latex much faster than N2 and O2.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L045Q8",
+    "question": "What is effusion?",
+    "options": [
+      "The spreading of gas through a liquid solvent",
+      "The spontaneous cooling of compressed vapor",
+      "The transformation of solid directly to gas",
+      "The escape of gas through a tiny pinhole"
+    ],
+    "answer": 3,
+    "explanation": "Effusion is the process by which gas molecules escape from a container through a microscopic hole into a vacuum.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L045Q9",
+    "question": "If two different gas samples are at the same temperature, what must be identical for both?",
+    "options": [
+      "Their average kinetic energy per particle",
+      "Their average molecular root mean speed",
+      "Their molecular mass per constituent",
+      "Their rate of diffusion through air"
+    ],
+    "answer": 0,
+    "explanation": "At a given temperature, all gases possess the exact same average kinetic energy (KE = 1/2 * m * v^2).",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L045Q10",
+    "question": "Who provided the mathematical theoretical explanation of Brownian motion in 1905, validating atoms?",
+    "options": [
+      "Robert Brown",
+      "Albert Einstein",
+      "Amedeo Avogadro",
+      "John Dalton"
+    ],
+    "answer": 1,
+    "explanation": "Einstein's 1905 statistical mechanics paper explained Brownian motion, providing definitive proof of atoms.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  }
+]

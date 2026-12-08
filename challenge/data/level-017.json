@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L017Q1",
+    "question": "What is the maximum number of electrons that can occupy the first electron shell (n = 1)?",
+    "options": [
+      "8 electrons",
+      "4 electrons",
+      "2 electrons",
+      "6 electrons"
+    ],
+    "answer": 2,
+    "explanation": "The first energy level closest to the nucleus can hold a maximum of 2 electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L017Q2",
+    "question": "What formula gives the maximum electron capacity of the n-th energy shell?",
+    "options": [
+      "n^2",
+      "4n",
+      "2n",
+      "2n^2"
+    ],
+    "answer": 3,
+    "explanation": "The formula 2n^2 determines maximum capacity: 2 for n=1, 8 for n=2, 18 for n=3, and 32 for n=4.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L017Q3",
+    "question": "What is the electron arrangement of a neutral chlorine atom with 17 electrons?",
+    "options": [
+      "2, 8, 7",
+      "2, 7, 8",
+      "8, 8, 1",
+      "2, 8, 8"
+    ],
+    "answer": 0,
+    "explanation": "Chlorine fills 2 in the first shell, 8 in the second, and has 7 in the third valence shell.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L017Q4",
+    "question": "What state is an atom in when all its electrons occupy the lowest possible energy levels?",
+    "options": [
+      "Excited state",
+      "Ground state",
+      "Ionized state",
+      "Plasma state"
+    ],
+    "answer": 1,
+    "explanation": "The ground state is the lowest and most stable electronic energy configuration of an atom.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L017Q5",
+    "question": "What happens when an electron absorbs a specific packet of light energy?",
+    "options": [
+      "It spirals into the atomic nucleus",
+      "It converts into a nuclear neutron",
+      "It moves to a higher energy shell",
+      "It splits into two lighter leptons"
+    ],
+    "answer": 2,
+    "explanation": "Absorbing energy promotes an electron from a lower energy shell to an excited higher shell.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L017Q6",
+    "question": "How many electrons can the second shell (n = 2) hold at maximum capacity?",
+    "options": [
+      "2 electrons",
+      "18 electrons",
+      "10 electrons",
+      "8 electrons"
+    ],
+    "answer": 3,
+    "explanation": "Applying 2n^2 for n=2 gives 2(2)^2 = 8 electrons maximum.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L017Q7",
+    "question": "Which neutral atom has the electron configuration 2, 8, 1?",
+    "options": [
+      "Sodium",
+      "Potassium",
+      "Magnesium",
+      "Lithium"
+    ],
+    "answer": 0,
+    "explanation": "Total electrons = 2 + 8 + 1 = 11, which corresponds to sodium (atomic number 11).",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L017Q8",
+    "question": "Why do electrons occupy shells closest to the nucleus first?",
+    "options": [
+      "Inner shells offer more physical volume",
+      "Inner shells have lower potential energy",
+      "Inner shells repel nuclear attraction",
+      "Inner shells carry negative polarity"
+    ],
+    "answer": 1,
+    "explanation": "Systems naturally favor the lowest energy state, and inner shells experience stronger electrostatic attraction.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L017Q9",
+    "question": "How many filled electron shells does a neutral neon atom (atomic number 10) have?",
+    "options": [
+      "3 filled shells",
+      "1 filled shell",
+      "4 filled shells",
+      "2 filled shells"
+    ],
+    "answer": 3,
+    "explanation": "Neon has the configuration 2, 8, completely filling both its first and second shells.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L017Q10",
+    "question": "What is the term for the outermost electron shell of an atom?",
+    "options": [
+      "Core shell",
+      "Inert shell",
+      "Valence shell",
+      "Nuclear shell"
+    ],
+    "answer": 2,
+    "explanation": "The valence shell is the outermost occupied energy level containing valence electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  }
+]

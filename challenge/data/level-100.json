@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L100Q1",
+    "question": "How do industrial chemical engineers reconcile opposing thermodynamic and kinetic demands in the Haber process?",
+    "options": [
+      "Operate at 450 °C with iron catalyst under high pressure (200 atm)",
+      "Operate at room temperature without any catalyst under vacuum",
+      "Operate at 2000 °C to eliminate reverse reaction completely",
+      "Add liquid water directly into the high-pressure gas reactor"
+    ],
+    "answer": 0,
+    "explanation": "Thermodynamics favors low temperature (exothermic), but kinetics requires high temperature for acceptable rate; 450 °C, 200 atm, and iron balance yield and speed.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L100Q2",
+    "question": "Why can an endergonic biological reaction (ΔG > 0) proceed spontaneously inside a living cell?",
+    "options": [
+      "Enzymes permanently change the standard free energy of reactions",
+      "It is thermodynamically coupled to highly exergonic ATP hydrolysis",
+      "Cells bypass the Second Law through active cellular transport",
+      "Living cells maintain a vacuum inside all cellular organelles"
+    ],
+    "answer": 1,
+    "explanation": "Cells couple energetically unfavorable reactions (ΔG1 > 0) to highly exergonic ATP hydrolysis (ΔG2 ≈ -30.5 kJ/mol) so overall ΔG_total < 0.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L100Q3",
+    "question": "What happens to the spontaneity of an endothermic reaction with positive entropy (ΔH > 0, ΔS > 0) as temperature rises?",
+    "options": [
+      "It becomes less spontaneous as ΔG becomes increasingly positive",
+      "It remains strictly non-spontaneous at every possible temperature",
+      "It becomes spontaneous above crossover temperature T = ΔH / ΔS",
+      "It instantly freezes into crystalline solid products"
+    ],
+    "answer": 2,
+    "explanation": "From ΔG = ΔH - TΔS, increasing T amplifies the negative -TΔS term; once T > ΔH/ΔS, ΔG becomes negative, driving spontaneity.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L100Q4",
+    "question": "Why does the rate constant (k) increase with temperature, whereas the equilibrium constant (K) may increase or decrease?",
+    "options": [
+      "Equilibrium constants do not depend on chemical thermodynamics",
+      "Rate constants are universal constants that never change",
+      "Catalysts alter equilibrium constant K but not rate constant k",
+      "Rate always rises with T; K direction depends on sign of ΔH"
+    ],
+    "answer": 3,
+    "explanation": "Higher T always increases the fraction of particles above activation energy (raising k), but K shifts according to whether ΔH is endothermic or exothermic.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L100Q5",
+    "question": "What combination of properties produces the highest lattice dissociation enthalpy in an ionic crystal?",
+    "options": [
+      "Small, highly charged cations and small, highly charged anions",
+      "Large, singly charged cations and large, singly charged anions",
+      "Small, singly charged cations and large, uncharged noble gas atoms",
+      "Large, multiply charged cations with non-polar covalent bonds"
+    ],
+    "answer": 0,
+    "explanation": "By Coulomb's law (E ∝ q1q2/r), ionic lattice strength is greatest when ionic charges are large and ionic radii are small, maximizing electrostatic attraction.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L100Q6",
+    "question": "Why does ethanoic acid exist predominantly as a cyclic dimer in non-polar organic solvents like benzene?",
+    "options": [
+      "Benzene molecules react with carboxyl groups to form rings",
+      "Two intermolecular hydrogen bonds form between carboxyl groups",
+      "Ethanoic acid dissociates completely into gaseous hydronium ions",
+      "Covalent double bonds cross-link adjacent methyl groups in benzene"
+    ],
+    "answer": 1,
+    "explanation": "In non-polar solvents, carboxylic acids minimize free polar groups by forming two strong complementary hydrogen bonds: C=O•••H-O.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L100Q7",
+    "question": "What is the relationship between cell potential (E°_cell) and spontaneity for an electrochemical process?",
+    "options": [
+      "Spontaneous reactions must have E°_cell = 0.00 V",
+      "Spontaneous reactions require negative cell potential (E° < 0)",
+      "Spontaneous reactions require positive cell potential (E° > 0)",
+      "Cell potential is independent of thermodynamic free energy"
+    ],
+    "answer": 2,
+    "explanation": "Since ΔG° = -nFE°_cell, a negative ΔG° corresponds directly to a positive standard cell potential E°_cell > 0 for spontaneous reactions.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L100Q8",
+    "question": "Which sequence correctly ranks intermolecular forces in order of increasing typical bond strength?",
+    "options": [
+      "Covalent bonds < Hydrogen bonding < London dispersion forces",
+      "Hydrogen bonding < London dispersion < Permanent dipole-dipole",
+      "Permanent dipole-dipole < Covalent bonds < London dispersion forces",
+      "London dispersion < Permanent dipole-dipole < Hydrogen bonding"
+    ],
+    "answer": 3,
+    "explanation": "Dispersion forces are weakest (~1–10 kJ/mol), followed by dipole-dipole (~5–25 kJ/mol), with hydrogen bonding being strongest of intermolecular forces (~10–40 kJ/mol).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L100Q9",
+    "question": "What fundamental thermodynamic property remains constant along a reversible adiabatic expansion pathway?",
+    "options": [
+      "Entropy of the system (ΔS = 0)",
+      "Temperature of the system (ΔT = 0)",
+      "Pressure of the gas sample (ΔP = 0)",
+      "Volume of the container (ΔV = 0)"
+    ],
+    "answer": 0,
+    "explanation": "In a reversible adiabatic process, no heat is exchanged (q_rev = 0); because dS = dq_rev / T, the process is isentropic (constant entropy).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L100Q10",
+    "question": "What unified statement embodies Le Chatelier's principle and the Second Law of Thermodynamics?",
+    "options": [
+      "Systems spontaneously minimize total energy and entropy",
+      "Systems shift to oppose perturbations, maximizing entropy",
+      "Chemical equilibrium only occurs in the complete absence of heat",
+      "Reactions must reach one hundred percent product conversion"
+    ],
+    "answer": 1,
+    "explanation": "A system at equilibrium resides at an entropy maximum; perturbations induce shifts that restore equilibrium, maximizing total universe entropy.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  }
+]

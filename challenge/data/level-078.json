@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L078Q1",
+    "question": "How is the retention factor (Rf value) calculated in thin-layer chromatography (TLC)?",
+    "options": [
+      "Solvent front distance divided by spot distance",
+      "Total elapsed development time divided by sample mass",
+      "Diameter of the separated spot divided by plate width",
+      "Distance travelled by spot divided by distance of solvent front"
+    ],
+    "answer": 3,
+    "explanation": "The Rf value is defined as the distance moved by the solute spot divided by the total distance moved by the solvent front.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L078Q2",
+    "question": "Why must the origin baseline on a chromatography plate always be drawn in pencil rather than pen ink?",
+    "options": [
+      "Graphite pencil is insoluble and will not dissolve in solvent",
+      "Pen ink contains iron particles that damage the silica plate",
+      "Pencil graphite acts as an active catalyst for spot migration",
+      "Pen ink reflects ultraviolet light, ruining digital imaging"
+    ],
+    "answer": 0,
+    "explanation": "Pencil graphite is non-pigmented and insoluble; pen ink contains soluble dyes that would dissolve and travel with the solvent front.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L078Q3",
+    "question": "Why must the solvent level in the developing chamber be kept below the pencil baseline spot?",
+    "options": [
+      "To allow atmospheric air to circulate beneath the silica layer",
+      "To prevent sample spots from dissolving into the solvent pool",
+      "To accelerate the capillary travel rate of ascending solvent",
+      "To keep the bottom edge of the plate from curling in solvent"
+    ],
+    "answer": 1,
+    "explanation": "If the solvent level is above the baseline, the sample spots dissolve into the bulk solvent instead of migrating up the plate.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L078Q4",
+    "question": "Which chemical reagent is sprayed onto chromatograms to locate colourless amino acid spots?",
+    "options": [
+      "Acidified potassium dichromate solution",
+      "Phenolphthalein indicator solution",
+      "Ninhydrin reagent solution",
+      "Tollens' ammoniacal silver nitrate"
+    ],
+    "answer": 2,
+    "explanation": "Ninhydrin reacts with primary amino acids upon gentle heating to produce a distinctive purple-blue compound (Ruhemann's purple).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L078Q5",
+    "question": "In silica gel thin-layer chromatography, which solute component travels furthest up the plate?",
+    "options": [
+      "The most polar compound that hydrogen-bonds strongly to silica",
+      "The component with the largest molecular weight and highest density",
+      "The ionic compound that forms salts with the silica stationary phase",
+      "The least polar compound with highest affinity for mobile phase"
+    ],
+    "answer": 3,
+    "explanation": "Silica gel is strongly polar; less polar solutes interact weakly with silica and partition more into the moving solvent, yielding higher Rf values.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L078Q6",
+    "question": "What physical property difference enables the separation of miscible liquids by fractional distillation?",
+    "options": [
+      "Significant differences in boiling points of the components",
+      "Different diffusion rates across membranes",
+      "Opposing electrical charges under an applied voltage field",
+      "Variations in optical rotation of plane-polarized light"
+    ],
+    "answer": 0,
+    "explanation": "Fractional distillation separates miscible liquids with close boiling points through repeated vaporization-condensation cycles up a fractionating column.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L078Q7",
+    "question": "What is the primary role of glass beads or projections inside a fractionating column?",
+    "options": [
+      "They chemically filter non-volatile organic impurities",
+      "They provide large surface area for repeated condensation cycles",
+      "They prevent hot liquid from rising into the condenser tube",
+      "They absorb excess heat to prevent mixture from violent boiling"
+    ],
+    "answer": 1,
+    "explanation": "The packing material increases internal surface area, allowing cooler descending liquid to exchange heat with rising vapor (repeated theoretical plates).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L078Q8",
+    "question": "What visual proof confirms the purity of an organic solid following recrystallization?",
+    "options": [
+      "A wide melting range spanning more than 10 °C",
+      "A lower melting point than recorded in literature tables",
+      "A sharp, distinct melting point matching literature values",
+      "Spontaneous boiling when placed on a room-temperature bench"
+    ],
+    "answer": 2,
+    "explanation": "Pure crystalline solids melt over a sharp, narrow temperature range (within 0.5–1 °C) identical to standard literature values.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L078Q9",
+    "question": "Why is a developing chamber covered with a lid during paper or thin-layer chromatography?",
+    "options": [
+      "To saturate chamber with solvent vapour, preventing evaporation",
+      "To block ambient room light that causes photodecomposition of silica",
+      "To create a vacuum that pulls solvent upward by reduced pressure",
+      "To prevent poisonous oxygen gas from oxidizing the moving spots"
+    ],
+    "answer": 0,
+    "explanation": "Covering the chamber saturates the air with solvent vapour, preventing uneven solvent evaporation from the plate as the front advances.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L078Q10",
+    "question": "How does an impure substance affect the melting point of a crystalline organic solid?",
+    "options": [
+      "It elevates the melting point and sharpens the melting range",
+      "It completely prevents the substance from ever melting",
+      "It causes the solid to vaporize directly without any liquid phase",
+      "It lowers the melting point and broadens the melting range"
+    ],
+    "answer": 3,
+    "explanation": "Impurities disrupt the orderly crystalline lattice, requiring less thermal energy to disrupt bonding (melting point depression) and broadening the range.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  }
+]

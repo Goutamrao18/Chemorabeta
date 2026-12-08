@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L055Q1",
+    "question": "What is an alkali in chemical terminology?",
+    "options": [
+      "A water-soluble base",
+      "An insoluble metal oxide",
+      "A neutral salt crystal",
+      "A concentrated strong acid"
+    ],
+    "answer": 0,
+    "explanation": "An alkali is a base that dissolves in water to produce hydroxide ions (OH-).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L055Q2",
+    "question": "What is the common household name for solid sodium hydroxide (NaOH)?",
+    "options": [
+      "Slaked lime (calcium hydroxide)",
+      "Lye or caustic soda",
+      "Washing soda (sodium carbonate)",
+      "Baking soda (bicarbonate)"
+    ],
+    "answer": 1,
+    "explanation": "Sodium hydroxide is commercially known as lye or caustic soda and is used in soap-making and drain cleaning.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L055Q3",
+    "question": "Which base is commonly used in over-the-counter antacid medications to neutralize stomach acid?",
+    "options": [
+      "Sodium hydroxide",
+      "Potassium hydroxide",
+      "Magnesium hydroxide",
+      "Ammonium hydroxide"
+    ],
+    "answer": 2,
+    "explanation": "Magnesium hydroxide (Mg(OH)2, milk of magnesia) is an insoluble weak base safe for relieving heartburn.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L055Q4",
+    "question": "What is limewater chemically?",
+    "options": [
+      "Pure water mixed with lime fruit juice",
+      "A solution of sodium chloride salt",
+      "A suspension of calcium carbonate",
+      "A dilute aqueous calcium hydroxide solution"
+    ],
+    "answer": 3,
+    "explanation": "Limewater is a clear dilute solution of calcium hydroxide (Ca(OH)2), used to test for carbon dioxide.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L055Q5",
+    "question": "Why turns limewater milky when carbon dioxide gas is bubbled through it?",
+    "options": [
+      "Insoluble calcium carbonate precipitates out",
+      "Calcium hydroxide dissolves completely into gas",
+      "Calcium metal forms a floating silver mirror",
+      "The solution boils vigorously and foams up"
+    ],
+    "answer": 0,
+    "explanation": "Reaction of CO2 with Ca(OH)2 produces white insoluble calcium carbonate (CaCO3) precipitate.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L055Q6",
+    "question": "Which weak base is widely used in household window cleaning sprays?",
+    "options": [
+      "Sulfuric acid",
+      "Ammonia solution",
+      "Sodium hydroxide",
+      "Calcium oxide"
+    ],
+    "answer": 1,
+    "explanation": "Dilute aqueous ammonia (NH3/NH4OH) cleans glass surfaces without leaving streaks or mineral residue.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L055Q7",
+    "question": "What is the chemical name of quicklime, produced by heating limestone?",
+    "options": [
+      "Calcium carbonate",
+      "Calcium hydroxide",
+      "Calcium oxide",
+      "Calcium sulfate"
+    ],
+    "answer": 2,
+    "explanation": "Heating calcium carbonate drives off CO2, leaving quicklime, which is calcium oxide (CaO).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L055Q8",
+    "question": "What happens when quicklime (CaO) is treated with a small amount of water?",
+    "options": [
+      "It absorbs heat and freezes",
+      "It decomposes violently into metallic calcium",
+      "It undergoes nuclear fusion",
+      "It slakes exothermically into Ca(OH)2"
+    ],
+    "answer": 3,
+    "explanation": "CaO + H2O -> Ca(OH)2 is an intensely exothermic reaction known as the slaking of lime.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L055Q9",
+    "question": "What is the chemical formula of baking soda?",
+    "options": [
+      "Sodium bicarbonate (NaHCO3)",
+      "Sodium carbonate (Na2CO3)",
+      "Sodium hydroxide (NaOH)",
+      "Sodium chloride (NaCl)"
+    ],
+    "answer": 0,
+    "explanation": "Baking soda is sodium hydrogen carbonate (sodium bicarbonate, NaHCO3).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L055Q10",
+    "question": "Why are strong bases like NaOH stored in plastic bottles rather than ground-glass stoppered bottles?",
+    "options": [
+      "Base vapors explode under dark glass",
+      "Bases slowly dissolve glass and fuse stoppers",
+      "Bases freeze solid when touching glass",
+      "Plastic accelerates hydroxide ionization"
+    ],
+    "answer": 1,
+    "explanation": "Alkaline solutions react slowly with silica (SiO2) in glass, forming silicates that cement ground-glass stoppers shut.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L002Q1",
+    "question": "Which of the following processes is an example of a chemical change?",
+    "options": [
+      "Tearing a sheet of loose paper",
+      "Melting an ice cube in a cup",
+      "Rusting of an iron garden nail",
+      "Crushing a sugar cube to powder"
+    ],
+    "answer": 2,
+    "explanation": "Rusting forms a new chemical compound, hydrated iron oxide, making it a chemical change.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L002Q2",
+    "question": "Why is chopping a wooden log into smaller kindling considered a physical change?",
+    "options": [
+      "A new chemical compound forms",
+      "Thermal energy is released",
+      "Wood atoms turn into carbon",
+      "The chemical identity is unchanged"
+    ],
+    "answer": 3,
+    "explanation": "Chopping wood alters its shape and size without altering its chemical composition.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L002Q3",
+    "question": "Which everyday process is an example of a physical change?",
+    "options": [
+      "Dissolving table sugar in warm water",
+      "Baking bread dough in an oven",
+      "Burning a wax candle flame",
+      "Frying a chicken egg in a pan"
+    ],
+    "answer": 0,
+    "explanation": "Dissolving sugar is physical because sugar can be retrieved unchanged by evaporating water.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L002Q4",
+    "question": "What observation shows that baking bread in an oven is a chemical change?",
+    "options": [
+      "The dough warms to oven temperature",
+      "New aromas and a brown crust form",
+      "Steam condenses above the oven door",
+      "The dough takes the shape of the pan"
+    ],
+    "answer": 1,
+    "explanation": "Baking causes chemical reactions that produce new substances, altering odor, color, and texture.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L002Q5",
+    "question": "Which of these changes can be classified as a physical change?",
+    "options": [
+      "Fresh milk souring at room temperature",
+      "A shiny silver spoon tarnishing over time",
+      "Liquid water freezing into ice cubes",
+      "Digestive enzymes breaking down food"
+    ],
+    "answer": 2,
+    "explanation": "Freezing water changes its physical state without creating any new chemical substance.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L002Q6",
+    "question": "Why is burning a wooden match classified as a chemical change?",
+    "options": [
+      "The wooden match becomes smaller",
+      "The match undergoes a phase change",
+      "The ash can easily be turned to wood",
+      "New substances like ash and smoke form"
+    ],
+    "answer": 3,
+    "explanation": "Combustion breaks chemical bonds in wood, producing new substances such as ash and carbon dioxide.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L002Q7",
+    "question": "What is true about any pure physical change?",
+    "options": [
+      "No new chemical substance is formed",
+      "Atoms are rearranged into new bonds",
+      "Mass is completely destroyed by heat",
+      "Electrons are converted into protons"
+    ],
+    "answer": 0,
+    "explanation": "Physical changes alter appearance or state while keeping the chemical identity intact.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L002Q8",
+    "question": "Which observation gives clear evidence that a chemical reaction took place?",
+    "options": [
+      "A solid dissolves into liquid solvent",
+      "A gas bubbles out and a new odor forms",
+      "A metal bar warms up when held in hand",
+      "A liquid boils into steam when heated"
+    ],
+    "answer": 1,
+    "explanation": "The sudden formation of gas bubbles and a new color indicates the creation of new substances.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L002Q9",
+    "question": "What type of change takes place when an iron gate rusts in damp air?",
+    "options": [
+      "A physical change in size only",
+      "A temporary phase transition",
+      "A chemical reaction with oxygen",
+      "A simple mechanical breakdown"
+    ],
+    "answer": 2,
+    "explanation": "Rusting is a chemical oxidation reaction between iron metal, oxygen, and atmospheric moisture.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L002Q10",
+    "question": "Which of these changes can be reversed by cooling the substance down?",
+    "options": [
+      "Frying a scrambled egg in a pan",
+      "Burning dry charcoal on a grill",
+      "Baking soft cookie dough in an oven",
+      "Melting solid candle wax into liquid"
+    ],
+    "answer": 3,
+    "explanation": "Melted wax solidifies back into solid wax when heat is removed, making it a reversible physical change.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  }
+]

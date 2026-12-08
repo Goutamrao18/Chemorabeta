@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L016Q1",
+    "question": "How does a neutral magnesium atom form a magnesium ion (Mg2+)?",
+    "options": [
+      "By gaining two protons in the nucleus",
+      "By losing two outer-shell electrons",
+      "By gaining two outer-shell electrons",
+      "By losing two neutrons from its core"
+    ],
+    "answer": 1,
+    "explanation": "Losing two negative electrons leaves a net charge of +2 because proton numbers remain unchanged.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L016Q2",
+    "question": "What is the general term for a positively charged ion?",
+    "options": [
+      "Anion",
+      "Isotope",
+      "Cation",
+      "Positron"
+    ],
+    "answer": 2,
+    "explanation": "A cation is a positive ion formed when an atom loses one or more electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L016Q3",
+    "question": "How does a neutral chlorine atom become a chloride ion (Cl-)?",
+    "options": [
+      "By losing one proton from the nucleus",
+      "By losing one electron from its shell",
+      "By gaining one proton into the nucleus",
+      "By gaining one electron into its shell"
+    ],
+    "answer": 3,
+    "explanation": "Gaining an additional negatively charged electron gives chlorine a net charge of -1.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L016Q4",
+    "question": "An ion of calcium has 20 protons and 18 electrons. What is its net charge?",
+    "options": [
+      "+2",
+      "-2",
+      "+1",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "Net charge equals protons minus electrons: 20 - 18 = +2.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L016Q5",
+    "question": "What is the net charge of an oxide ion with 8 protons and 10 electrons?",
+    "options": [
+      "+2",
+      "-2",
+      "-1",
+      "+1"
+    ],
+    "answer": 1,
+    "explanation": "With 8 positive protons and 10 negative electrons, the net charge is 8 - 10 = -2.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L016Q6",
+    "question": "Why do metals typically form cations during chemical reactions?",
+    "options": [
+      "They have high electron affinities",
+      "They easily attract extra electrons",
+      "They readily lose valence electrons",
+      "They gain protons through friction"
+    ],
+    "answer": 2,
+    "explanation": "Metals have few valence electrons and low ionization energies, allowing them to lose electrons readily.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L016Q7",
+    "question": "What happens to the size of an atom when it loses electrons to form a cation?",
+    "options": [
+      "The ionic radius remains identical",
+      "The ionic radius expands slightly",
+      "The ionic radius triples in volume",
+      "The ionic radius becomes smaller"
+    ],
+    "answer": 3,
+    "explanation": "Losing electrons reduces electron-electron repulsion and often sheds an outer shell, shrinking the radius.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L016Q8",
+    "question": "Which of the following is an anion?",
+    "options": [
+      "Sulfide ion",
+      "Sodium ion",
+      "Calcium ion",
+      "Aluminum ion"
+    ],
+    "answer": 0,
+    "explanation": "Sulfide (S2-) carries a negative charge, which classifies it as an anion.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L016Q9",
+    "question": "Can an atom become an ion by transferring protons during a chemical reaction?",
+    "options": [
+      "Yes, protons move easily between atoms",
+      "Yes, whenever strong acids react",
+      "No, only valence electrons are transferred",
+      "No, protons are destroyed during reactions"
+    ],
+    "answer": 2,
+    "explanation": "Protons are bound tightly inside the nucleus by nuclear forces; chemical reactions only involve electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L016Q10",
+    "question": "An aluminum ion (Al3+) has atomic number 13. How many electrons does it contain?",
+    "options": [
+      "13 electrons",
+      "10 electrons",
+      "16 electrons",
+      "3 electrons"
+    ],
+    "answer": 1,
+    "explanation": "Aluminum starts with 13 electrons and loses 3 electrons to form Al3+, leaving 10 electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  }
+]

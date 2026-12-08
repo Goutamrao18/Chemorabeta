@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L093Q1",
+    "question": "What is the Henderson-Hasselbalch equation used to calculate the pH of a buffer solution?",
+    "options": [
+      "pH = pKa + log([A-] / [HA])",
+      "pH = pKa - log([A-] / [HA])",
+      "pH = pKa + log([HA] / [A-])",
+      "pH = pKa · log([A-] / [HA])"
+    ],
+    "answer": 0,
+    "explanation": "The Henderson-Hasselbalch equation is derived from Ka: taking negative logs yields pH = pKa + log([conjugate base] / [weak acid]).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L093Q2",
+    "question": "At what point in a weak acid-strong base titration does pH equal pKa of the weak acid?",
+    "options": [
+      "At the initial start before adding base",
+      "At the exact half-equivalence point",
+      "At the stoichiometric equivalence point",
+      "When excess base doubles the volume"
+    ],
+    "answer": 1,
+    "explanation": "At the half-equivalence point, exactly half the weak acid has been neutralized, so [A-] = [HA], making log([A-]/[HA]) = 0 and pH = pKa.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L093Q3",
+    "question": "Why is the first acid dissociation constant (Ka1) of phosphoric acid (H3PO4) vastly greater than Ka2 and Ka3?",
+    "options": [
+      "H3PO4 molecules have higher molar mass than phosphate anions",
+      "Ka2 involves breaking covalent double bonds rather than single bonds",
+      "Removing H+ from a negative anion is electrostatically harder",
+      "Water cannot solvate doubly charged hydrogen phosphate ions"
+    ],
+    "answer": 2,
+    "explanation": "It is much more difficult electrostatically to pull a positive proton away from an already negatively charged anion (H2PO4- or HPO4 2-).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L093Q4",
+    "question": "Why is an aqueous solution of sodium ethanoate (CH3COONa) slightly basic (pH > 7)?",
+    "options": [
+      "Sodium ions hydrolyze water to produce hydronium ions",
+      "Sodium ethanoate decomposes completely into solid sodium oxide",
+      "Ethanoate ions are inert and cannot interact with water",
+      "Ethanoate ions hydrolyze water to generate hydroxide ions"
+    ],
+    "answer": 3,
+    "explanation": "The conjugate base of a weak acid hydrolyzes water: CH3COO- + H2O ⇌ CH3COOH + OH-, producing excess OH- ions.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L093Q5",
+    "question": "Why is an aqueous solution of ammonium chloride (NH4Cl) slightly acidic (pH < 7)?",
+    "options": [
+      "Ammonium ions donate protons to water, producing H3O+",
+      "Chloride ions react with water to produce hydrochloric acid",
+      "Ammonium chloride precipitates insoluble hydroxide salts",
+      "Chloride ions abstract hydroxide ions from water molecules"
+    ],
+    "answer": 0,
+    "explanation": "NH4+ is the conjugate acid of weak base NH3; it hydrolyzes water (NH4+ + H2O ⇌ NH3 + H3O+), yielding an acidic solution.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L093Q6",
+    "question": "When does an equimolar buffer solution possess its maximum buffer capacity?",
+    "options": [
+      "When pH differs from pKa by more than three units",
+      "When pH equals the pKa of the weak acid system",
+      "When the weak acid is completely converted to salt",
+      "When the solution is diluted with pure water ten-fold"
+    ],
+    "answer": 1,
+    "explanation": "Buffer capacity is maximized when [acid] = [conjugate base], which occurs when pH = pKa, giving equal capacity against added acid and base.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L093Q7",
+    "question": "What term describes an ion or molecule that can act as both an acid and a base (e.g., HCO3-)?",
+    "options": [
+      "Aprotic species",
+      "Hydrophobic species",
+      "Amphiprotic species",
+      "Autocatalytic species"
+    ],
+    "answer": 2,
+    "explanation": "An amphiprotic species can either donate a proton (acting as an acid) or accept a proton (acting as a base).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L093Q8",
+    "question": "How are the acid dissociation constant (Ka) and base dissociation constant (Kb) of a conjugate pair related at 25 °C?",
+    "options": [
+      "Ka / Kb = Kw",
+      "Ka + Kb = 14.0",
+      "Ka - Kb = Kw",
+      "Ka · Kb = Kw"
+    ],
+    "answer": 3,
+    "explanation": "For any conjugate acid-base pair in water, the product of their dissociation constants equals the autoionization constant of water: Ka · Kb = Kw = 1.0 × 10^-14.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L093Q9",
+    "question": "What is the pH of a buffer containing 0.10 M ethanoic acid and 0.10 M sodium ethanoate if pKa = 4.76?",
+    "options": [
+      "pH = 4.76 exactly",
+      "pH = 7.00 exactly",
+      "pH = 1.00 exactly",
+      "pH = 9.52 exactly"
+    ],
+    "answer": 0,
+    "explanation": "From Henderson-Hasselbalch, pH = pKa + log(0.10 / 0.10) = 4.76 + log(1) = 4.76 + 0 = 4.76.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L093Q10",
+    "question": "How many distinct inflection points (equivalence points) appear in the titration curve of H3PO4 with NaOH?",
+    "options": [
+      "One sharp inflection point",
+      "Four distinct inflection points",
+      "Two well-defined inflection points",
+      "Zero inflection points (smooth line)"
+    ],
+    "answer": 2,
+    "explanation": "Ka1 (7.5×10^-3) and Ka2 (6.2×10^-8) yield two distinct titration curve steps; Ka3 (4.2×10^-13) is too weak to produce a detectable third step.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  }
+]

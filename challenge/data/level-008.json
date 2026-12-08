@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L008Q1",
+    "question": "What does the state symbol (aq) written after a chemical formula mean?",
+    "options": [
+      "The substance is an insoluble solid",
+      "The substance is a pure molten liquid",
+      "The substance is an atmospheric gas",
+      "The substance is dissolved in water"
+    ],
+    "answer": 3,
+    "explanation": "The symbol (aq) stands for aqueous, meaning the substance is dissolved in water.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L008Q2",
+    "question": "What is the chemical symbol for sodium, derived from its Latin root natrium?",
+    "options": [
+      "Na",
+      "So",
+      "Sd",
+      "Sm"
+    ],
+    "answer": 0,
+    "explanation": "The chemical symbol for sodium is Na, from the Latin name natrium.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L008Q3",
+    "question": "What is the chemical symbol for iron, derived from its Latin root ferrum?",
+    "options": [
+      "Ir",
+      "Fe",
+      "In",
+      "Fn"
+    ],
+    "answer": 1,
+    "explanation": "The chemical symbol for iron is Fe, from the Latin name ferrum.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L008Q4",
+    "question": "What is the chemical symbol for potassium, derived from the Latin root kalium?",
+    "options": [
+      "P",
+      "Pt",
+      "K",
+      "Po"
+    ],
+    "answer": 2,
+    "explanation": "The symbol for potassium is K, from its Latin name kalium (P is phosphorus).",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L008Q5",
+    "question": "What is the difference between NaCl(l) and NaCl(aq)?",
+    "options": [
+      "NaCl(l) is dissolved in water; NaCl(aq) is molten",
+      "NaCl(l) is solid rock salt; NaCl(aq) is vapor gas",
+      "NaCl(l) has no sodium ions; NaCl(aq) has no salt",
+      "NaCl(l) is molten liquid; NaCl(aq) is in water"
+    ],
+    "answer": 3,
+    "explanation": "NaCl(l) is pure liquid (molten) salt, whereas NaCl(aq) is salt dissolved in water.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L008Q6",
+    "question": "Which of the following elements naturally exists as a diatomic gas, O2?",
+    "options": [
+      "Oxygen",
+      "Helium",
+      "Argon",
+      "Neon"
+    ],
+    "answer": 0,
+    "explanation": "Oxygen naturally exists as diatomic molecules consisting of two bonded oxygen atoms (O2).",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L008Q7",
+    "question": "Which metallic element is a liquid at standard room temperature (25 °C)?",
+    "options": [
+      "Iron metal",
+      "Mercury",
+      "Copper metal",
+      "Silver metal"
+    ],
+    "answer": 1,
+    "explanation": "Mercury (Hg) is the only transition metal that is a liquid at room temperature.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L008Q8",
+    "question": "What is the chemical symbol for gold, derived from the Latin term aurum?",
+    "options": [
+      "Ag",
+      "Gd",
+      "Au",
+      "Go"
+    ],
+    "answer": 2,
+    "explanation": "Gold's symbol Au comes from the Latin word aurum (Ag is silver).",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L008Q9",
+    "question": "What state symbol represents a gas released during a chemical reaction?",
+    "options": [
+      "(s)",
+      "(l)",
+      "(aq)",
+      "(g)"
+    ],
+    "answer": 3,
+    "explanation": "The state symbol (g) indicates that a substance is in the gaseous state.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L008Q10",
+    "question": "What is the chemical symbol for silver, derived from the Latin root argentum?",
+    "options": [
+      "Si",
+      "Sl",
+      "Ag",
+      "Sv"
+    ],
+    "answer": 2,
+    "explanation": "Silver's chemical symbol is Ag, derived from the Latin word argentum.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  }
+]

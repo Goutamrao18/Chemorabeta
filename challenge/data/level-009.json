@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L009Q1",
+    "question": "What is the fundamental rule of the Law of Conservation of Mass?",
+    "options": [
+      "Mass cannot be created or destroyed in a reaction",
+      "Total mass always increases as substances warm up",
+      "Mass turns completely into volume when gas forms",
+      "Reactants lose half their mass during dissolution"
+    ],
+    "answer": 0,
+    "explanation": "Mass is neither created nor destroyed during a chemical reaction; atoms are only rearranged.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L009Q2",
+    "question": "In the word equation: carbon + oxygen -> carbon dioxide, what are the reactants?",
+    "options": [
+      "Carbon dioxide product gas",
+      "Carbon and oxygen reactants",
+      "Atmospheric oxygen alone",
+      "The reaction arrow symbol"
+    ],
+    "answer": 1,
+    "explanation": "Reactants are the starting substances on the left side of the equation that undergo chemical change.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L009Q3",
+    "question": "In the word equation: hydrogen + oxygen -> water, what is the product?",
+    "options": [
+      "Only the hydrogen gas",
+      "Only the oxygen gas",
+      "Water formed at the end",
+      "Both hydrogen and oxygen"
+    ],
+    "answer": 2,
+    "explanation": "Products are the new substances shown on the right side of the reaction arrow.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L009Q4",
+    "question": "Why does a reaction between baking soda and vinegar seem to lose mass in an open cup?",
+    "options": [
+      "The atoms inside the cup are destroyed",
+      "Vinegar turns into a solid residue",
+      "The liquid loses weight as it cools",
+      "Carbon dioxide gas escapes into the room"
+    ],
+    "answer": 3,
+    "explanation": "In an open system, product gas escapes into the air, resulting in a lower measured mass.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L009Q5",
+    "question": "If 10 g of substance A reacts completely with 5 g of substance B in a closed bottle, what is the mass of product?",
+    "options": [
+      "Exactly 15 grams",
+      "Less than 10 grams",
+      "More than 20 grams",
+      "Exactly 50 grams"
+    ],
+    "answer": 0,
+    "explanation": "By conservation of mass in a closed system, 10 g + 5 g = 15 g of products.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L009Q6",
+    "question": "What does the reaction arrow (->) in a chemical equation mean?",
+    "options": [
+      "Indicates equal temperature on both sides",
+      "Indicates reactants transform into products",
+      "Indicates complete dissolution into a solvent",
+      "Indicates greater density in final products"
+    ],
+    "answer": 1,
+    "explanation": "The arrow in a chemical equation indicates the direction of change, read as yields or produces.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L009Q7",
+    "question": "An iron nail rusts inside a sealed, airtight glass bottle. What happens to the total mass?",
+    "options": [
+      "Total mass increases as rust forms",
+      "Total mass decreases as oxygen reacts",
+      "Total mass remains completely unchanged",
+      "Total mass drops to zero after reaction"
+    ],
+    "answer": 2,
+    "explanation": "In a sealed system, no matter can enter or leave, so the total mass remains strictly constant.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L009Q8",
+    "question": "Why does burning a wooden log leave an ash pile with much less mass than the log?",
+    "options": [
+      "Atoms are destroyed during combustion",
+      "Wood contains zero mass before burning",
+      "The missing mass was absorbed into earth",
+      "Most mass escaped as gases and smoke"
+    ],
+    "answer": 3,
+    "explanation": "Combustion produces carbon dioxide and water vapor that escape into the air, reducing ash mass.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L009Q9",
+    "question": "Why must mass conservation experiments with gas products be performed in a sealed flask?",
+    "options": [
+      "To keep room light from spoiling the sample",
+      "To maintain an absolute vacuum in the flask",
+      "To heat the glassware without using a flame",
+      "To prevent gas products escaping into the air"
+    ],
+    "answer": 3,
+    "explanation": "A sealed container prevents gaseous products from leaving, allowing all mass to be accounted for.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L009Q10",
+    "question": "In the reaction: methane + oxygen -> carbon dioxide + water, what are the products?",
+    "options": [
+      "Only methane and oxygen",
+      "Only carbon dioxide and methane",
+      "Carbon dioxide and water",
+      "Only water and oxygen"
+    ],
+    "answer": 2,
+    "explanation": "Carbon dioxide and water are written on the right side of the arrow and are the products.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  }
+]

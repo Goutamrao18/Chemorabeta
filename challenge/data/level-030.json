@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L030Q1",
+    "question": "What is the chemical definition of electronegativity?",
+    "options": [
+      "The net positive charge found in a nucleus",
+      "The energy needed to remove a valence lepton",
+      "The total number of shared electron bonds",
+      "The ability of an atom to attract bond pairs"
+    ],
+    "answer": 3,
+    "explanation": "Electronegativity measures the relative tendency of an atom to attract shared electron pairs in a chemical bond.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L030Q2",
+    "question": "Which element is assigned the highest value (3.98) on the Pauling electronegativity scale?",
+    "options": [
+      "Fluorine",
+      "Oxygen",
+      "Chlorine",
+      "Helium"
+    ],
+    "answer": 0,
+    "explanation": "Fluorine has the highest electronegativity due to its small radius and strong effective nuclear charge.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L030Q3",
+    "question": "What is the general trend in electronegativity across a period from left to right?",
+    "options": [
+      "Electronegativity decreases steadily",
+      "Electronegativity increases steadily",
+      "Electronegativity remains constant",
+      "Electronegativity drops to zero"
+    ],
+    "answer": 1,
+    "explanation": "Greater nuclear pull and smaller radius across a period enable atoms to attract bonding electrons more effectively.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L030Q4",
+    "question": "Why do noble gases generally lack assigned electronegativity values on the Pauling scale?",
+    "options": [
+      "They have too many nuclear protons to bond",
+      "They are solid crystals under room temp",
+      "They rarely form chemical bonds with atoms",
+      "Their electronegativity value exceeds 10.0"
+    ],
+    "answer": 2,
+    "explanation": "Electronegativity applies to atoms sharing electrons in bonds, and noble gases rarely form covalent bonds.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L030Q5",
+    "question": "Where on the periodic table are the elements with the highest metallic character found?",
+    "options": [
+      "At the top right corner",
+      "In the center d-block",
+      "Along the metalloid line",
+      "At the bottom left corner"
+    ],
+    "answer": 3,
+    "explanation": "Metallic character increases to the left and down, peaking at cesium and francium.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L030Q6",
+    "question": "What is the relationship between metallic character and electronegativity?",
+    "options": [
+      "They are inversely related across the table",
+      "They are directly proportional to each other",
+      "They follow identical upward diagonal paths",
+      "They have no observable periodic correlation"
+    ],
+    "answer": 0,
+    "explanation": "Metals easily lose electrons (low electronegativity), while nonmetals attract electrons (high electronegativity).",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L030Q7",
+    "question": "Which element among carbon, silicon, and lead has the greatest metallic character?",
+    "options": [
+      "Carbon",
+      "Lead",
+      "Silicon",
+      "Germanium"
+    ],
+    "answer": 1,
+    "explanation": "Descending Group 14 transitions from nonmetal (carbon) to metalloid (silicon) to dense metal (lead).",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L030Q8",
+    "question": "What type of chemical bond forms between two atoms with a very large electronegativity difference (> 2.0)?",
+    "options": [
+      "Nonpolar covalent bond",
+      "Metallic lattice bond",
+      "An ionic bond",
+      "A hydrogen bond"
+    ],
+    "answer": 2,
+    "explanation": "A large electronegativity difference causes complete electron transfer, producing an ionic bond.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L030Q9",
+    "question": "Which nonmetal in Period 2 is second only to fluorine in electronegativity?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon",
+      "Chlorine"
+    ],
+    "answer": 0,
+    "explanation": "Oxygen has an electronegativity of 3.44 on the Pauling scale, second only to fluorine.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L030Q10",
+    "question": "How does atomic radius correlate with electronegativity across the periodic table?",
+    "options": [
+      "Larger atoms always have higher electronegativity",
+      "Radius and electronegativity show no relationship",
+      "Both increase together down every periodic group",
+      "Smaller atoms generally have higher electronegativity"
+    ],
+    "answer": 3,
+    "explanation": "In smaller atoms, bonded valence electrons are closer to the positive nucleus and experience stronger attraction.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  }
+]

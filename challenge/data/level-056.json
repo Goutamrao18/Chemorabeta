@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L056Q1",
+    "question": "What fundamental distinction defines a strong acid compared to a weak acid?",
+    "options": [
+      "A strong acid is always more concentrated",
+      "A strong acid dissociates completely in water",
+      "A strong acid contains more total oxygen",
+      "A strong acid has a much higher boiling point"
+    ],
+    "answer": 1,
+    "explanation": "Acid strength refers to the degree of ionization; strong acids dissociate ~100% into ions in water.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L056Q2",
+    "question": "Which of the following is a strong acid?",
+    "options": [
+      "Acetic acid (CH3COOH)",
+      "Carbonic acid (H2CO3)",
+      "Hydrochloric acid (HCl)",
+      "Citric acid (C6H8O7)"
+    ],
+    "answer": 2,
+    "explanation": "Hydrochloric acid (HCl) is a strong monoprotic mineral acid that ionizes completely in aqueous solution.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L056Q3",
+    "question": "Which of the following is classified as a weak acid?",
+    "options": [
+      "Sulfuric acid (H2SO4)",
+      "Nitric acid (HNO3)",
+      "Hydrochloric acid (HCl)",
+      "Acetic acid (CH3COOH)"
+    ],
+    "answer": 3,
+    "explanation": "Acetic acid only partially ionizes in water (< 2% dissociation in typical dilute solutions).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L056Q4",
+    "question": "What type of chemical arrow is used when writing the dissociation of a weak acid in water?",
+    "options": [
+      "Reversible equilibrium arrows (⇌)",
+      "Single forward reaction arrow (→)",
+      "Resonance double-headed arrow (↔)",
+      "Curved mechanism electron arrow"
+    ],
+    "answer": 0,
+    "explanation": "Weak acid ionization does not go to completion; it reaches a dynamic reversible equilibrium (HA + H2O <=> H3O+ + A-).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L056Q5",
+    "question": "What equilibrium constant quantifies the ionization strength of a weak acid?",
+    "options": [
+      "Solubility product (Ksp)",
+      "Acid dissociation constant (Ka)",
+      "Rate velocity constant (k)",
+      "Gas ideal constant (R)"
+    ],
+    "answer": 1,
+    "explanation": "The acid dissociation constant (Ka = [H+][A-]/[HA]) measures the quantitative extent of ionization.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L056Q6",
+    "question": "How does a higher Ka value relate to acid strength?",
+    "options": [
+      "Higher Ka means weaker acid",
+      "Higher Ka means slower reaction",
+      "Higher Ka means stronger acid",
+      "Ka is unrelated to acid strength"
+    ],
+    "answer": 2,
+    "explanation": "A larger Ka value indicates greater equilibrium dissociation into hydronium ions, meaning a stronger acid.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L056Q7",
+    "question": "Which of the following is a strong base?",
+    "options": [
+      "Ammonia (NH3)",
+      "Magnesium hydroxide",
+      "Magnesium hydroxide (Mg(OH)2)",
+      "Sodium hydroxide (NaOH)"
+    ],
+    "answer": 3,
+    "explanation": "Sodium hydroxide (NaOH) dissociates completely into Na+ and OH- ions in water.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L056Q8",
+    "question": "Why does 0.10 M HCl have a lower pH than 0.10 M CH3COOH despite having the same molarity?",
+    "options": [
+      "HCl ionizes completely; acetic acid ionizes partially",
+      "Acetic acid contains fewer total hydrogen atoms",
+      "Hydrochloric acid is more viscous than vinegar",
+      "Acetic acid evaporates rapidly from solution"
+    ],
+    "answer": 0,
+    "explanation": "Because HCl dissociates 100%, its [H+] is 0.10 M (pH 1), while acetic acid yields only ~0.0013 M [H+] (pH 2.9).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L056Q9",
+    "question": "What is the relationship between the strength of an acid and the strength of its conjugate base?",
+    "options": [
+      "A strong acid forms a strong conjugate base",
+      "Conjugate strength is identical to the acid",
+      "A stronger acid forms a weaker conjugate base",
+      "There is no chemical relationship between them"
+    ],
+    "answer": 2,
+    "explanation": "The stronger the acid, the more easily it gives up its proton, meaning its conjugate base has very little affinity for protons.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L056Q10",
+    "question": "Which species is the conjugate base of hydrochloric acid (HCl)?",
+    "options": [
+      "Hydride ion (H-)",
+      "Chloride ion (Cl-)",
+      "Chlorate ion (ClO3-)",
+      "Hydroxide ion (OH-)"
+    ],
+    "answer": 1,
+    "explanation": "Removing a proton from HCl leaves the chloride anion (Cl-), an exceptionally weak conjugate base.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  }
+]

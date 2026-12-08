@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L060Q1",
+    "question": "What is a buffer solution?",
+    "options": [
+      "A solution with pH exactly equal to 0",
+      "A solution that permanently neutralizes acids",
+      "A solution that boils at room temperature",
+      "A solution that resists change in pH"
+    ],
+    "answer": 3,
+    "explanation": "A buffer solution resists significant changes in pH when small amounts of an acid or base are added.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L060Q2",
+    "question": "What two chemical components are required to prepare an effective buffer solution?",
+    "options": [
+      "A weak acid and its conjugate base",
+      "A strong acid and a strong base",
+      "Pure water and table salt",
+      "A metal oxide and an indicator"
+    ],
+    "answer": 0,
+    "explanation": "Buffers require a conjugate weak acid-base pair to neutralize both added hydronium and added hydroxide ions.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L060Q3",
+    "question": "What is the normal, tightly regulated pH range of human arterial blood?",
+    "options": [
+      "pH 6.50 to 6.80",
+      "pH 7.35 to 7.45",
+      "pH 7.80 to 8.20",
+      "pH 1.50 to 2.50"
+    ],
+    "answer": 1,
+    "explanation": "Human blood is maintained within a strict alkaline range of pH 7.35 to 7.45 by the carbonic acid-bicarbonate buffer.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L060Q4",
+    "question": "Which buffer system is primarily responsible for maintaining blood pH homeostasis?",
+    "options": [
+      "Phosphate buffer system",
+      "Acetic acid buffer system",
+      "Carbonic acid - bicarbonate buffer system",
+      "Hydrochloric acid buffer system"
+    ],
+    "answer": 2,
+    "explanation": "The equilibrium H2CO3 <=> H+ + HCO3- regulates blood pH in conjunction with respiration and renal excretion.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L060Q5",
+    "question": "Which atmospheric pollutant gases are the primary causes of acid rain?",
+    "options": [
+      "Helium and argon",
+      "Methane and ozone",
+      "Oxygen and nitrogen gas",
+      "Sulfur dioxide and nitrogen oxides"
+    ],
+    "answer": 3,
+    "explanation": "SO2 from fossil fuel combustion and NOx from vehicle exhaust react with moisture to form sulfuric and nitric acids.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L060Q6",
+    "question": "Why do farmers apply agricultural lime (CaCO3 or Ca(OH)2) to soil?",
+    "options": [
+      "To neutralize excess soil acidity",
+      "To increase soil salinity for crops",
+      "To prevent earthworms from burrowing",
+      "To lower soil pH below 4.0"
+    ],
+    "answer": 0,
+    "explanation": "Agricultural liming neutralizes acidic soils, raising pH to an optimal range (6.0–7.0) for crop nutrient uptake.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L060Q7",
+    "question": "What is ocean acidification caused by?",
+    "options": [
+      "Excessive agricultural salt runoff",
+      "Absorption of excess atmospheric CO2",
+      "Industrial acid spills in rivers",
+      "Undersea volcanic chlorine venting"
+    ],
+    "answer": 1,
+    "explanation": "Oceans absorb atmospheric CO2, forming carbonic acid (H2CO3) that lowers ocean pH and dissolves calcium shells.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L060Q8",
+    "question": "What happens when a small amount of strong acid (HCl) is added to an acetate buffer (CH3COOH / CH3COO-)?",
+    "options": [
+      "The solution pH drops instantly to 1",
+      "Acetic acid decomposes into methane gas",
+      "Acetate ions consume H+ to form acetic acid",
+      "Water molecules evaporate spontaneously"
+    ],
+    "answer": 2,
+    "explanation": "Added H+ is consumed by the conjugate base: CH3COO- + H+ -> CH3COOH, preventing a major pH drop.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L060Q9",
+    "question": "What is buffer capacity?",
+    "options": [
+      "The amount of acid or base a buffer can absorb",
+      "The maximum volume of water a buffer can hold",
+      "The boiling point threshold of an ionic salt",
+      "The speed at which indicator changes color"
+    ],
+    "answer": 0,
+    "explanation": "Buffer capacity is the measure of the amount of acid or base that can be absorbed before the pH changes significantly.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L060Q10",
+    "question": "What condition occurs if human blood pH falls below 7.35?",
+    "options": [
+      "Alkalosis",
+      "Homeostasis",
+      "Hyperglycemia",
+      "Acidosis"
+    ],
+    "answer": 3,
+    "explanation": "A blood pH below 7.35 indicates acidosis, a medical condition impairing cellular enzyme functions.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  }
+]

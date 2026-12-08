@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L090Q1",
+    "question": "What arbitrary potential is assigned to the standard hydrogen electrode (SHE) across all temperatures?",
+    "options": [
+      "Exactly 0.00 Volts (E° = 0.00 V)",
+      "+ 1.00 Volts (E° = +1.00 V)",
+      "- 1.00 Volts standard potential",
+      "+ 0.76 Volts (E° = +0.76 V)"
+    ],
+    "answer": 0,
+    "explanation": "The standard hydrogen electrode (2 H+ + 2 e- ⇌ H2) is the universal reference standard, assigned an arbitrary standard reduction potential of 0.00 V.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L090Q2",
+    "question": "What electrode processes take place at the anode and cathode of any electrochemical cell?",
+    "options": [
+      "Reduction occurs at anode; oxidation occurs at cathode",
+      "Oxidation occurs at anode; reduction occurs at cathode",
+      "Oxidation occurs at both electrodes simultaneously",
+      "Reduction occurs at both electrodes simultaneously"
+    ],
+    "answer": 1,
+    "explanation": "By universal definition, oxidation always occurs at the anode (An Ox), and reduction always occurs at the cathode (Red Cat).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L090Q3",
+    "question": "What formula calculates the standard cell potential (E°_cell) from standard reduction potentials?",
+    "options": [
+      "E°_cell = E°_anode - E°_cathode",
+      "E°_cell = E°_cathode + E°_anode",
+      "E°_cell = E°_cathode - E°_anode",
+      "E°_cell = E°_cathode · E°_anode"
+    ],
+    "answer": 2,
+    "explanation": "Standard cell potential is calculated using standard reduction potentials as E°_cell = E°_reduction(cathode) - E°_reduction(anode).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L090Q4",
+    "question": "What is the primary function of a salt bridge in a galvanic (voltaic) cell?",
+    "options": [
+      "To allow electrons to flow directly between electrolyte solutions",
+      "To provide catalytic transition metal ions that accelerate redox",
+      "To prevent water molecules from evaporating out of the beakers",
+      "To maintain electrical neutrality by allowing ions to migrate"
+    ],
+    "answer": 3,
+    "explanation": "The salt bridge permits ions (e.g., K+ and NO3-) to migrate into half-cells, neutralizing charge buildup that would otherwise halt electron flow.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L090Q5",
+    "question": "What equation relates standard cell potential (E°_cell) directly to standard Gibbs free energy (ΔG°)?",
+    "options": [
+      "ΔG° = - n · F · E°_cell",
+      "ΔG° = + n · F · E°_cell",
+      "ΔG° = - n · F / E°_cell",
+      "ΔG° = - R · T · E°_cell"
+    ],
+    "answer": 0,
+    "explanation": "The fundamental relation is ΔG° = -nFE°_cell, where n is moles of electrons transferred and F is Faraday's constant (~96,485 C·mol^-1).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L090Q6",
+    "question": "Given E°(Zn2+/Zn) = -0.76 V and E°(Cu2+/Cu) = +0.34 V, what is the standard cell potential for the Daniell cell?",
+    "options": [
+      "+ 0.42 Volts cell potential",
+      "+ 1.10 Volts cell potential",
+      "- 1.10 Volts cell potential",
+      "- 0.42 Volts cell potential"
+    ],
+    "answer": 1,
+    "explanation": "E°_cell = E°(cathode) - E°(anode) = +0.34 V - (-0.76 V) = +0.34 V + 0.76 V = +1.10 V.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L090Q7",
+    "question": "Which species is the strongest oxidizing agent among standard reduction potential tables?",
+    "options": [
+      "Lithium ion (Li+ with E° = -3.04 V)",
+      "Zinc ion (Zn2+ with E° = -0.76 V)",
+      "Fluorine gas (F2 with E° = +2.87 V)",
+      "Oxygen gas (O2 with E° = +1.23 V)"
+    ],
+    "answer": 2,
+    "explanation": "Fluorine gas (F2) has the most positive standard reduction potential (+2.87 V), having the greatest thermodynamic affinity for electrons.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L090Q8",
+    "question": "Why is a platinum electrode used in half-cells involving gas or aqueous ions (such as Fe3+/Fe2+)?",
+    "options": [
+      "Platinum is cheaper than copper and aluminium electrodes",
+      "Platinum has a standard reduction potential of exactly zero",
+      "Platinum oxidizes rapidly to form soluble platinum salts",
+      "Platinum is inert and provides a conductive electron surface"
+    ],
+    "answer": 3,
+    "explanation": "Platinum is an inert conductor that neither oxidizes nor reduces, providing a surface for electron transfer between solution species.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L090Q9",
+    "question": "According to the Nernst equation, how does increasing the concentration of Cu2+ ions affect the copper half-cell potential?",
+    "options": [
+      "It increases reduction potential (E becomes more positive)",
+      "It decreases reduction potential (E becomes more negative)",
+      "It has zero effect because E° is an invariant constant",
+      "It completely stops electron conduction at the electrode"
+    ],
+    "answer": 0,
+    "explanation": "From Nernst equation E = E° - (RT/nF)ln(1/[Cu2+]), increasing [Cu2+] shifts equilibrium toward reduction, raising the electrode potential.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L090Q10",
+    "question": "What is the primary difference between a galvanic cell and an electrolytic cell?",
+    "options": [
+      "Galvanic cells use external power; electrolytic produce power",
+      "Galvanic produces electricity; electrolytic consumes power",
+      "Galvanic cells use molten salts; electrolytic use solutions",
+      "Galvanic cells use mercury; electrolytic use copper wire"
+    ],
+    "answer": 1,
+    "explanation": "A galvanic cell harnesses spontaneous chemical redox (ΔG < 0) to generate electricity; an electrolytic cell consumes electrical work to force non-spontaneous reactions.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  }
+]

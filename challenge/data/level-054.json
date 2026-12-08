@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L054Q1",
+    "question": "Which acid is the main acidic component of household vinegar?",
+    "options": [
+      "Hydrochloric acid (muriatic acid)",
+      "Sulfuric acid (battery acid)",
+      "Nitric acid (aqua fortis)",
+      "Acetic acid (ethanoic acid)"
+    ],
+    "answer": 3,
+    "explanation": "Vinegar is an aqueous solution containing approximately 4% to 8% acetic acid (CH3COOH).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L054Q2",
+    "question": "Which strong acid is naturally produced in the human stomach to aid digestion?",
+    "options": [
+      "Hydrochloric acid (HCl)",
+      "Sulfuric acid (H2SO4)",
+      "Nitric acid (HNO3)",
+      "Phosphoric acid (H3PO4)"
+    ],
+    "answer": 0,
+    "explanation": "Gastric juice contains approximately 0.5% hydrochloric acid (HCl), maintaining a stomach pH around 1.5–2.0.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L054Q3",
+    "question": "Which mineral acid is commonly used as the electrolyte in automotive lead-acid car batteries?",
+    "options": [
+      "Nitric acid",
+      "Sulfuric acid",
+      "Hydrochloric acid",
+      "Acetic acid"
+    ],
+    "answer": 1,
+    "explanation": "Automotive batteries use sulfuric acid (H2SO4) as the electrolyte to facilitate lead redox reactions.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L054Q4",
+    "question": "Which acid is found abundantly in citrus fruits such as lemons and oranges?",
+    "options": [
+      "Oxalic acid",
+      "Lactic acid",
+      "Citric acid",
+      "Formic acid"
+    ],
+    "answer": 2,
+    "explanation": "Citric acid is a natural tricarboxylic weak acid giving citrus fruits their tangy sour flavor.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L054Q5",
+    "question": "Which acid forms when carbon dioxide dissolves under pressure in carbonated beverages?",
+    "options": [
+      "Formic acid",
+      "Sulfurous acid",
+      "Acetic acid",
+      "Carbonic acid"
+    ],
+    "answer": 3,
+    "explanation": "CO2 reacts reversibly with water to form weak carbonic acid (CO2 + H2O <=> H2CO3).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L054Q6",
+    "question": "Which acid causes the painful burning sensation from honeybee and ant stings?",
+    "options": [
+      "Formic acid (methanoic acid)",
+      "Citric acid (2-hydroxypropane)",
+      "Lactic acid (2-hydroxypropanoic)",
+      "Acetic acid (ethanoic acid)"
+    ],
+    "answer": 0,
+    "explanation": "Ant and bee venom contains formic acid (methanoic acid, HCOOH), which irritates nerve endings.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L054Q7",
+    "question": "Which acid is widely added to cola soft drinks to impart a sharp tangy flavor?",
+    "options": [
+      "Hydrochloric acid",
+      "Phosphoric acid",
+      "Sulfuric acid",
+      "Nitric acid"
+    ],
+    "answer": 1,
+    "explanation": "Phosphoric acid (H3PO4) is an authorized food additive that provides acidity in colas.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L054Q8",
+    "question": "What acid accumulates in human muscle tissues during intense anaerobic exertion?",
+    "options": [
+      "Acetic acid",
+      "Carbonic acid",
+      "Lactic acid",
+      "Uric acid"
+    ],
+    "answer": 2,
+    "explanation": "Anaerobic glycolysis produces lactic acid (CH3CH(OH)COOH) when oxygen supply is insufficient.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L054Q9",
+    "question": "Which powerful acid is used in industry to manufacture fertilizers and explosives?",
+    "options": [
+      "Nitric acid (HNO3)",
+      "Carbonic acid (H2CO3)",
+      "Acetic acid (CH3COOH)",
+      "Lactic acid (C3H6O3)"
+    ],
+    "answer": 0,
+    "explanation": "Nitric acid (HNO3) is an industrial precursor for ammonium nitrate fertilizer and nitroglycerin explosives.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L054Q10",
+    "question": "Which acid is notoriously able to etch and dissolve glass containers?",
+    "options": [
+      "Hydrochloric acid",
+      "Sulfuric acid",
+      "Nitric acid",
+      "Hydrofluoric acid"
+    ],
+    "answer": 3,
+    "explanation": "Hydrofluoric acid (HF) reacts with silicon dioxide (SiO2 + 4HF -> SiF4 + 2H2O) in glass.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  }
+]

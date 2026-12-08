@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L005Q1",
+    "question": "Why is the baseline on chromatography paper drawn in pencil instead of ink?",
+    "options": [
+      "Pencil graphite will not dissolve in the solvent",
+      "Pen ink dissolves the paper fibers completely",
+      "Pencil marks make dye spots travel much faster",
+      "Pen ink evaporates into vapor before spots rise"
+    ],
+    "answer": 0,
+    "explanation": "Pencil graphite is insoluble and will not dissolve in the solvent or interfere with the chromatogram.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L005Q2",
+    "question": "Why must the solvent level be below the sample spot line in chromatography?",
+    "options": [
+      "To prevent the paper from touching the tank",
+      "To prevent sample spots dissolving into the solvent",
+      "To allow chromatography paper to dry out faster",
+      "To stop solvent vapor from escaping from the jar"
+    ],
+    "answer": 1,
+    "explanation": "If the solvent covers the spots, they dissolve directly into the reservoir instead of traveling up the paper.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L005Q3",
+    "question": "In paper chromatography, what is the liquid that climbs up the paper called?",
+    "options": [
+      "The stationary phase",
+      "The insoluble residue",
+      "The mobile phase",
+      "The concentrated sol"
+    ],
+    "answer": 2,
+    "explanation": "The mobile phase is the solvent that travels through the stationary paper carrying solute components.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L005Q4",
+    "question": "If a sample of black food dye shows three separated colored spots, what is it?",
+    "options": [
+      "A single pure chemical element",
+      "A newly formed covalent compound",
+      "A liquid that broke down into gases",
+      "A mixture of three distinct pigments"
+    ],
+    "answer": 3,
+    "explanation": "Each distinct spot on a chromatogram corresponds to a different dye component in the mixture.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L005Q5",
+    "question": "How does the melting point of a pure solid compare to an impure solid sample?",
+    "options": [
+      "The pure solid melts at one sharp temperature",
+      "The pure solid melts across a very broad range",
+      "The pure solid melts at exactly zero degrees C",
+      "The pure solid never melts when heated strongly"
+    ],
+    "answer": 0,
+    "explanation": "Pure solids melt sharply at a specific temperature, whereas impurities lower and broaden the melting range.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L005Q6",
+    "question": "What does a single spot on a developed paper chromatogram indicate?",
+    "options": [
+      "The sample decomposed completely in heat",
+      "The sample is likely a pure substance",
+      "The sample contains many different dyes",
+      "The sample cannot dissolve in any liquid"
+    ],
+    "answer": 1,
+    "explanation": "A single spot indicates that only one chemical component was detected by that solvent system.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L005Q7",
+    "question": "What is the highest mark reached by the climbing solvent called?",
+    "options": [
+      "The origin baseline",
+      "The retention border",
+      "The solvent front",
+      "The stationary limit"
+    ],
+    "answer": 2,
+    "explanation": "The solvent front is the line marking the furthest point the solvent traveled up the paper.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L005Q8",
+    "question": "How is the Rf value of a spot calculated in paper chromatography?",
+    "options": [
+      "Solvent distance divided by spot distance",
+      "Spot distance added to solvent distance",
+      "Paper length minus total spot distance",
+      "Spot distance divided by solvent front"
+    ],
+    "answer": 3,
+    "explanation": "Rf is calculated by dividing the distance traveled by the spot by the distance traveled by the solvent front.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L005Q9",
+    "question": "What is the maximum theoretical Rf value possible in paper chromatography?",
+    "options": [
+      "Value of 100",
+      "Value of 10",
+      "Value of 1.0",
+      "Value of 0.1"
+    ],
+    "answer": 2,
+    "explanation": "Because a solute spot cannot travel farther than the solvent front, the maximum Rf value is 1.0.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L005Q10",
+    "question": "What happens to the boiling point of pure water when table salt is added?",
+    "options": [
+      "The boiling point drops slightly",
+      "The boiling point rises slightly",
+      "The boiling point stays at 100 °C",
+      "Water stops boiling at any heat"
+    ],
+    "answer": 1,
+    "explanation": "Dissolved non-volatile solutes like salt elevate the boiling point of water above 100 °C.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  }
+]

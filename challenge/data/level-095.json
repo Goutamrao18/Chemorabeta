@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L095Q1",
+    "question": "What reagents and catalyst are required to introduce a nitro group (-NO2) onto a benzene ring?",
+    "options": [
+      "Concentrated HNO3 and concentrated H2SO4 at 50 °C",
+      "Dilute HNO3 with iron catalyst at room temperature",
+      "Nitrogen dioxide gas and UV light under high pressure",
+      "Sodium nitrate and dilute hydrochloric acid under reflux"
+    ],
+    "answer": 0,
+    "explanation": "Nitration of benzene uses a nitrating mixture of concentrated HNO3 and concentrated H2SO4 (which generates the electrophile NO2+) at 50–55 °C.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L095Q2",
+    "question": "What active electrophilic species attacks benzene during electrophilic aromatic nitration?",
+    "options": [
+      "Nitrate anion (NO3-)",
+      "Nitronium ion (NO2+)",
+      "Nitrite cation (NO+)",
+      "Nitric oxide radical (NO•)"
+    ],
+    "answer": 1,
+    "explanation": "Concentrated H2SO4 protonates HNO3 to generate the powerful electrophilic nitronium ion: HNO3 + 2 H2SO4 ⇌ NO2+ + H3O+ + 2 HSO4-.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L095Q3",
+    "question": "What Lewis acid catalyst is required for Friedel-Crafts alkylation of benzene with chloromethane?",
+    "options": [
+      "Finely divided nickel metal catalyst",
+      "Platinum gauze catalyst",
+      "Anhydrous aluminium chloride (AlCl3)",
+      "Vanadium(V) oxide catalyst"
+    ],
+    "answer": 2,
+    "explanation": "Anhydrous AlCl3 acts as a Lewis acid, accepting a chloride ion from CH3Cl to generate the carbocation electrophile CH3+.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L095Q4",
+    "question": "What reaction sequence converts ethene into ethanoic acid in the laboratory?",
+    "options": [
+      "Hydrogenation to ethane followed by combustion with limited oxygen",
+      "Reaction with chlorine gas followed by heating with dry ether",
+      "Polymerization to polyethene followed by boiling in nitric acid",
+      "Hydration to ethanol followed by refluxing with acidified K2Cr2O7"
+    ],
+    "answer": 3,
+    "explanation": "Ethene is hydrated with steam/acid to ethanol (CH3CH2OH), which is then heated under reflux with acidified K2Cr2O7 to oxidize fully to ethanoic acid.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L095Q5",
+    "question": "What reagent converts a primary bromoalkane into an aliphatic nitrile, extending the carbon chain by one carbon?",
+    "options": [
+      "Potassium cyanide (KCN) in ethanol under reflux",
+      "Concentrated nitric acid in aqueous test solution",
+      "Sodium borohydride (NaBH4) in dry methanol",
+      "Liquid ammonia at very high pressure"
+    ],
+    "answer": 0,
+    "explanation": "Nucleophilic substitution by cyanide ion (:C≡N-) replaces the bromide and adds one carbon atom to the carbon skeleton.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L095Q6",
+    "question": "What reaction converts an aliphatic nitrile (R-C≡N) into a primary amine (R-CH2-NH2)?",
+    "options": [
+      "Oxidation with acidified potassium permanganate",
+      "Catalytic reduction using hydrogen gas with nickel catalyst",
+      "Acid-catalyzed elimination with sulfuric acid",
+      "Electrophilic addition of chlorine gas across the triple bond"
+    ],
+    "answer": 1,
+    "explanation": "Reduction of a nitrile with H2/Ni or LiAlH4 hydrogenates the carbon-nitrogen triple bond to form a primary amine (R-CH2-NH2).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L095Q7",
+    "question": "Why does benzene undergo electrophilic substitution rather than electrophilic addition reactions?",
+    "options": [
+      "Benzene lacks pi electrons to interact with electrophiles",
+      "Addition products are gaseous and cannot be collected",
+      "Substitution preserves the stable aromatic delocalized pi ring",
+      "Benzene molecules are completely insoluble in organic solvents"
+    ],
+    "answer": 2,
+    "explanation": "Electrophilic addition would break the continuous cyclic delocalization; substitution allows the aromatic 6 pi-electron ring to be regenerated.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L095Q8",
+    "question": "What is retrosynthetic analysis in synthetic organic chemistry?",
+    "options": [
+      "Analyzing chemical reactions after they produce explosive waste",
+      "Testing the biological toxicity of intermediate reagents",
+      "Predicting reaction speeds from computational rate models",
+      "Deconstructing a target molecule backwards into simple precursors"
+    ],
+    "answer": 3,
+    "explanation": "Retrosynthesis works backwards from the target molecule, systematically breaking strategic bonds (disconnections) to identify available starting materials.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L095Q9",
+    "question": "Which functional group is most susceptible to nucleophilic acyl substitution by ammonia to form an amide?",
+    "options": [
+      "Unreactive alkane hydrocarbon",
+      "Acyl chloride (acid chloride)",
+      "Simple dialkyl ether",
+      "Terminal unbranched alkene"
+    ],
+    "answer": 1,
+    "explanation": "Acyl chlorides (RCOCl) possess an electron-withdrawn carbonyl carbon and an excellent chloride leaving group, reacting vigorously with nucleophiles.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L095Q10",
+    "question": "What reagent selectively converts an acyl chloride into an ester under mild conditions?",
+    "options": [
+      "Hot concentrated sulfuric acid",
+      "Aqueous potassium hydroxide solution",
+      "An alcohol in the presence of base",
+      "Hydrogen gas over palladium catalyst"
+    ],
+    "answer": 2,
+    "explanation": "Acyl chlorides react rapidly with alcohols at room temperature to produce esters and HCl gas (often trapped by pyridine base).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  }
+]

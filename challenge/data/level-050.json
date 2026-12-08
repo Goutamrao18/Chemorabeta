@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L050Q1",
+    "question": "What do the stoichiometric coefficients in a balanced chemical equation represent?",
+    "options": [
+      "The mass ratios in grams of the reactants",
+      "The density of each compound in the flask",
+      "The speed of the forward chemical reaction",
+      "The mole ratios of the reactants and products"
+    ],
+    "answer": 3,
+    "explanation": "Coefficients in balanced equations define the relative mole proportions of reactants and products.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L050Q2",
+    "question": "In the reaction 2H2 + O2 -> 2H2O, how many moles of water form from 4.0 moles of H2?",
+    "options": [
+      "4.0 moles of water",
+      "2.0 moles of water",
+      "8.0 moles of water",
+      "1.0 mole of water"
+    ],
+    "answer": 0,
+    "explanation": "The mole ratio of H2 to H2O is 2:2 (1:1), so 4.0 moles of H2 produce 4.0 moles of H2O.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L050Q3",
+    "question": "What fundamental scientific law requires that chemical equations be balanced?",
+    "options": [
+      "The Law of Definite Proportions",
+      "The Law of Conservation of Mass",
+      "The Law of Multiple Proportions",
+      "The Ideal Gas Law of Pressures"
+    ],
+    "answer": 1,
+    "explanation": "Matter cannot be created or destroyed in chemical reactions, so atoms of each element must balance.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L050Q4",
+    "question": "What is defined as the limiting reactant (limiting reagent) in a chemical reaction?",
+    "options": [
+      "The reactant with the smallest initial mass",
+      "The reactant remaining when reaction halts",
+      "The reactant consumed first that limits yield",
+      "The reactant with lowest molar mass in grams"
+    ],
+    "answer": 2,
+    "explanation": "The limiting reactant is completely consumed first, restricting the maximum amount of product that can form.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L050Q5",
+    "question": "What is the reactant called that remains unreacted after the limiting reactant is completely used up?",
+    "options": [
+      "Catalytic reactant",
+      "Precipitated reactant",
+      "Inert reactant",
+      "Excess reactant"
+    ],
+    "answer": 3,
+    "explanation": "The excess reactant is present in greater quantity than required to react with all of the limiting reactant.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L050Q6",
+    "question": "What is theoretical yield?",
+    "options": [
+      "Maximum product calculated from limiting reactant",
+      "Actual mass of product measured in a balance",
+      "Percentage ratio of real yield over formula mass",
+      "Total mass of unreacted reactants left in flask"
+    ],
+    "answer": 0,
+    "explanation": "Theoretical yield is the maximum calculated amount of product formed if the limiting reactant reacts completely.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L050Q7",
+    "question": "If theoretical yield is 50.0 g and actual experimental yield is 40.0 g, what is the percent yield?",
+    "options": [
+      "125%",
+      "80.0%",
+      "90.0%",
+      "75.0%"
+    ],
+    "answer": 1,
+    "explanation": "Percent yield = (Actual / Theoretical) * 100% = (40.0 / 50.0) * 100% = 80.0%.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L050Q8",
+    "question": "In the synthesis N2 + 3H2 -> 2NH3, how many moles of H2 are required to react with 1.0 mole of N2?",
+    "options": [
+      "1.0 mole",
+      "2.0 moles",
+      "3.0 moles",
+      "6.0 moles"
+    ],
+    "answer": 2,
+    "explanation": "The stoichiometric mole ratio from the balanced equation is 1 N2 : 3 H2, requiring 3.0 moles of H2.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L050Q9",
+    "question": "Why is the actual yield of a chemical reaction in the laboratory almost always less than 100%?",
+    "options": [
+      "Side reactions, incomplete reaction, or losses",
+      "Atoms are destroyed as heat energy is emitted",
+      "Theoretical yield ignores chemical formulas",
+      "Molar mass changes during synthesis reactions"
+    ],
+    "answer": 0,
+    "explanation": "Side reactions, reversible equilibria, and mechanical transfer losses reduce actual yield below theoretical yield.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L050Q10",
+    "question": "If 2.0 moles of H2 and 2.0 moles of O2 react to form H2O (2H2 + O2 -> 2H2O), which is limiting?",
+    "options": [
+      "Water is limiting",
+      "Oxygen is limiting",
+      "Neither is limiting",
+      "Hydrogen is limiting"
+    ],
+    "answer": 3,
+    "explanation": "2.0 moles of H2 requires only 1.0 mole of O2; thus H2 is consumed first and is the limiting reactant.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  }
+]

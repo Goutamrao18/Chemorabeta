@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L066Q1",
+    "question": "What functional group characterizes organic alcohols?",
+    "options": [
+      "Carbonyl group (-C=O)",
+      "Carboxyl group (-COOH)",
+      "Amino group (-NH2)",
+      "Hydroxyl group (-OH)"
+    ],
+    "answer": 3,
+    "explanation": "Alcohols contain one or more hydroxyl (-OH) groups covalently bonded to sp3 hybridized carbon atoms.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L066Q2",
+    "question": "Why do alcohols have significantly higher boiling points than alkanes of comparable molecular mass?",
+    "options": [
+      "Intermolecular hydrogen bonding between hydroxyl groups",
+      "Stronger London dispersion forces due to atomic oxygen",
+      "Covalent network lattice formation in the liquid state",
+      "Spontaneous ionization into solvated alkoxide cations"
+    ],
+    "answer": 0,
+    "explanation": "The highly polar O-H bond enables alcohols to form strong intermolecular hydrogen bonds, requiring more thermal energy to vaporize.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L066Q3",
+    "question": "What structural feature defines a tertiary (3°) alcohol?",
+    "options": [
+      "The hydroxyl group is attached to a terminal CH3 carbon",
+      "The carbon bearing the -OH group attaches to three carbons",
+      "The molecule contains three distinct hydroxyl functional groups",
+      "The alcohol molecule contains three total carbon atoms"
+    ],
+    "answer": 1,
+    "explanation": "In a tertiary alcohol, the carbon holding the -OH group is directly bonded to three other alkyl carbon atoms.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L066Q4",
+    "question": "Which alcohol is commonly produced by yeast fermentation of glucose sugars?",
+    "options": [
+      "Methanol (wood alcohol)",
+      "Propan-2-ol (rubbing alcohol)",
+      "Ethanol (grain alcohol)",
+      "Ethane-1,2-diol (antifreeze)"
+    ],
+    "answer": 2,
+    "explanation": "Yeast enzymes anaerobically convert glucose into ethanol and carbon dioxide (C6H12O6 → 2 C2H5OH + 2 CO2).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L066Q5",
+    "question": "What gas is evolved when a piece of clean sodium metal is dropped into pure ethanol?",
+    "options": [
+      "Flammable oxygen gas",
+      "Carbon monoxide gas",
+      "Methane hydrocarbon",
+      "Hydrogen gas bubbles"
+    ],
+    "answer": 3,
+    "explanation": "Ethanol acts as a very weak acid, reacting with sodium to evolve hydrogen gas and produce sodium ethoxide (2 C2H5OH + 2 Na → 2 C2H5ONa + H2).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L066Q6",
+    "question": "What product forms when ethanol is heated with concentrated sulfuric acid at 170 °C?",
+    "options": [
+      "Ethene gas via dehydration",
+      "Diethyl ether solvent",
+      "Ethanoic acid solution",
+      "Ethane alkane gas"
+    ],
+    "answer": 0,
+    "explanation": "At 170 °C, conc. H2SO4 acts as a dehydrating agent, eliminating a water molecule from ethanol to form ethene.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L066Q7",
+    "question": "What functional group characterizes organic ethers?",
+    "options": [
+      "A carbonyl carbon bonded to two alkyl groups (R-CO-R')",
+      "An oxygen atom bonded between two alkyl groups (R-O-R')",
+      "An ester linkage linking a carbonyl to oxygen (R-COO-R')",
+      "A peroxide linkage containing two bonded oxygens (R-O-O-R')"
+    ],
+    "answer": 1,
+    "explanation": "Ethers feature an oxygen atom bridged between two alkyl or aryl groups (R-O-R').",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L066Q8",
+    "question": "Why do short-chain ethers have lower boiling points than isomeric alcohols?",
+    "options": [
+      "Ethers have greater molar mass and evaporate more easily",
+      "Ethers react immediately with ambient oxygen in air",
+      "Ethers cannot form intermolecular hydrogen bonds with themselves",
+      "Ethers possess ionic crystal structures with high lattice energy"
+    ],
+    "answer": 2,
+    "explanation": "Because ethers lack an O-H bond, they cannot form intermolecular hydrogen bonds with each other, resulting in much lower boiling points than isomeric alcohols.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L066Q9",
+    "question": "Why is methanol highly toxic to humans if ingested?",
+    "options": [
+      "It hydrolyzes stomach acid into poisonous chlorine gas",
+      "It precipitates essential calcium ions in blood vessels",
+      "It polymerizes into dense insoluble solids inside the lungs",
+      "The liver oxidizes it into toxic formaldehyde and formic acid"
+    ],
+    "answer": 3,
+    "explanation": "Alcohol dehydrogenase converts methanol into formaldehyde and formic acid, causing metabolic acidosis and optic nerve blindness.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L066Q10",
+    "question": "What is the IUPAC name for CH3-O-CH2-CH3?",
+    "options": [
+      "Methoxyethane",
+      "Ethoxyethane",
+      "Methoxymethane",
+      "Ethyl methyl ketone"
+    ],
+    "answer": 0,
+    "explanation": "Under IUPAC rules, the smaller alkoxy group (methoxy, CH3O-) prefixes the longer alkane parent chain (ethane), giving methoxyethane.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  }
+]

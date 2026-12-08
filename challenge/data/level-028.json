@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L028Q1",
+    "question": "What is the general trend for atomic radius across a period from left to right?",
+    "options": [
+      "Atomic radius increases steadily",
+      "Atomic radius remains identical",
+      "Atomic radius doubles in size",
+      "Atomic radius decreases steadily"
+    ],
+    "answer": 3,
+    "explanation": "Additional protons increase effective nuclear charge, pulling electrons closer across a period without adding shells.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L028Q2",
+    "question": "What is the primary reason atomic radius increases when moving down a group?",
+    "options": [
+      "Additional electron shells are added",
+      "Nuclear charge pulls electrons closer",
+      "Neutrons expand the nucleus outwards",
+      "Electrons lose negative charge value"
+    ],
+    "answer": 0,
+    "explanation": "Each successive period down a group adds a principal energy level, placing outer electrons farther from the nucleus.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L028Q3",
+    "question": "How does the size of a cation compare to its parent neutral atom?",
+    "options": [
+      "A cation is larger than its parent atom",
+      "A cation is smaller than its parent atom",
+      "A cation is identical in size to the atom",
+      "A cation has infinite ionic volume radius"
+    ],
+    "answer": 1,
+    "explanation": "Losing electrons reduces electron-electron repulsion and often removes the entire outer valence shell, shrinking the radius.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L028Q4",
+    "question": "Why is an anion (like Cl-) larger than its parent neutral atom (Cl)?",
+    "options": [
+      "The nucleus loses positive proton charge",
+      "The extra electron adds nuclear neutrons",
+      "Increased electron repulsion expands cloud",
+      "Electrons speed up to generate centrifugal"
+    ],
+    "answer": 2,
+    "explanation": "Adding an electron increases electrostatic repulsion among valence electrons while nuclear charge remains constant, expanding the cloud.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L028Q5",
+    "question": "Which of the following neutral atoms has the largest atomic radius?",
+    "options": [
+      "Lithium",
+      "Sodium",
+      "Potassium",
+      "Cesium"
+    ],
+    "answer": 3,
+    "explanation": "Cesium is at the bottom of Group 1, giving it the largest atomic radius among alkali metals.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L028Q6",
+    "question": "Which neutral atom has the smallest atomic radius among period 2 elements?",
+    "options": [
+      "Fluorine",
+      "Lithium",
+      "Carbon",
+      "Nitrogen"
+    ],
+    "answer": 0,
+    "explanation": "Atomic radius decreases from left to right; fluorine has the greatest effective nuclear charge pulling its shell inward.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L028Q7",
+    "question": "What term describes species that have the exact same number of electrons (like Na+, Mg2+, and F-)?",
+    "options": [
+      "Isotopes",
+      "Isoelectronic",
+      "Allotropes",
+      "Isomers"
+    ],
+    "answer": 1,
+    "explanation": "Isoelectronic ions share identical electron counts and configurations (all having 10 electrons in this case).",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L028Q8",
+    "question": "Among the isoelectronic series O2-, F-, Na+, and Mg2+, which has the smallest ionic radius?",
+    "options": [
+      "O2-",
+      "F-",
+      "Mg2+",
+      "Na+"
+    ],
+    "answer": 2,
+    "explanation": "Mg2+ has 12 protons pulling on the same 10 electrons, exerting the highest effective nuclear pull and smallest radius.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L028Q9",
+    "question": "What is effective nuclear charge (Zeff)?",
+    "options": [
+      "Net positive charge felt by valence electrons",
+      "Total number of neutrons in an atomic core",
+      "Gravitational attraction between two nuclei",
+      "Repulsion force between inner core orbitals"
+    ],
+    "answer": 0,
+    "explanation": "Effective nuclear charge is the actual positive nuclear pull experienced by outer electrons after accounting for inner electron shielding.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L028Q10",
+    "question": "Which alkali metal cation is the smallest in radius?",
+    "options": [
+      "Sodium ion",
+      "Potassium ion",
+      "Cesium ion",
+      "Lithium ion"
+    ],
+    "answer": 3,
+    "explanation": "Li+ has lost its only outer electron, leaving just 2 electrons in shell 1 held tightly by 3 protons.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  }
+]

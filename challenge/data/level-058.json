@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L058Q1",
+    "question": "What products form when an active metal (like magnesium) reacts with a dilute acid?",
+    "options": [
+      "Metal oxide and water vapor",
+      "Metal hydroxide and oxygen gas",
+      "Metal carbonate and nitrogen",
+      "A salt and hydrogen gas"
+    ],
+    "answer": 3,
+    "explanation": "Active metal + acid -> salt + hydrogen gas (Mg + 2HCl -> MgCl2 + H2).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L058Q2",
+    "question": "What laboratory test confirms the presence of hydrogen gas evolved in a reaction?",
+    "options": [
+      "It extinguishes a lighted splint with a pop",
+      "It turns clear limewater milky and cloudy",
+      "It relights a glowing wooden splint flame",
+      "It turns moist red litmus paper deep blue"
+    ],
+    "answer": 0,
+    "explanation": "Hydrogen burns rapidly with oxygen, producing a characteristic sharp squeaky pop sound.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L058Q3",
+    "question": "Which metal will NOT react with dilute hydrochloric acid to produce hydrogen gas?",
+    "options": [
+      "Zinc (Zn)",
+      "Copper (Cu)",
+      "Iron (Fe)",
+      "Magnesium (Mg)"
+    ],
+    "answer": 1,
+    "explanation": "Copper is below hydrogen in the reactivity series and cannot reduce H+ to H2 gas.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L058Q4",
+    "question": "What products are produced when an acid reacts with a metal carbonate?",
+    "options": [
+      "A salt and hydrogen gas only",
+      "A metal oxide and water vapor",
+      "A salt, water, and carbon dioxide gas",
+      "A metal hydroxide and oxygen gas"
+    ],
+    "answer": 2,
+    "explanation": "Acid + Carbonate -> Salt + Water + Carbon Dioxide.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L058Q5",
+    "question": "What laboratory test confirms the identity of carbon dioxide gas?",
+    "options": [
+      "A squeaky pop with a burning splint",
+      "Relighting a glowing wooden splint",
+      "A characteristic pale blue flame",
+      "Turning clear limewater milky"
+    ],
+    "answer": 3,
+    "explanation": "Carbon dioxide forms a white precipitate of CaCO3 when bubbled through clear limewater.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L058Q6",
+    "question": "What products form when an acid reacts with a basic metal oxide (e.g. CuO + H2SO4)?",
+    "options": [
+      "A salt and water",
+      "A metal and oxygen gas",
+      "A salt and hydrogen gas",
+      "A hydroxide precipitate"
+    ],
+    "answer": 0,
+    "explanation": "Metal oxides are basic; reacting with acids forms a salt and water (CuO + H2SO4 -> CuSO4 + H2O).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L058Q7",
+    "question": "What visible evidence indicates a reaction between zinc granules and hydrochloric acid?",
+    "options": [
+      "A violet flame emits light",
+      "Bubbles of gas effervesce",
+      "A bright yellow precipitate",
+      "The flask turns blue"
+    ],
+    "answer": 1,
+    "explanation": "Rapid effervescence of hydrogen gas bubbles occurs as zinc dissolves: Zn + 2HCl -> ZnCl2 + H2.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L058Q8",
+    "question": "Why do marble statues and limestone buildings deteriorate in areas with severe acid rain?",
+    "options": [
+      "Acid rain freezes within marble pores",
+      "Limestone reacts with nitrogen gas",
+      "Acid rain reacts with CaCO3 to form soluble salt",
+      "Marble loses its color through photolysis"
+    ],
+    "answer": 2,
+    "explanation": "Acid rain (H2SO4) reacts with insoluble CaCO3 in marble, dissolving it into calcium sulfate.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L058Q9",
+    "question": "What gas is produced when baking powder (containing sodium bicarbonate) reacts with acidic batter?",
+    "options": [
+      "Carbon dioxide gas",
+      "Flammable hydrogen gas",
+      "Pure atmospheric oxygen",
+      "Unreactive nitrogen gas"
+    ],
+    "answer": 0,
+    "explanation": "Bicarbonate reacts with food acids to release CO2 gas, creating bubbles that make baked goods rise.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L058Q10",
+    "question": "Which metal reacts so violently with cold water and acids that it should never be added to acid in a school lab?",
+    "options": [
+      "Metallic copper",
+      "Elemental gold",
+      "Refined silver",
+      "Potassium metal"
+    ],
+    "answer": 3,
+    "explanation": "Potassium reacts explosively with acid and even with cold water, producing flammable hydrogen that immediately ignites.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  }
+]

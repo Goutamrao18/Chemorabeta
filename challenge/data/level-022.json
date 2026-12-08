@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L022Q1",
+    "question": "How many valence electrons do all Group 1 alkali metals possess?",
+    "options": [
+      "2 valence electrons",
+      "1 valence electron",
+      "7 valence electrons",
+      "8 valence electrons"
+    ],
+    "answer": 1,
+    "explanation": "All alkali metals have a single valence electron in their outermost s orbital.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L022Q2",
+    "question": "What happens to the reactivity of alkali metals when moving down Group 1?",
+    "options": [
+      "Reactivity decreases consistently",
+      "Reactivity remains unchanged",
+      "Reactivity increases consistently",
+      "Reactivity drops to near zero"
+    ],
+    "answer": 2,
+    "explanation": "As the atomic radius increases down the group, the valence electron is held less tightly and is lost more easily.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L022Q3",
+    "question": "What gas is produced when sodium metal reacts violently with water?",
+    "options": [
+      "Oxygen gas",
+      "Chlorine gas",
+      "Carbon dioxide",
+      "Hydrogen gas"
+    ],
+    "answer": 3,
+    "explanation": "The reaction 2Na + 2H2O -> 2NaOH + H2 produces flammable hydrogen gas and an alkaline hydroxide.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L022Q4",
+    "question": "Why must pure alkali metals like potassium be stored under mineral oil?",
+    "options": [
+      "To prevent reaction with air and moisture",
+      "To keep the metal from melting rapidly",
+      "To preserve electrical conductivity",
+      "To maintain an uncharged ionic lattice"
+    ],
+    "answer": 0,
+    "explanation": "Alkali metals react rapidly with atmospheric oxygen and water vapor, so they are stored under non-reactive oil.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L022Q5",
+    "question": "Which alkali metal is the least reactive in Group 1?",
+    "options": [
+      "Sodium",
+      "Lithium",
+      "Potassium",
+      "Cesium"
+    ],
+    "answer": 1,
+    "explanation": "Lithium has the smallest atomic radius in Group 1, holding its single valence electron most tightly.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L022Q6",
+    "question": "What is the typical physical texture of solid sodium at room temperature?",
+    "options": [
+      "Brittle and powdery",
+      "Extremely rigid diamond-like",
+      "Soft enough to cut with a knife",
+      "Liquid like mercury"
+    ],
+    "answer": 2,
+    "explanation": "Alkali metals have weak metallic bonding due to having only one valence electron, making them soft and easily cut.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L022Q7",
+    "question": "What is the characteristic flame test color produced by potassium ions?",
+    "options": [
+      "Bright yellow",
+      "Crimson red",
+      "Emerald green",
+      "Lilac purple"
+    ],
+    "answer": 3,
+    "explanation": "Potassium ions emit a characteristic lilac (pale violet) flame during flame emission tests.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L022Q8",
+    "question": "What type of ion does sodium form when it achieves a stable octet?",
+    "options": [
+      "A +1 cation",
+      "A -1 anion",
+      "A +2 cation",
+      "A neutral molecule"
+    ],
+    "answer": 0,
+    "explanation": "Sodium loses its single valence electron to achieve neon's stable configuration, forming Na+.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L022Q9",
+    "question": "Why is hydrogen placed at the top of Group 1 even though it is not an alkali metal?",
+    "options": [
+      "It displays metallic ductility",
+      "It has a complete octet shell",
+      "It has a single valence electron",
+      "It forms a +2 cation in water"
+    ],
+    "answer": 2,
+    "explanation": "Hydrogen has one electron in its 1s shell, matching the valence electron count of Group 1, but it is a nonmetal.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L022Q10",
+    "question": "Which alkali metal has the lowest melting point among lithium, sodium, and potassium?",
+    "options": [
+      "Lithium",
+      "Potassium",
+      "Sodium",
+      "Beryllium"
+    ],
+    "answer": 1,
+    "explanation": "Melting points of alkali metals decrease down the group as metallic bond strength weakens; potassium melts at just 63.5 °C.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  }
+]

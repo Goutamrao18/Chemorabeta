@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L081Q1",
+    "question": "According to collision theory, what two criteria must reactant particles meet to react?",
+    "options": [
+      "Sufficient activation energy and correct collision orientation",
+      "Identical mass and opposite ionic charges during collision",
+      "Zero relative momentum and high nuclear spin polarization",
+      "A complete vacuum environment and high magnetic attraction"
+    ],
+    "answer": 0,
+    "explanation": "For a reaction to occur, colliding particles must possess energy equal to or greater than activation energy (Ea) and collide with favorable geometric alignment.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L081Q2",
+    "question": "How does raising the temperature affect the Maxwell-Boltzmann kinetic energy distribution curve?",
+    "options": [
+      "The peak shifts rightward and rises to a higher maximum point",
+      "The peak shifts right and broadens, increasing particles above Ea",
+      "The peak moves leftward while the area under the curve doubles",
+      "The curve becomes perfectly vertical at the mean kinetic energy"
+    ],
+    "answer": 1,
+    "explanation": "Higher temperature spreads velocities to higher values, flattening the curve and shifting the peak right so far more particles exceed Ea.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L081Q3",
+    "question": "Why does grinding a solid reactant into a fine powder increase the initial reaction rate?",
+    "options": [
+      "It significantly lowers the activation energy of the reaction",
+      "It increases the average kinetic energy of the solid",
+      "It increases exposed surface area, raising collision frequency",
+      "It changes the equilibrium constant of the reaction"
+    ],
+    "answer": 2,
+    "explanation": "Subdividing a solid exposes more surface particles to collisions per second, increasing the rate of effective collisions.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L081Q4",
+    "question": "What is the primary reason that a 10 °C temperature increase approximately doubles the rate of many reactions?",
+    "options": [
+      "The total frequency of molecular collisions approximately doubles",
+      "The activation energy barrier drops by roughly fifty percent",
+      "The average molecular speed of the reactant particles doubles",
+      "Fraction of colliding particles with energy >= Ea increases greatly"
+    ],
+    "answer": 3,
+    "explanation": "Although collision frequency rises by only ~2%, the fraction of particles possessing activation energy (e^(-Ea/RT)) increases dramatically.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L081Q5",
+    "question": "What term describes the minimum kinetic energy colliding particles must possess to form a transition state?",
+    "options": [
+      "Activation energy (Ea)",
+      "Enthalpy of reaction (ΔH)",
+      "Lattice dissociation energy",
+      "Bond dissociation enthalpy"
+    ],
+    "answer": 0,
+    "explanation": "Activation energy is the threshold kinetic energy required to break bonds and initiate a chemical transformation.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L081Q6",
+    "question": "How does doubling the pressure of a gaseous reactant mixture increase its reaction rate?",
+    "options": [
+      "It increases the velocity of the gas molecules at constant temp",
+      "Compressing gas raises concentration and collision frequency",
+      "It converts non-polar molecules into temporary ionic intermediates",
+      "It permanently eliminates the activation energy barrier for gases"
+    ],
+    "answer": 1,
+    "explanation": "Increasing gas pressure crowds molecules into smaller volume, raising concentration and increasing collision frequency per unit time.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L081Q7",
+    "question": "What does the total area beneath a Maxwell-Boltzmann distribution curve represent?",
+    "options": [
+      "The total activation energy needed for complete reaction",
+      "The equilibrium constant of the chemical reaction system",
+      "The total number of gaseous particles in the sample",
+      "The enthalpy change between reactants and products"
+    ],
+    "answer": 2,
+    "explanation": "The integral of probability over all speeds represents 100% of the sample, so total curve area equals total number of particles.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L081Q8",
+    "question": "Why does the Maxwell-Boltzmann distribution curve start at the origin (0,0)?",
+    "options": [
+      "No molecules can exist in the gaseous state at low pressure",
+      "All particles possess infinite kinetic energy at room temp",
+      "Particles can only possess negative kinetic energy values",
+      "No particles possess zero kinetic energy at finite temperatures"
+    ],
+    "answer": 3,
+    "explanation": "At any finite temperature above absolute zero, all gas molecules are in continuous motion, so zero particles have exactly zero kinetic energy.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L081Q9",
+    "question": "How is the instantaneous reaction rate determined from a graph of concentration versus time?",
+    "options": [
+      "From the negative slope of the tangent line drawn at that time",
+      "By dividing final concentration by total elapsed reaction time",
+      "From the area beneath the concentration-time curve at that time",
+      "By taking the average of initial and equilibrium concentrations"
+    ],
+    "answer": 0,
+    "explanation": "The instantaneous rate is the derivative -d[reactant]/dt, given by the gradient of the tangent to the concentration-time curve.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L081Q10",
+    "question": "Why does the rate of a chemical reaction generally decrease as the reaction proceeds?",
+    "options": [
+      "The activation energy barrier increases progressively over time",
+      "Reactant concentrations fall, reducing the collision frequency",
+      "Product molecules act as competitive catalytic poisons",
+      "Temperature within the container spontaneously drops to zero"
+    ],
+    "answer": 1,
+    "explanation": "As reactants are converted into products, reactant concentrations diminish, causing collisions between reactant particles to become less frequent.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L031Q1",
+    "question": "Why do individual atoms spontaneously form chemical bonds with each other?",
+    "options": [
+      "To achieve a lower potential energy state",
+      "To increase their nuclear positive charge",
+      "To expand their atomic radius indefinitely",
+      "To eliminate all inner core electron shells"
+    ],
+    "answer": 0,
+    "explanation": "Bond formation releases energy, allowing bonded atoms to reach a lower and more stable potential energy state.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L031Q2",
+    "question": "What does the octet rule predict about main-group atoms during bonding?",
+    "options": [
+      "Atoms gain eight additional nuclear protons",
+      "Atoms gain, lose, or share to reach 8 valence",
+      "Atoms split their valence shell into eight sets",
+      "Atoms bond only in multiples of eight molecules"
+    ],
+    "answer": 1,
+    "explanation": "Main-group atoms tend to react so that their outermost valence shell contains eight electrons, mimicking noble gas stability.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L031Q3",
+    "question": "Which element achieves chemical stability with a duet of two valence electrons rather than an octet?",
+    "options": [
+      "Carbon",
+      "Oxygen",
+      "Hydrogen",
+      "Nitrogen"
+    ],
+    "answer": 2,
+    "explanation": "Hydrogen only has a 1s orbital and is fully stabilized with two electrons, like helium.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L031Q4",
+    "question": "Which molecule is a classic example of an incomplete octet on its central atom?",
+    "options": [
+      "Water (H2O)",
+      "Methane (CH4)",
+      "Ammonia (NH3)",
+      "Boron trifluoride (BF3)"
+    ],
+    "answer": 3,
+    "explanation": "The central boron atom in BF3 is surrounded by only six valence electrons, forming a stable incomplete octet.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L031Q5",
+    "question": "Which central atom can accommodate an expanded octet with more than eight valence electrons?",
+    "options": [
+      "Sulfur in SF6",
+      "Carbon in CF4",
+      "Nitrogen in NF3",
+      "Oxygen in OF2"
+    ],
+    "answer": 0,
+    "explanation": "Period 3 elements like sulfur have accessible d orbitals that permit expanded octets, holding 12 electrons in SF6.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L031Q6",
+    "question": "What general type of bonding occurs when electrons are transferred from a metal to a nonmetal?",
+    "options": [
+      "Nonpolar covalent bonding",
+      "Ionic bonding",
+      "Metallic bonding",
+      "Hydrogen bonding"
+    ],
+    "answer": 1,
+    "explanation": "Ionic bonds form when electrons transfer from electropositive metals to electronegative nonmetals, producing attracting ions.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L031Q7",
+    "question": "What type of chemical bonding involves electron pairs shared mutually between two nonmetal atoms?",
+    "options": [
+      "Ionic bonding",
+      "Metallic bonding",
+      "Covalent bonding",
+      "Nuclear bonding"
+    ],
+    "answer": 2,
+    "explanation": "Covalent bonds form when two nonmetal atoms share one or more pairs of valence electrons.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L031Q8",
+    "question": "What happens to energy when a stable chemical bond forms between two isolated atoms?",
+    "options": [
+      "Energy is continuously absorbed from the environment",
+      "Total energy remains unchanged",
+      "Energy is converted into mass",
+      "Energy is released to the surroundings"
+    ],
+    "answer": 3,
+    "explanation": "Bond formation is an exothermic process that releases energy as attractive electrostatic forces stabilize the system.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L031Q9",
+    "question": "What is the energy required to break one mole of chemical bonds in the gas phase called?",
+    "options": [
+      "Bond dissociation energy",
+      "Lattice formation energy",
+      "Electron affinity energy",
+      "Kinetic activation energy"
+    ],
+    "answer": 0,
+    "explanation": "Bond dissociation energy measures the bond strength by quantifying the energy needed to cleave the bond homolytically.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L031Q10",
+    "question": "Why can Period 2 elements like carbon and nitrogen never form expanded octets?",
+    "options": [
+      "They lack positive nuclear protons",
+      "They have no available d sublevels",
+      "Their electronegativity is zero",
+      "Their valence electrons cannot pair"
+    ],
+    "answer": 1,
+    "explanation": "Period 2 elements only possess 2s and 2p valence orbitals, limiting them strictly to a maximum of eight electrons.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  }
+]

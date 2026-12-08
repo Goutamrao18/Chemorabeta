@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L089Q1",
+    "question": "What is the fundamental thermodynamic equation defining Gibbs free energy change (ΔG)?",
+    "options": [
+      "ΔG = ΔH + T · ΔS equation",
+      "ΔG = ΔH - T · ΔS equation",
+      "ΔG = ΔS - T · ΔH equation",
+      "ΔG = ΔH / (T · ΔS) equation"
+    ],
+    "answer": 1,
+    "explanation": "The Gibbs-Helmholtz equation defines free energy at constant temperature as ΔG = ΔH - TΔS.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L089Q2",
+    "question": "What criterion for Gibbs free energy change (ΔG) indicates that a reaction is thermodynamically feasible (spontaneous)?",
+    "options": [
+      "ΔG must be strictly positive (ΔG > 0)",
+      "ΔG must equal zero exactly (ΔG = 0)",
+      "ΔG must be strictly negative (ΔG < 0)",
+      "ΔG must equal the reaction enthalpy"
+    ],
+    "answer": 2,
+    "explanation": "A process is thermodynamically feasible and spontaneous under constant temperature and pressure only when ΔG is negative (< 0).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L089Q3",
+    "question": "Under what conditions is a reaction with ΔH < 0 and ΔS > 0 thermodynamically spontaneous?",
+    "options": [
+      "Only at extremely high temperatures",
+      "Only at temperatures below 273 Kelvin",
+      "It can never be spontaneous at any temp",
+      "At all temperatures without exception"
+    ],
+    "answer": 3,
+    "explanation": "When ΔH is negative and ΔS is positive, both terms (-TΔS is negative) contribute negatively, ensuring ΔG < 0 at all temperatures.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L089Q4",
+    "question": "For an endothermic reaction (ΔH > 0) with positive entropy change (ΔS > 0), when does it become spontaneous?",
+    "options": [
+      "Only at sufficiently high temperatures where T · ΔS > ΔH",
+      "Only at very low temperatures approaching absolute zero",
+      "At all possible temperatures regardless of thermal energy",
+      "Never, because endothermic reactions cannot be spontaneous"
+    ],
+    "answer": 0,
+    "explanation": "As temperature rises, the TΔS term grows; once T > ΔH/ΔS, TΔS exceeds ΔH, driving ΔG to become negative.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L089Q5",
+    "question": "How is the crossover temperature (T) at which a reaction shifts between non-spontaneous and spontaneous calculated?",
+    "options": [
+      "T = ΔS / ΔH crossover ratio",
+      "T = ΔH / ΔS crossover ratio",
+      "T = ΔH · ΔS product value",
+      "T = ΔG / (R · ln K) ratio"
+    ],
+    "answer": 1,
+    "explanation": "At the threshold of spontaneity, ΔG = 0, giving 0 = ΔH - TΔS, which rearranges to T = ΔH / ΔS (with units in Joules and Kelvin).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L089Q6",
+    "question": "What is the thermodynamic value of ΔG when a system has reached dynamic chemical equilibrium?",
+    "options": [
+      "ΔG is strongly negative (ΔG << 0)",
+      "ΔG is strongly positive (ΔG >> 0)",
+      "ΔG is strictly zero (ΔG = 0)",
+      "ΔG oscillates between +1 and -1"
+    ],
+    "answer": 2,
+    "explanation": "At equilibrium, the system has minimized its free energy, and forward and reverse driving forces balance, so ΔG = 0.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L089Q7",
+    "question": "Why might a reaction with a highly negative ΔG° fail to show any observable progress at room temperature?",
+    "options": [
+      "Negative ΔG° violates the Second Law of Thermodynamics",
+      "The reaction has reached its thermodynamic end state already",
+      "The equilibrium constant for the reaction must be zero",
+      "High activation energy creates kinetic stability (kinetic control)"
+    ],
+    "answer": 3,
+    "explanation": "A reaction may be thermodynamically favored (ΔG < 0) but kinetically hindered if high activation energy prevents measurable reaction at room temperature.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L089Q8",
+    "question": "What equation links standard Gibbs free energy change (ΔG°) directly to the equilibrium constant (K)?",
+    "options": [
+      "ΔG° = - R · T · ln(K)",
+      "ΔG° = + R · T · ln(K)",
+      "ΔG° = - n · F · ln(K)",
+      "ΔG° = - R · T / ln(K)"
+    ],
+    "answer": 0,
+    "explanation": "The fundamental thermodynamic relation between standard free energy and equilibrium is ΔG° = -RT ln(K).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L089Q9",
+    "question": "What is the common unit error students make when calculating ΔG = ΔH - TΔS?",
+    "options": [
+      "Multiplying temperature by gas constant R instead of Kelvin",
+      "Dividing enthalpy by molecular mass before multiplying by temp",
+      "Failing to convert ΔS from J to kJ (or ΔH from kJ to J)",
+      "Expressing temperature in Celsius degrees instead of Fahrenheit"
+    ],
+    "answer": 2,
+    "explanation": "ΔH is usually given in kJ·mol^-1 while ΔS is given in J·K^-1·mol^-1; ΔS must be divided by 1000 before subtracting from ΔH.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L089Q10",
+    "question": "If a chemical reaction has K > 1 at 298 K, what must be true about its standard Gibbs free energy change ΔG°?",
+    "options": [
+      "ΔG° must be strictly positive",
+      "ΔG° must equal zero exactly",
+      "ΔG° depends solely on catalyst presence",
+      "ΔG° must be strictly negative"
+    ],
+    "answer": 3,
+    "explanation": "Since ln(K) > 0 when K > 1, the relation ΔG° = -RT ln(K) ensures that ΔG° must be negative.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  }
+]

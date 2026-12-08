@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L075Q1",
+    "question": "Why must unknown solutions be acidified with dilute nitric acid (HNO3) before adding silver nitrate?",
+    "options": [
+      "To decompose carbonate and sulfite ions forming false precipitates",
+      "To oxidize halide ions into elemental halogen diatomic molecules",
+      "To provide hydronium ions that catalyze the precipitation reaction",
+      "To adjust the solution to neutral pH to prevent silver reduction"
+    ],
+    "answer": 0,
+    "explanation": "Acidification with dilute HNO3 eliminates carbonate and sulfite ions, which would otherwise form interfering white silver precipitates.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L075Q2",
+    "question": "What precipitate and colour confirm the presence of chloride ions (Cl-) when acidified AgNO3 is added?",
+    "options": [
+      "A pale cream precipitate of silver bromide (AgBr)",
+      "A white precipitate of silver chloride (AgCl)",
+      "A bright yellow precipitate of silver iodide",
+      "A dark black precipitate of silver oxide"
+    ],
+    "answer": 1,
+    "explanation": "Chloride ions react with silver ions to yield an insoluble white precipitate of silver chloride (AgCl).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L075Q3",
+    "question": "Which halide precipitate dissolves completely in dilute aqueous ammonia?",
+    "options": [
+      "Silver iodide (AgI yellow)",
+      "Silver bromide (AgBr cream)",
+      "Silver chloride (AgCl white)",
+      "Silver fluoride (AgF transparent)"
+    ],
+    "answer": 2,
+    "explanation": "AgCl has a sufficiently high Ksp to dissolve in dilute NH3, forming the soluble diamminesilver(I) complex [Ag(NH3)2]+.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L075Q4",
+    "question": "What is the solubility behaviour of silver bromide (AgBr) and silver iodide (AgI) in concentrated ammonia?",
+    "options": [
+      "Both AgBr and AgI dissolve completely in concentrated ammonia",
+      "Both AgBr and AgI remain completely insoluble in concentrated NH3",
+      "AgI dissolves completely whereas AgBr remains insoluble",
+      "AgBr dissolves in concentrated NH3 whereas AgI remains insoluble"
+    ],
+    "answer": 3,
+    "explanation": "AgBr dissolves in concentrated ammonia forming [Ag(NH3)2]+, but AgI is so insoluble (very low Ksp) that it remains unaffected.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L075Q5",
+    "question": "What colour is the silver iodide (AgI) precipitate formed upon adding acidified AgNO3 to an iodide solution?",
+    "options": [
+      "Pale yellow precipitate",
+      "Pure snowy-white precipitate",
+      "Pale cream precipitate",
+      "Dark reddish-brown precipitate"
+    ],
+    "answer": 0,
+    "explanation": "Iodide ions react with silver nitrate to produce an insoluble pale yellow precipitate of silver iodide (AgI).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L075Q6",
+    "question": "What visual feature indicates a positive result in the classic brown ring test for nitrate ions (NO3-)?",
+    "options": [
+      "A dense brown precipitate coating the bottom of the test tube",
+      "A brown ring at the junction between the two liquid layers",
+      "A pale brown gas that bleaches damp litmus paper placed at the mouth",
+      "The entire solution turns homogeneously dark muddy brown"
+    ],
+    "answer": 1,
+    "explanation": "A brown coordination complex, [Fe(H2O)5(NO)]2+, forms as a sharp brown ring at the interface between the aqueous mixture and conc. H2SO4.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L075Q7",
+    "question": "Why must freshly prepared iron(II) sulfate (FeSO4) be used in the brown ring test for nitrates?",
+    "options": [
+      "Old FeSO4 solutions polymerize into an insoluble gel matrix",
+      "Old solutions lose sulfate ions by photochemical decomposition",
+      "Atmospheric oxygen slowly oxidizes Fe2+ to unreactive Fe3+",
+      "Fresh solutions contain special radioactive tracer isotopes"
+    ],
+    "answer": 2,
+    "explanation": "Dissolved atmospheric oxygen rapidly oxidizes Fe2+ to Fe3+, which cannot form the required nitrosyl complex with NO.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L075Q8",
+    "question": "What gas is produced when a nitrate solution is heated with Devarda's alloy (or aluminium) and excess NaOH?",
+    "options": [
+      "Nitrogen dioxide gas with choking odour",
+      "Pure atmospheric nitrogen gas",
+      "Dinitrogen monoxide laughing gas",
+      "Ammonia gas turning red litmus blue"
+    ],
+    "answer": 3,
+    "explanation": "Aluminium in alkaline solution reduces nitrate ions (NO3-) to ammonia gas (NH3), which turns damp red litmus paper blue.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L075Q9",
+    "question": "Why should hydrochloric acid (HCl) never be used to acidify a solution before testing for halides with AgNO3?",
+    "options": [
+      "HCl oxidizes all halides to poisonous chlorine gas",
+      "HCl introduces chloride ions that precipitate white AgCl",
+      "HCl reduces silver ions to a dark silver mirror coating",
+      "HCl reacts violently with silver nitrate evolving toxic fumes"
+    ],
+    "answer": 1,
+    "explanation": "Hydrochloric acid contains chloride ions (Cl-), which would immediately precipitate white AgCl, producing a false positive.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L075Q10",
+    "question": "What happens when a white precipitate of AgCl is exposed to sunlight for several minutes?",
+    "options": [
+      "It dissolves completely to form a transparent solution",
+      "It undergoes effervescence releasing chlorine dioxide gas",
+      "It darkens to purple-grey due to reduction to metallic silver",
+      "It melts into a yellow liquid that coats the container"
+    ],
+    "answer": 2,
+    "explanation": "Photodecomposition of AgCl by ultraviolet light releases chlorine and produces finely divided metallic silver, turning the precipitate purple-grey.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  }
+]

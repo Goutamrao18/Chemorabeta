@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L004Q1",
+    "question": "Which laboratory tool is used to separate insoluble sand from liquid water?",
+    "options": [
+      "A fractionating column",
+      "A calibrated glass burette",
+      "A stopcock separating funnel",
+      "A funnel with filter paper"
+    ],
+    "answer": 3,
+    "explanation": "A funnel lined with filter paper traps insoluble sand while allowing water to pass through.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L004Q2",
+    "question": "Which technique produces pure drinking water from salty sea water?",
+    "options": [
+      "Simple distillation",
+      "Gravity filtration",
+      "Magnetic separation",
+      "Manual decantation"
+    ],
+    "answer": 0,
+    "explanation": "Simple distillation boils sea water and condenses pure water vapor, leaving salt behind.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L004Q3",
+    "question": "Which tool can easily pull iron filings out of powdered yellow sulfur?",
+    "options": [
+      "A paper filter cone",
+      "A handheld bar magnet",
+      "A glass stirring rod",
+      "A heating crucible"
+    ],
+    "answer": 1,
+    "explanation": "Iron is ferromagnetic and is attracted to a magnet, while sulfur is non-magnetic.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L004Q4",
+    "question": "Which apparatus is best suited to separate cooking oil from liquid water?",
+    "options": [
+      "A Liebig condenser",
+      "A Büchner funnel",
+      "A separating funnel",
+      "An evaporating dish"
+    ],
+    "answer": 2,
+    "explanation": "A separating funnel allows the denser bottom water layer to be drained from the upper oil layer.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L004Q5",
+    "question": "To recover dry table salt from an aqueous solution, which process is used?",
+    "options": [
+      "Paper filtration",
+      "Centrifugation",
+      "Magnetic sorting",
+      "Evaporation to dryness"
+    ],
+    "answer": 3,
+    "explanation": "Evaporating the water leaves dry salt crystals behind in the evaporating dish.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L004Q6",
+    "question": "What is the pure liquid collected during a simple distillation called?",
+    "options": [
+      "The collected distillate",
+      "The solid filter residue",
+      "The insoluble precipitate",
+      "The suspended muddy sludge"
+    ],
+    "answer": 0,
+    "explanation": "The vapor that condenses and collects in the receiving flask is called the distillate.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L004Q7",
+    "question": "What is the solid caught on filter paper after filtration called?",
+    "options": [
+      "The liquid filtrate",
+      "The solid residue",
+      "The pure solvent",
+      "The clear solution"
+    ],
+    "answer": 1,
+    "explanation": "The solid material trapped on the filter paper is called the residue.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L004Q8",
+    "question": "What is the method of gently pouring off liquid from settled solid called?",
+    "options": [
+      "Centrifugation",
+      "Crystallization",
+      "Decantation",
+      "Sublimation"
+    ],
+    "answer": 2,
+    "explanation": "Decanting is carefully pouring liquid off after heavy sediments settle to the bottom.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L004Q9",
+    "question": "Which method separates liquids with different boiling points, like ethanol and water?",
+    "options": [
+      "Gravity decantation",
+      "Paper filtration",
+      "Magnetic separation",
+      "Fractional distillation"
+    ],
+    "answer": 3,
+    "explanation": "Fractional distillation separates miscible liquids by boiling them and condensing vapors at different temperatures.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L004Q10",
+    "question": "How can large copper sulfate crystals be grown from a hot saturated solution?",
+    "options": [
+      "By cooling the solution slowly",
+      "By boiling the solution rapidly",
+      "By filtering with coarse paper",
+      "By adding cold vegetable oil"
+    ],
+    "answer": 0,
+    "explanation": "Slow cooling of a hot saturated solution allows copper sulfate particles to organize into large crystals.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  }
+]

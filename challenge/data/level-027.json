@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L027Q1",
+    "question": "Which orbital sublevel is being filled across the transition metals in Groups 3 to 12?",
+    "options": [
+      "The s sublevel",
+      "The p sublevel",
+      "The d sublevel",
+      "The f sublevel"
+    ],
+    "answer": 2,
+    "explanation": "Transition metals belong to the d-block where electrons progressively occupy d orbitals.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L027Q2",
+    "question": "Which of the following is a characteristic property of most transition metal compounds?",
+    "options": [
+      "They are colorless like table salt",
+      "They sublime readily at room temp",
+      "They lack electrical conductivity",
+      "They form brightly colored solutions"
+    ],
+    "answer": 3,
+    "explanation": "Partially filled d orbitals allow electronic d-d transitions that absorb specific wavelengths of light, creating vivid colors.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L027Q3",
+    "question": "Why do transition metals exhibit variable oxidation states (such as Fe2+ and Fe3+)?",
+    "options": [
+      "Inner d and outer s electrons have close energy",
+      "Their nuclei can lose or gain nuclear protons",
+      "They constantly capture free neutrons from air",
+      "Their core shells shed pairs of inert leptons"
+    ],
+    "answer": 0,
+    "explanation": "The energies of the 4s and 3d electrons are very close, allowing variable numbers of electrons to be lost in bonding.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L027Q4",
+    "question": "Which transition metal is famously used as an industrial catalyst in the Haber process for ammonia synthesis?",
+    "options": [
+      "Copper",
+      "Iron",
+      "Gold",
+      "Zinc"
+    ],
+    "answer": 1,
+    "explanation": "Finely divided iron serves as the heterogeneous catalyst in the Haber process (N2 + 3H2 -> 2NH3).",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L027Q5",
+    "question": "Which transition metal is the only metal that is liquid at standard room temperature?",
+    "options": [
+      "Gallium",
+      "Bromine",
+      "Mercury",
+      "Cesium"
+    ],
+    "answer": 2,
+    "explanation": "Mercury (Hg) has an unusually stable relativistic electron configuration that gives it a melting point of -38.8 °C.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L027Q6",
+    "question": "What name is given to the two rows of f-block elements placed at the bottom of the periodic table?",
+    "options": [
+      "Alkali and alkaline earths",
+      "Halogens and noble gases",
+      "Metalloids and semimetals",
+      "Lanthanides and actinides"
+    ],
+    "answer": 3,
+    "explanation": "The two detached f-block rows are the lanthanide series (4f) and the actinide series (5f).",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L027Q7",
+    "question": "Why is copper widely selected for household electrical wiring over other metals?",
+    "options": [
+      "High electrical conductivity and ductility",
+      "Extremely low density and brittle structure",
+      "High chemical reactivity with moisture",
+      "Ability to sublime without melted liquid"
+    ],
+    "answer": 0,
+    "explanation": "Copper has exceptionally high electrical conductivity, excellent ductility, and resistance to corrosion.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L027Q8",
+    "question": "Which actinide element is used as fuel in commercial nuclear power reactors?",
+    "options": [
+      "Radium",
+      "Uranium",
+      "Thorium",
+      "Lead"
+    ],
+    "answer": 1,
+    "explanation": "Uranium-235 undergoes controlled nuclear fission to generate heat in commercial nuclear power plants.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L027Q9",
+    "question": "How do transition metals generally compare to alkali metals in physical properties?",
+    "options": [
+      "Transition metals are softer and melt lower",
+      "Transition metals float on top of water",
+      "Transition metals lack metallic luster",
+      "Transition metals are harder and denser"
+    ],
+    "answer": 3,
+    "explanation": "Due to strong metallic bonding involving both s and d electrons, transition metals are much harder and denser.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L027Q10",
+    "question": "Why are elements like gold, silver, and platinum referred to as 'noble metals'?",
+    "options": [
+      "They are exclusively found in royal crowns",
+      "They form covalent giant molecular chains",
+      "They resist corrosion and chemical oxidation",
+      "They decay into noble gases spontaneously"
+    ],
+    "answer": 2,
+    "explanation": "Noble metals have very high standard reduction potentials and resist oxidation and acid corrosion.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  }
+]

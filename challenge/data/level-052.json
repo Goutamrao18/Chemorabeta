@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L052Q1",
+    "question": "What does the mathematical formula pH = -log[H+] define?",
+    "options": [
+      "The total grams of dissolved solute",
+      "The negative logarithm of hydrogen ion conc",
+      "The electrical resistance of a salt solution",
+      "The boiling point elevation of acid solvents"
+    ],
+    "answer": 1,
+    "explanation": "The pH scale represents the negative base-10 logarithm of hydrogen (hydronium) ion concentration in mol/L.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L052Q2",
+    "question": "What is the pH of a neutral aqueous solution at 25 °C?",
+    "options": [
+      "pH 0",
+      "pH 14",
+      "pH 7",
+      "pH 1"
+    ],
+    "answer": 2,
+    "explanation": "In pure neutral water at 25 °C, [H+] = [OH-] = 1.0 * 10^-7 M, yielding a pH of exactly 7.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L052Q3",
+    "question": "If the pH of a solution decreases by 2 units (e.g. from pH 5 to pH 3), how does [H+] change?",
+    "options": [
+      "It doubles in concentration",
+      "It decreases by ten times",
+      "It increases by two times",
+      "It increases by 100 times"
+    ],
+    "answer": 3,
+    "explanation": "The pH scale is logarithmic: a decrease of 2 pH units corresponds to a 10^2 = 100-fold increase in [H+].",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L052Q4",
+    "question": "What is the actual chemical species formed when a proton (H+) associates with a water molecule?",
+    "options": [
+      "Hydronium ion (H3O+)",
+      "Hydroxide ion (OH-)",
+      "Hydride ion (H-)",
+      "Peroxide ion (O2 2-)"
+    ],
+    "answer": 0,
+    "explanation": "Bare protons do not exist independently in water; they bond with H2O to form hydronium ions (H3O+).",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L052Q5",
+    "question": "What is the pH of a 0.010 M hydrochloric acid (HCl) solution?",
+    "options": [
+      "pH 1.0",
+      "pH 2.0",
+      "pH 3.0",
+      "pH 12.0"
+    ],
+    "answer": 1,
+    "explanation": "HCl fully dissociates: [H+] = 0.010 M = 10^-2 M, so pH = -log(10^-2) = 2.0.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L052Q6",
+    "question": "What is the value of the ion product of water (Kw = [H+][OH-]) at 25 °C?",
+    "options": [
+      "1.0 * 10^-7",
+      "7.0 * 10^-14",
+      "1.0 * 10^-14",
+      "1.0 * 10^7"
+    ],
+    "answer": 2,
+    "explanation": "At 25 °C, the autoionization equilibrium constant of water Kw equals 1.0 * 10^-14.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L052Q7",
+    "question": "If a basic solution has a pOH of 4.0 at 25 °C, what is its pH (pH + pOH = 14)?",
+    "options": [
+      "4.0",
+      "7.0",
+      "14.0",
+      "10.0"
+    ],
+    "answer": 3,
+    "explanation": "Because pH + pOH = 14 at 25 °C, pH = 14 - 4.0 = 10.0.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L052Q8",
+    "question": "Which pH value represents the most strongly acidic solution?",
+    "options": [
+      "pH 1",
+      "pH 5",
+      "pH 7",
+      "pH 13"
+    ],
+    "answer": 0,
+    "explanation": "Lower pH numbers reflect higher hydronium concentrations, so pH 1 is the most strongly acidic.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L052Q9",
+    "question": "What is the hydronium ion concentration of a solution with a pH of 4.0?",
+    "options": [
+      "4.0 * 10^-1 M",
+      "1.0 * 10^-10 M",
+      "1.0 * 10^-4 M",
+      "1.0 * 10^-7 M"
+    ],
+    "answer": 2,
+    "explanation": "[H+] = 10^-pH = 10^-4.0 = 1.0 * 10^-4 M.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  },
+  {
+    "id": "L052Q10",
+    "question": "Can an aqueous solution ever have a negative pH value?",
+    "options": [
+      "No, the scale stops at 0",
+      "Yes, in concentrated strong acid",
+      "Only when freezing point drops",
+      "Only under negative air pressure"
+    ],
+    "answer": 1,
+    "explanation": "Extremely concentrated strong acids with [H+] > 1.0 M (such as 12 M HCl) have calculated pH values below zero.",
+    "difficulty": "Hard",
+    "points": 225,
+    "topic": "Acids Bases Salts"
+  }
+]

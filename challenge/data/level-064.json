@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L064Q1",
+    "question": "What are the sole products of the complete combustion of an alkane in excess oxygen?",
+    "options": [
+      "Carbon monoxide gas and hydrogen gas",
+      "Carbon dioxide and water vapour",
+      "Carbon soot, water, and methane",
+      "Formic acid and hydrogen peroxide"
+    ],
+    "answer": 1,
+    "explanation": "Complete combustion of hydrocarbons in excess oxygen oxidizes all carbon to CO2 and all hydrogen to H2O.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L064Q2",
+    "question": "Which toxic, odorless gas forms during incomplete combustion of alkanes?",
+    "options": [
+      "Sulfur dioxide (SO2)",
+      "Carbon dioxide (CO2)",
+      "Nitrogen dioxide (NO2)",
+      "Carbon monoxide (CO)"
+    ],
+    "answer": 3,
+    "explanation": "Incomplete combustion in limited oxygen produces carbon monoxide (CO), which binds irreversibly to haemoglobin.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L064Q3",
+    "question": "What reaction conditions are required for methane to react with chlorine gas?",
+    "options": [
+      "Ultraviolet light (UV) or high temperature",
+      "Aqueous acidic solution at ice temperature",
+      "Concentrated sulfuric acid catalyst at 25 °C",
+      "Finely divided nickel catalyst under vacuum"
+    ],
+    "answer": 0,
+    "explanation": "Free-radical halogenation requires ultraviolet light or heat to homolytically cleave the Cl-Cl bond into chlorine radicals.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L064Q4",
+    "question": "What mechanism governs the chlorination of alkanes in the presence of UV light?",
+    "options": [
+      "Electrophilic addition reaction",
+      "Free radical substitution reaction",
+      "Nucleophilic substitution (SN2)",
+      "Elimination reaction forming alkenes"
+    ],
+    "answer": 1,
+    "explanation": "Halogenation of alkanes proceeds through a free radical substitution mechanism consisting of initiation, propagation, and termination.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L064Q5",
+    "question": "What occurs during the initiation step of free-radical chlorination of methane?",
+    "options": [
+      "A chlorine radical abstracts hydrogen from methane",
+      "Two methyl radicals combine to form ethane gas",
+      "A Cl2 molecule absorbs UV light and cleaves homolytically",
+      "Methane heterolytically splits into methyl and hydride ions"
+    ],
+    "answer": 2,
+    "explanation": "In the initiation step, a chlorine molecule absorbs a quantum of UV light, breaking homolytically into two chlorine free radicals.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L064Q6",
+    "question": "Why are alkanes relatively unreactive at room temperature compared to alkenes?",
+    "options": [
+      "They have large permanent molecular dipoles that repel reagents",
+      "Their carbon atoms have empty p-orbitals that hinder attack",
+      "Their molecules are completely insoluble in all non-polar liquids",
+      "Their strong C-C and C-H sigma bonds lack polarity and pi electrons"
+    ],
+    "answer": 3,
+    "explanation": "Alkanes possess strong, non-polar sigma bonds and lack regions of high electron density (pi bonds), making them chemically inert under mild conditions.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L064Q7",
+    "question": "How many moles of O2 are consumed in the complete combustion of 1 mole of propane (C3H8)?",
+    "options": [
+      "5 moles of O2",
+      "3 moles of O2",
+      "4 moles of O2",
+      "7 moles of O2"
+    ],
+    "answer": 0,
+    "explanation": "The balanced equation is C3H8 + 5 O2 → 3 CO2 + 4 H2O, consuming exactly 5 moles of O2 per mole of propane.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L064Q8",
+    "question": "What industrial process breaks long-chain alkanes into smaller, more valuable alkanes and alkenes?",
+    "options": [
+      "Catalytic hydrogenation",
+      "Thermal or catalytic cracking",
+      "Steam reforming of syngas",
+      "Fractional condensation"
+    ],
+    "answer": 1,
+    "explanation": "Cracking breaks C-C bonds in heavy crude oil fractions to generate high-demand petrol fractions and reactive alkene feedstocks.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L064Q9",
+    "question": "Which observation indicates incomplete combustion of a hydrocarbon fuel?",
+    "options": [
+      "A clear, roaring blue flame with no residue",
+      "Condensation of water droplets on cold surfaces",
+      "A yellow luminous flame depositing black soot",
+      "Complete conversion to invisible odorless gases"
+    ],
+    "answer": 2,
+    "explanation": "A yellow smoky flame results from glowing unburnt carbon (soot) particles formed during incomplete combustion in limited oxygen.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L064Q10",
+    "question": "What byproduct formed in trace amounts during methane chlorination confirms methyl radical dimerization?",
+    "options": [
+      "Tetrachloromethane (CCl4)",
+      "Dichloromethane (CH2Cl2)",
+      "Chloroform (CHCl3)",
+      "Ethane (C2H6)"
+    ],
+    "answer": 3,
+    "explanation": "Ethane forms when two methyl radicals collide and terminate (•CH3 + •CH3 → C2H6), confirming the radical mechanism.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  }
+]

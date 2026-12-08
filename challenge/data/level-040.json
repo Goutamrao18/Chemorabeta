@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L040Q1",
+    "question": "How do intermolecular forces (IMFs) differ from intramolecular chemical bonds?",
+    "options": [
+      "IMFs are much stronger than covalent bonds",
+      "IMFs occur only between nuclear protons",
+      "Intramolecular bonds hold separate molecules",
+      "IMFs hold molecules together; bonds hold atoms"
+    ],
+    "answer": 3,
+    "explanation": "Intramolecular bonds (covalent, ionic) bind atoms within a molecule, while IMFs are weaker forces between separate molecules.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L040Q2",
+    "question": "What are London dispersion forces caused by?",
+    "options": [
+      "Temporary fluctuations in electron cloud density",
+      "Permanent electrostatic attraction of ions",
+      "Direct sharing of outer valence electrons",
+      "Gravitational attraction between light nuclei"
+    ],
+    "answer": 0,
+    "explanation": "London dispersion forces arise from instantaneous dipoles created by random electron movements, inducing dipoles in neighboring atoms.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L040Q3",
+    "question": "What conditions are required for hydrogen bonding to occur between molecules?",
+    "options": [
+      "Hydrogen must bond to any metallic cation",
+      "Hydrogen bonded directly to N, O, or F atoms",
+      "Hydrogen must acquire a net negative charge",
+      "Hydrogen atoms must share three electron pairs"
+    ],
+    "answer": 1,
+    "explanation": "Hydrogen bonds form when hydrogen is covalently bonded to small, highly electronegative atoms (N, O, or F).",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L040Q4",
+    "question": "Why does water (H2O) have a much higher boiling point (100 °C) than hydrogen sulfide (H2S, -60 °C)?",
+    "options": [
+      "H2O molecules are much heavier than H2S",
+      "H2S forms stronger ionic crystal lattices",
+      "H2O molecules form extensive hydrogen bonds",
+      "Sulfur is more electronegative than oxygen"
+    ],
+    "answer": 2,
+    "explanation": "Strong hydrogen bonding between water molecules requires substantial thermal energy to break, elevating its boiling point.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L040Q5",
+    "question": "Which intermolecular force is present in ALL molecules, including nonpolar molecules like CH4 and O2?",
+    "options": [
+      "Hydrogen bonding",
+      "Dipole-dipole forces",
+      "Ion-dipole forces",
+      "London dispersion forces"
+    ],
+    "answer": 3,
+    "explanation": "London dispersion forces exist in all atoms and molecules because all have fluctuating electron clouds.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L040Q6",
+    "question": "Why do boiling points of noble gases increase down Group 18 from helium to xenon?",
+    "options": [
+      "Larger electron clouds increase dispersion forces",
+      "Heavier noble gases form covalent dimers in gas",
+      "Nuclear charge repels external heat energy",
+      "Xenon forms permanent dipole-dipole attractions"
+    ],
+    "answer": 0,
+    "explanation": "Larger electron clouds are more polarizable, leading to stronger London dispersion forces and higher boiling points.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L040Q7",
+    "question": "What type of intermolecular force predominates between polar molecules that lack N-H, O-H, or F-H bonds (like HCl)?",
+    "options": [
+      "Hydrogen bonding",
+      "Dipole-dipole attractions",
+      "Ionic lattice forces",
+      "Metallic bonding"
+    ],
+    "answer": 1,
+    "explanation": "Permanent molecular dipoles align positive and negative ends, producing dipole-dipole attractions.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L040Q8",
+    "question": "Why is ice less dense than liquid water, allowing it to float?",
+    "options": [
+      "Ice molecules expand into individual atoms",
+      "Water molecules decompose when freezing",
+      "Hydrogen bonds lock into an open hexagonal lattice",
+      "Dissolved air bubbles force ice to the surface"
+    ],
+    "answer": 2,
+    "explanation": "Upon freezing, hydrogen bonds lock H2O molecules into an open, hexagonal crystal lattice that is less dense than liquid water.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L040Q9",
+    "question": "Which of the following substances has the highest boiling point?",
+    "options": [
+      "Water (H2O)",
+      "Methane (CH4)",
+      "Oxygen (O2)",
+      "Hydrogen (H2)"
+    ],
+    "answer": 0,
+    "explanation": "Water has strong hydrogen bonding, while methane, oxygen, and hydrogen are nonpolar with only weak dispersion forces.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L040Q10",
+    "question": "What is the relative order of strength for intermolecular forces from weakest to strongest?",
+    "options": [
+      "Hydrogen bonding < Dipole-dipole < Dispersion",
+      "Dipole-dipole < Hydrogen bonding < Dispersion",
+      "Hydrogen bonding < Dispersion < Dipole-dipole",
+      "Dispersion < Dipole-dipole < Hydrogen bonding"
+    ],
+    "answer": 3,
+    "explanation": "For molecules of comparable size, London dispersion is typically weakest, followed by dipole-dipole, with hydrogen bonding being strongest.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  }
+]

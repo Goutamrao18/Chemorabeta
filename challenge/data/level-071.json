@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L071Q1",
+    "question": "Which glassware is calibrated to contain one exact volume at a specified temperature?",
+    "options": [
+      "Volumetric flask calibrated with a single graduation mark",
+      "Graduated measuring cylinder with multiple milliliter marks",
+      "Conical Erlenmeyer flask with approximate volume markings",
+      "Standard laboratory glass beaker with rough graduations"
+    ],
+    "answer": 0,
+    "explanation": "A volumetric flask is precision calibrated to contain one specific volume when filled exactly to the graduation mark.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L071Q2",
+    "question": "Which apparatus delivers variable, finely controlled volumes during an acid-base titration?",
+    "options": [
+      "A wide-neck glass separating funnel",
+      "A graduated glass burette with a stopcock",
+      "A fixed-volume glass bulb pipette",
+      "A long-stem liquid filtering funnel"
+    ],
+    "answer": 1,
+    "explanation": "A burette delivers continuously variable and precisely measured liquid volumes controlled by a stopcock.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L071Q3",
+    "question": "How should the volume of an aqueous liquid with a concave meniscus be read in a burette?",
+    "options": [
+      "From the top edge of the liquid clinging to glass",
+      "From the midway point between the top and bottom rims",
+      "At the lowest central point of the curved meniscus",
+      "By averaging readings taken from above and below the line"
+    ],
+    "answer": 2,
+    "explanation": "Concave aqueous menisci must always be read horizontally at eye level from the bottom-most curve to avoid parallax error.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L071Q4",
+    "question": "What measurement error occurs if a liquid level is read with the observer's eye above the meniscus?",
+    "options": [
+      "Systematic thermal expansion error",
+      "Random balance calibration error",
+      "Volumetric glassware delivery error",
+      "Optical parallax perspective error"
+    ],
+    "answer": 3,
+    "explanation": "Parallax error occurs when viewing a meniscus from above or below horizontal eye level, giving false apparent readings.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L071Q5",
+    "question": "What does the calibration mark 'TD' (To Deliver) stamped on a volumetric pipette indicate?",
+    "options": [
+      "It delivers stated volume; do not blow out the final drop",
+      "It must be completely blown dry to expel every residual drop",
+      "It is calibrated solely for non-aqueous organic solvents",
+      "It only measures accurately when heated to boiling temperature"
+    ],
+    "answer": 0,
+    "explanation": "'TD' pipettes are calibrated to deliver the stated volume by gravity; capillary retention in the tip is accounted for in calibration.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L071Q6",
+    "question": "Why should a volumetric pipette never be rinsed with deionized water immediately before sampling?",
+    "options": [
+      "Water permanently stains the borosilicate glass surface",
+      "Residual water droplets dilute the solution being transferred",
+      "Water accelerates chemical reaction with the rubber pipette bulb",
+      "Water causes the calibration line to fade under ambient light"
+    ],
+    "answer": 1,
+    "explanation": "Residual water inside the pipette dilutes the solution, changing its concentration; it should be rinsed with the solution itself.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L071Q7",
+    "question": "Why are conical (Erlenmeyer) flasks preferred over beakers as titration reaction vessels?",
+    "options": [
+      "Conical flasks have much more accurate side volume markings",
+      "Conical flasks can be heated to much higher temperatures",
+      "Tapered necks prevent liquid splattering during vigorous swirling",
+      "The narrow opening accelerates indicator colour transitions"
+    ],
+    "answer": 2,
+    "explanation": "The sloped walls of a conical flask contain liquid splashes during swirling, preventing loss of analyte during titration.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L071Q8",
+    "question": "What is the typical measurement uncertainty associated with a Class A 50 cm³ burette reading?",
+    "options": [
+      "± 1.00 cm³ tolerance",
+      "± 0.50 cm³ tolerance",
+      "± 0.20 cm³ tolerance",
+      "± 0.05 cm³ reading tolerance"
+    ],
+    "answer": 3,
+    "explanation": "A standard Class A 50 cm³ burette has 0.1 cm³ graduations and is readable to ± 0.05 cm³ (half of one graduation).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L071Q9",
+    "question": "Why should volumetric flasks never be used to dissolve solids using boiling water?",
+    "options": [
+      "Thermal expansion can permanently alter the calibrated volume",
+      "Borosilicate glass dissolves completely in hot neutral water",
+      "Heat causes the graduation line to evaporate from the neck",
+      "The glass reacts chemically with hot water to form silicates"
+    ],
+    "answer": 0,
+    "explanation": "Heating precision glassware can warp or expand the glass permanently, invalidating its factory volumetric calibration.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L071Q10",
+    "question": "What is the primary function of a glass wash bottle in volumetric analysis?",
+    "options": [
+      "Heating solutions directly over a Bunsen burner flame",
+      "Rinsing splattered analyte down flask walls with pure water",
+      "Measuring precise reagent volumes for standard titrations",
+      "Storing concentrated mineral acids safely under pressure"
+    ],
+    "answer": 1,
+    "explanation": "A wash bottle delivers fine streams of deionized water to wash adhering analyte droplets from the flask neck without affecting moles.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  }
+]

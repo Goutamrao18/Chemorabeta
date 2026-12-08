@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L025Q1",
+    "question": "How many valence electrons do all Group 17 halogens possess?",
+    "options": [
+      "7 valence electrons",
+      "1 valence electron",
+      "8 valence electrons",
+      "5 valence electrons"
+    ],
+    "answer": 0,
+    "explanation": "Halogens have an outer electron configuration of ns2 np5, possessing 7 valence electrons.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L025Q2",
+    "question": "Which halogen exists as a reddish-brown liquid at standard room temperature and pressure?",
+    "options": [
+      "Chlorine",
+      "Bromine",
+      "Iodine",
+      "Fluorine"
+    ],
+    "answer": 1,
+    "explanation": "Bromine is the only nonmetallic element that exists as a liquid at room temperature.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L025Q3",
+    "question": "What is the physical state and appearance of pure chlorine at room temperature?",
+    "options": [
+      "A shiny dark purple solid",
+      "A colorless odorless liquid",
+      "A pale yellow-green gas",
+      "A dense reddish-brown mist"
+    ],
+    "answer": 2,
+    "explanation": "Chlorine is a toxic, reactive gas with a characteristic pale yellow-green color.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L025Q4",
+    "question": "What happens to the chemical reactivity of halogens when moving down Group 17?",
+    "options": [
+      "Reactivity increases steadily",
+      "Reactivity remains constant",
+      "Reactivity peaks at iodine",
+      "Reactivity decreases steadily"
+    ],
+    "answer": 3,
+    "explanation": "Smaller halogens attract an incoming electron more strongly; thus, reactivity decreases from fluorine to iodine.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L025Q5",
+    "question": "Which halogen is the most chemically reactive and electronegative element of all?",
+    "options": [
+      "Fluorine",
+      "Chlorine",
+      "Bromine",
+      "Astatine"
+    ],
+    "answer": 0,
+    "explanation": "Fluorine has the highest electronegativity (3.98) and reacts with nearly all other elements.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L025Q6",
+    "question": "What type of ion is formed when a halogen atom gains an electron?",
+    "options": [
+      "A +1 cation",
+      "A -1 halide anion",
+      "A +2 cation",
+      "A neutral radical"
+    ],
+    "answer": 1,
+    "explanation": "Halogens gain one electron to achieve an octet, forming a halide anion with a -1 charge (F-, Cl-, Br-, I-).",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L025Q7",
+    "question": "Why do halogens exist naturally as diatomic molecules (F2, Cl2, Br2, I2)?",
+    "options": [
+      "They form ionic bonds between identical atoms",
+      "They need two nuclei to retain nuclear charge",
+      "Two atoms share a single electron pair to octet",
+      "They carry permanent magnetic dipole moments"
+    ],
+    "answer": 2,
+    "explanation": "Two halogen atoms each contribute one electron to a single covalent bond, completing octets for both.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L025Q8",
+    "question": "What happens when chlorine gas is bubbled through a solution of sodium bromide?",
+    "options": [
+      "No displacement reaction takes place",
+      "Sodium metal precipitates out",
+      "White sodium chloride powder settles",
+      "Chlorine displaces bromine to free Br2"
+    ],
+    "answer": 3,
+    "explanation": "Because chlorine is more reactive than bromine, it oxidizes bromide: Cl2 + 2NaBr -> 2NaCl + Br2.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L025Q9",
+    "question": "What is the physical appearance of solid iodine when heated gently?",
+    "options": [
+      "It sublimes into a purple vapor",
+      "It melts into a clear fluid",
+      "It catches fire with green flame",
+      "It breaks apart into red ash"
+    ],
+    "answer": 0,
+    "explanation": "Solid iodine readily sublimes upon gentle warming, producing a vivid purple gas.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L025Q10",
+    "question": "What does the word 'halogen' literally mean in Greek etymology?",
+    "options": [
+      "Acid former",
+      "Salt producer",
+      "Color maker",
+      "Light bearer"
+    ],
+    "answer": 1,
+    "explanation": "'Halogen' comes from the Greek roots 'hal-' (salt) and '-gen' (producing), because they react with metals to form salts.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  }
+]

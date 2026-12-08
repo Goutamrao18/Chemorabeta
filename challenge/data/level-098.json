@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L098Q1",
+    "question": "Why does liquid oxygen (O2) cling to the poles of a strong permanent magnet (paramagnetism)?",
+    "options": [
+      "O2 molecules carry a net positive electrical ionic charge",
+      "O2 undergoes rapid nuclear spin resonance at low temperature",
+      "All valence electrons in O2 are completely paired in Lewis octets",
+      "MO theory reveals two unpaired electrons in degenerate pi* orbitals"
+    ],
+    "answer": 3,
+    "explanation": "Molecular orbital theory shows that the two highest-energy electrons occupy separate degenerate π*2p antibonding orbitals with parallel spins, creating paramagnetism.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L098Q2",
+    "question": "How is bond order calculated from a molecular orbital diagram?",
+    "options": [
+      "Bond order = 0.5 · (bonding electrons - antibonding electrons)",
+      "Bond order = total valence electrons divided by atomic number",
+      "Bond order = bonding electrons plus antibonding electrons",
+      "Bond order = number of unoccupied non-bonding atomic orbitals"
+    ],
+    "answer": 0,
+    "explanation": "Bond order = 1/2 (Nb - Na), where Nb is number of electrons in bonding MOs and Na is number of electrons in antibonding MOs.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L098Q3",
+    "question": "What is the bond order of diatomic dinitrogen (N2) according to molecular orbital theory?",
+    "options": [
+      "Bond order of 1 (single bond)",
+      "Bond order of 3 (triple bond)",
+      "Bond order of 2 (double bond)",
+      "Bond order of 0 (unstable)"
+    ],
+    "answer": 1,
+    "explanation": "N2 has 8 bonding valence electrons and 2 antibonding electrons: Bond order = (8 - 2) / 2 = 3, corresponding to an exceptionally strong triple bond.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L098Q4",
+    "question": "What molecular geometry and hybridization are present in phosphorus pentachloride, PCl5?",
+    "options": [
+      "Regular octahedral geometry with sp3d2 hybridization.",
+      "Tetrahedral geometry with sp3 hybridization",
+      "Trigonal bipyramidal geometry with sp3d hybridization",
+      "Planar square geometry with dsp2 hybridization state"
+    ],
+    "answer": 2,
+    "explanation": "P forms five single bonds with zero lone pairs (5 electron pairs), adopting a trigonal bipyramidal geometry (sp3d hybridization).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L098Q5",
+    "question": "Why does sulfur hexafluoride (SF6) have an overall dipole moment of zero despite polar S-F bonds?",
+    "options": [
+      "Fluorine atoms lack electronegativity in solid crystals",
+      "The sulfur atom expands its octet to neutralize dipole charges",
+      "The S-F bonds are purely ionic with zero covalent character",
+      "The symmetrical octahedral geometry cancels all bond dipoles"
+    ],
+    "answer": 3,
+    "explanation": "In an octahedral arrangement, six identical polar S-F bond dipoles point in opposing Cartesian directions, canceling out completely (μ = 0).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L098Q6",
+    "question": "What orbital overlap creates a carbon-carbon pi (π) bond in ethene?",
+    "options": [
+      "Sideways (lateral) overlap of two parallel unhybridized 2p orbitals",
+      "End-on (head-on) overlap of two sp2 hybrid orbitals",
+      "Direct spherical overlap of two 1s atomic orbitals",
+      "Coordinate donation of a lone pair into an empty d orbital"
+    ],
+    "answer": 0,
+    "explanation": "A pi bond forms by the sideways (lateral) overlap of adjacent parallel unhybridized p orbitals, creating electron density above and below the internuclear axis.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L098Q7",
+    "question": "What orbital hybridization and bond angles characterize the carbon atoms in benzene?",
+    "options": [
+      "sp3 hybridization with 109.5° bond angles",
+      "sp2 hybridization with 120° planar bond angles",
+      "sp hybridization with 180° linear bond angles",
+      "dsp3 hybridization with 90° bond angles"
+    ],
+    "answer": 1,
+    "explanation": "Each carbon in benzene forms three planar sigma bonds using sp2 hybrid orbitals at 120°, leaving one unhybridized 2p orbital for ring delocalization.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L098Q8",
+    "question": "Which species is diamagnetic according to molecular orbital electron configurations?",
+    "options": [
+      "Superoxide ion (O2-)",
+      "Nitrogen monoxide (NO)",
+      "Dicarbon gas (C2)",
+      "Oxygen gas molecule (O2)"
+    ],
+    "answer": 2,
+    "explanation": "C2 has 8 valence electrons filling σ2s(2), σ*2s(2), and π2p(4); all electrons are completely paired, making C2 diamagnetic.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L098Q9",
+    "question": "What does VSEPR theory state regarding electron pair repulsion geometry around a central atom?",
+    "options": [
+      "Lone pairs repel more strongly than bonding electron pairs",
+      "Bonding pairs repel more strongly than unshared lone pairs",
+      "All electron pairs repel with identical force regardless of type",
+      "Electron pairs attract each other to minimize molecular size"
+    ],
+    "answer": 0,
+    "explanation": "VSEPR repulsion hierarchy: lone pair-lone pair > lone pair-bonding pair > bonding pair-bonding pair, compressing bond angles.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L098Q10",
+    "question": "Why is the bond angle in water (104.5°) smaller than the tetrahedral angle (109.5°)?",
+    "options": [
+      "Oxygen has a smaller atomic radius than central carbon",
+      "Hydrogen atoms form covalent bonds that attract each other",
+      "Hydrogen bonding inside the molecule pulls H atoms closer",
+      "Two lone pairs exert greater repulsion, compressing the bond angle"
+    ],
+    "answer": 3,
+    "explanation": "The two non-bonding lone pairs on oxygen occupy more angular space and repel bonding pairs strongly, closing the H-O-H angle from 109.5° to 104.5°.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  }
+]

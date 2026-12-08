@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L070Q1",
+    "question": "Which two functional groups are present on every alpha-amino acid monomer?",
+    "options": [
+      "An amino group (-NH2) and a carboxyl group (-COOH)",
+      "A hydroxyl group (-OH) and an aldehyde group (-CHO)",
+      "An ester group (-COO-) and a ketone carbonyl (-CO-)",
+      "An alkoxy group (-OR) and an alkyl halide group (-X)"
+    ],
+    "answer": 0,
+    "explanation": "Amino acids contain a basic amino group (-NH2) and an acidic carboxyl group (-COOH) attached to the central alpha carbon.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L070Q2",
+    "question": "What is the name of the covalent bond linking amino acids together in a polypeptide or protein?",
+    "options": [
+      "Glycosidic ether bond",
+      "Peptide (amide) bond",
+      "Phosphodiester linkage",
+      "Disulfide bridge bond"
+    ],
+    "answer": 1,
+    "explanation": "A peptide bond (-CONH-) forms when the carboxyl group of one amino acid condenses with the amino group of another, eliminating water.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L070Q3",
+    "question": "What type of monomer makes up the polysaccharide starch and cellulose?",
+    "options": [
+      "Glycine amino acid monomer",
+      "Fatty acid stearate",
+      "Glucose monosaccharide",
+      "Ribose nucleic sugar"
+    ],
+    "answer": 2,
+    "explanation": "Both starch and cellulose are biological condensation polymers consisting of repeating glucose monosaccharide units.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L070Q4",
+    "question": "What linkage joins monosaccharide units together in carbohydrates like maltose and sucrose?",
+    "options": [
+      "Amide peptide linkage",
+      "Ester carboxyl linkage",
+      "Phosphodiester bond",
+      "Glycosidic ether bond"
+    ],
+    "answer": 3,
+    "explanation": "Monosaccharides link through glycosidic bonds (C-O-C ether linkages) formed via condensation reactions between hydroxyl groups.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L070Q5",
+    "question": "What are the chemical components that condense to form a fat or oil (triglyceride)?",
+    "options": [
+      "One glycerol molecule and three fatty acid molecules",
+      "Three amino acid molecules and one glucose molecule",
+      "Two phosphoric acid units and one fatty alcohol chain",
+      "One ethylene glycol molecule and two carboxylic acids"
+    ],
+    "answer": 0,
+    "explanation": "A triglyceride is a triester formed when three fatty acid molecules condense with the three hydroxyl groups of one glycerol molecule.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L070Q6",
+    "question": "What structural feature causes unsaturated fatty acids (oils) to remain liquid at room temperature?",
+    "options": [
+      "Extensive branched rings that increase intermolecular adhesion",
+      "Cis-double bonds introduce kinks that prevent tight packing",
+      "High ionic charges that create electrostatic repulsion in water",
+      "Shorter carbon chains that decompose into gaseous fragments"
+    ],
+    "answer": 1,
+    "explanation": "Cis-alkene bonds introduce rigid kinks in fatty acid chains, preventing tight crystalline packing and lowering the melting point.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L070Q7",
+    "question": "What three sub-components constitute a single nucleotide monomer of DNA?",
+    "options": [
+      "A fatty acid, a glycerol unit, and an amino group",
+      "A glucose ring, an amino acid, and a nitrate ion",
+      "A phosphate group, a deoxyribose sugar, and a nitrogenous base",
+      "A carboxylic acid, an aliphatic hydrocarbon, and an ether link"
+    ],
+    "answer": 2,
+    "explanation": "Each DNA nucleotide consists of a phosphate group, a five-carbon deoxyribose sugar, and a nitrogenous base (A, T, C, or G).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L070Q8",
+    "question": "What non-covalent interactions hold complementary base pairs together in the DNA double helix?",
+    "options": [
+      "Ionic attractions between metal cations",
+      "Covalent disulfide cross-linking bonds",
+      "Hydrophobic London dispersion forces",
+      "Intermolecular hydrogen bonding pairs"
+    ],
+    "answer": 3,
+    "explanation": "Complementary base pairs (adenine with thymine, guanine with cytosine) are held together across strands by specific hydrogen bonds.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L070Q9",
+    "question": "Why do proteins denature and lose biological activity when exposed to extreme heat or pH?",
+    "options": [
+      "Non-covalent bonds stabilizing 3D tertiary structure break",
+      "Covalent peptide bonds connecting amino acids hydrolyze",
+      "Carbon-carbon sigma bonds across the backbone shatter",
+      "Nitrogen atoms in the protein oxidize into nitric oxide"
+    ],
+    "answer": 0,
+    "explanation": "Heat and extreme pH disrupt the non-covalent bonds (hydrogen bonds, ionic attractions) maintaining the active 3D tertiary structure, causing denaturation.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L070Q10",
+    "question": "Which chemical test yields a purple-violet colour in the presence of proteins?",
+    "options": [
+      "Tollens' silver mirror test",
+      "Biuret test for peptide bonds",
+      "Iodine test for polysaccharides",
+      "Fehling's test for reducing sugars"
+    ],
+    "answer": 1,
+    "explanation": "The Biuret test uses alkaline copper(II) sulfate; Cu2+ ions coordinate with four nitrogen atoms in adjacent peptide bonds to form a violet complex.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  }
+]

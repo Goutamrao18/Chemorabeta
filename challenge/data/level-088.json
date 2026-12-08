@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L088Q1",
+    "question": "What physical concept does entropy (S) quantify in a thermodynamic chemical system?",
+    "options": [
+      "The total internal potential energy stored in covalent bonds",
+      "The speed at which particles travel across container volumes",
+      "The rate of heat transfer through an insulating boundary",
+      "The degree of disorder and dispersal of matter and energy"
+    ],
+    "answer": 3,
+    "explanation": "Entropy measures the number of microstates available to a system, representing the dispersal of matter and thermal energy.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L088Q2",
+    "question": "What are the standard SI units for chemical entropy (S) and entropy change (ΔS)?",
+    "options": [
+      "J · K^-1 · mol^-1 units",
+      "kJ · mol^-1 units",
+      "J · mol^-1 · s^-1 units",
+      "kJ · K · mol^-1 units"
+    ],
+    "answer": 0,
+    "explanation": "Entropy is measured in Joules per Kelvin per mole (J·K^-1·mol^-1), note Joules rather than kiloJoules.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L088Q3",
+    "question": "Which state of matter possesses the highest molar entropy for a given chemical substance?",
+    "options": [
+      "Crystalline solid state",
+      "Gaseous dispersed state",
+      "Liquid mobile state",
+      "Amorphous glass state"
+    ],
+    "answer": 1,
+    "explanation": "Gases have free translational motion, huge intermolecular distances, and vastly more available microstates than liquids or solids.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L088Q4",
+    "question": "Which chemical reaction has a positive standard system entropy change (ΔS_sys > 0)?",
+    "options": [
+      "N2(g) + 3 H2(g) → 2 NH3(g)",
+      "2 SO2(g) + O2(g) → 2 SO3(g)",
+      "CaCO3(s) → CaO(s) + CO2(g)",
+      "H2O(g) → H2O(l) condensation"
+    ],
+    "answer": 2,
+    "explanation": "CaCO3(s) produces a gas (CO2) from a solid, creating far greater dispersal of matter and energy (ΔS_sys > 0).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L088Q5",
+    "question": "What does the Second Law of Thermodynamics state regarding spontaneous processes?",
+    "options": [
+      "The total energy of the universe is constantly decreasing",
+      "The entropy of a perfect crystalline element at 0 K is zero",
+      "Matter can neither be created nor destroyed in chemical changes",
+      "The total entropy of the universe must increase (ΔS_universe > 0)"
+    ],
+    "answer": 3,
+    "explanation": "The Second Law dictates that any spontaneous natural process results in an overall increase in total universe entropy (ΔS_sys + ΔS_surr > 0).",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L088Q6",
+    "question": "How is the entropy change of the surroundings (ΔS_surroundings) calculated from reaction enthalpy?",
+    "options": [
+      "ΔS_surr = - ΔH_system / T",
+      "ΔS_surr = + ΔH_system · T",
+      "ΔS_surr = - T / ΔH_system",
+      "ΔS_surr = + ΔH_system / T^2"
+    ],
+    "answer": 0,
+    "explanation": "Heat released by an exothermic reaction (-ΔH) warms surroundings, increasing surroundings entropy by ΔS_surr = -ΔH/T.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L088Q7",
+    "question": "What does the Third Law of Thermodynamics define regarding absolute zero (0 Kelvin)?",
+    "options": [
+      "All chemical reaction rates reach maximum velocity at 0 K",
+      "The entropy of a pure, perfectly ordered crystal at 0 K is zero",
+      "Gases expand to infinite volume at absolute zero temperature",
+      "The enthalpy of formation of all compounds equals zero at 0 K"
+    ],
+    "answer": 1,
+    "explanation": "At absolute zero (0 K), thermal motion ceases; in a perfect crystal, only one unique microstate exists (W=1), so S = k·ln(1) = 0.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L088Q8",
+    "question": "Why does the dissolution of ammonium nitrate in water proceed spontaneously despite being endothermic?",
+    "options": [
+      "The reaction releases vast quantities of electromagnetic radiation",
+      "Solution temperature rises spontaneously during dissolution",
+      "The large increase in system entropy outweighs the positive enthalpy",
+      "Ammonium nitrate undergoes spontaneous nuclear decay in water"
+    ],
+    "answer": 2,
+    "explanation": "Separating the crystal into hydrated ions creates a large positive entropy change (TΔS), making ΔG = ΔH - TΔS negative.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L088Q9",
+    "question": "How is standard entropy change of a reaction (ΔS°_rxn) calculated from standard molar entropies?",
+    "options": [
+      "ΔS° = Σ S°(products) - Σ S°(reactants)",
+      "ΔS° = Σ S°(reactants) - Σ S°(products)",
+      "ΔS° = Σ S°(products) + Σ S°(reactants)",
+      "ΔS° = Σ S°(products) / Σ S°(reactants)"
+    ],
+    "answer": 0,
+    "explanation": "Standard entropy change equals the total absolute entropy of all products minus the total absolute entropy of all reactants.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  },
+  {
+    "id": "L088Q10",
+    "question": "Why do standard molar entropies (S°) of pure elements have positive values, unlike enthalpies of formation?",
+    "options": [
+      "Elements can never be isolated in pure crystalline states",
+      "Entropy values are measured relative to absolute vacuum at 298 K",
+      "Entropy values fluctuate with ambient atmospheric humidity",
+      "At 298 K, thermal energy gives atoms vibrational microstates"
+    ],
+    "answer": 3,
+    "explanation": "Unlike ΔHf° which is set to zero by convention, S° is an absolute value; at 298 K, thermal vibrations provide multiple microstates, so S° > 0.",
+    "difficulty": "Advanced",
+    "points": 300,
+    "topic": "Physical Chemistry"
+  }
+]

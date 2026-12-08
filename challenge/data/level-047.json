@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L047Q1",
+    "question": "What does the empirical formula of a chemical compound represent?",
+    "options": [
+      "The exact number of atoms in one molecule",
+      "The spatial 3D bonding shape of electrons",
+      "The lowest whole-number ratio of elements",
+      "The mass in grams of one mole of compound"
+    ],
+    "answer": 2,
+    "explanation": "The empirical formula shows the simplest whole-number ratio of the elements present in a compound.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L047Q2",
+    "question": "What is the empirical formula of hydrogen peroxide (H2O2)?",
+    "options": [
+      "H2O",
+      "H2O2",
+      "H4O2",
+      "HO"
+    ],
+    "answer": 3,
+    "explanation": "Dividing the 2:2 subscript ratio by 2 gives the simplest whole-number ratio of 1:1, or HO.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L047Q3",
+    "question": "What is the empirical formula of glucose (C6H12O6)?",
+    "options": [
+      "CH2O",
+      "C6H12O6",
+      "CHO",
+      "C2H4O2"
+    ],
+    "answer": 0,
+    "explanation": "Dividing 6:12:6 by 6 yields the lowest whole-number ratio of 1:2:1, which is CH2O.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L047Q4",
+    "question": "What is the first step in calculating an empirical formula from percentage composition data?",
+    "options": [
+      "Multiply each percentage by Avogadro number",
+      "Assume a 100 g sample to convert to grams",
+      "Divide each element by its atomic number",
+      "Round each percentage to the nearest integer"
+    ],
+    "answer": 1,
+    "explanation": "Assuming a 100 g sample converts percentages directly into gram quantities for each element.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L047Q5",
+    "question": "A compound contains 1.0 mole of carbon and 2.0 moles of oxygen. What is its empirical formula?",
+    "options": [
+      "C2O",
+      "C2O4",
+      "CO2",
+      "C4O2"
+    ],
+    "answer": 2,
+    "explanation": "The mole ratio of carbon to oxygen is 1:2, directly giving the empirical formula CO2.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L047Q6",
+    "question": "If the mole ratio between element X and element Y is calculated as 1 : 1.5, how is it simplified?",
+    "options": [
+      "Round down to 1 : 1",
+      "Round up to 1 : 2",
+      "Keep it as XY1.5",
+      "Multiply both by 2 to get 2 : 3"
+    ],
+    "answer": 3,
+    "explanation": "Chemical formulas require whole numbers; multiplying 1 : 1.5 by 2 gives the whole-number ratio 2 : 3 (X2Y3).",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L047Q7",
+    "question": "A compound contains 2.0 moles of aluminum and 3.0 moles of oxygen. What is its empirical formula?",
+    "options": [
+      "Al2O3",
+      "AlO",
+      "Al3O2",
+      "AlO2"
+    ],
+    "answer": 0,
+    "explanation": "The mole ratio 2:3 gives the empirical formula Al2O3.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L047Q8",
+    "question": "Why can the empirical formula of an ionic compound generally be considered its true formula?",
+    "options": [
+      "Ionic compounds exist as isolated gas pairs",
+      "Ionic lattices are continuous repeating arrays",
+      "Ionic bonds do not involve valence electrons",
+      "Ionic compounds have zero molecular weight"
+    ],
+    "answer": 1,
+    "explanation": "Ionic crystals form extended 3D lattices, so their chemical formulas are written as empirical formula units.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L047Q9",
+    "question": "If a hydrocarbon has an empirical formula of CH3, which of the following could be its molecular formula?",
+    "options": [
+      "CH4",
+      "C2H4",
+      "C3H6",
+      "C2H6"
+    ],
+    "answer": 3,
+    "explanation": "C2H6 has a molecular ratio of 2:6, which simplifies to the empirical ratio 1:3 (CH3).",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L047Q10",
+    "question": "What apparatus or method is commonly used to find the empirical formula of organic compounds containing C, H, and O?",
+    "options": [
+      "Paper chromatography",
+      "Fractional distillation",
+      "Combustion analysis",
+      "Electrolysis trap"
+    ],
+    "answer": 2,
+    "explanation": "Combustion analysis burns the sample in excess oxygen, capturing CO2 and H2O to deduce C and H amounts.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  }
+]

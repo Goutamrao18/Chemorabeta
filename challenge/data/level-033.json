@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L033Q1",
+    "question": "Why do ionic crystals shatter when struck sharply with a hammer (brittleness)?",
+    "options": [
+      "Electrons are stripped instantly from all ions",
+      "The crystal absorbs sound waves and vaporizes",
+      "Like-charged ions shift into alignment and repel",
+      "Covalent network bonds snap under pressure"
+    ],
+    "answer": 2,
+    "explanation": "A mechanical blow shifts lattice planes, causing like charges to align and strongly repel, shattering the crystal.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L033Q2",
+    "question": "Under what condition does an ionic substance conduct electricity efficiently?",
+    "options": [
+      "When cooled to near absolute zero",
+      "When compressed under mechanical load",
+      "When existing as a dry solid powder",
+      "When melted into liquid or dissolved"
+    ],
+    "answer": 3,
+    "explanation": "When molten or dissolved in water, the lattice breaks down, freeing ions to migrate freely toward electrodes.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L033Q3",
+    "question": "Why does table salt (NaCl) dissolve readily in water but not in nonpolar gasoline?",
+    "options": [
+      "Water molecules hydrate and stabilize the separated ions",
+      "Gasoline molecules form stronger ionic bonds with sodium",
+      "Water reacts with salt to produce sodium hydroxide gas",
+      "Salt crystals are too dense to sink into liquid fuels"
+    ],
+    "answer": 0,
+    "explanation": "Water's partial charges form strong ion-dipole interactions (hydration) that overcome the crystal's lattice energy.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L033Q4",
+    "question": "What are the mobile charge carriers responsible for electrical current in molten sodium chloride?",
+    "options": [
+      "Delocalized outer electrons",
+      "Mobile Na+ and Cl- ions",
+      "Free uncharged chlorine atoms",
+      "Protons flowing through liquid"
+    ],
+    "answer": 1,
+    "explanation": "In molten ionic salts, electricity is conducted by the movement of mobile cations and anions, not by free electrons.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L033Q5",
+    "question": "What term describes the process of water molecules surrounding separated ions in solution?",
+    "options": [
+      "Precipitation",
+      "Sublimation",
+      "Hydration",
+      "Distillation"
+    ],
+    "answer": 2,
+    "explanation": "Hydration is the clustering of polar water molecules around dissolved ions through ion-dipole attractions.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L033Q6",
+    "question": "What is a compound called that conducts electricity when dissolved in water?",
+    "options": [
+      "A semiconductor",
+      "A nonpolar insulator",
+      "A superalloy",
+      "An electrolyte"
+    ],
+    "answer": 3,
+    "explanation": "Electrolytes yield mobile ions in aqueous solution that allow electrical conduction.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L033Q7",
+    "question": "Why does magnesium oxide (MgO) have a significantly higher melting point (2,852 °C) than sodium chloride (801 °C)?",
+    "options": [
+      "Mg2+ and O2- ions carry double the charge of Na+ and Cl-",
+      "MgO forms strong covalent network bonds inside its crystal",
+      "Sodium chloride decomposes spontaneously into gas at 801",
+      "Magnesium has a higher electronegativity than chlorine"
+    ],
+    "answer": 0,
+    "explanation": "Higher ionic charges (+2 and -2 vs +1 and -1) produce roughly four times greater electrostatic lattice attraction.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L033Q8",
+    "question": "What happens at the electrodes during the electrolysis of molten sodium chloride?",
+    "options": [
+      "Hydrogen gas forms at cathode, oxygen at anode",
+      "Sodium metal forms at cathode, chlorine gas at anode",
+      "Water vapor forms at cathode, sodium ions at anode",
+      "Solid salt precipitates out at both electrodes"
+    ],
+    "answer": 1,
+    "explanation": "Na+ ions gain electrons at the negative cathode to form Na liquid, while Cl- oxidizes at the anode to form Cl2 gas.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L033Q9",
+    "question": "Why are ionic compounds generally nonvolatile with negligible vapor pressure at room temperature?",
+    "options": [
+      "Their ions are too light to escape",
+      "Their valence electron shells are completely depleted",
+      "They react with nitrogen in air",
+      "Strong lattice forces prevent vaporization"
+    ],
+    "answer": 3,
+    "explanation": "Very strong electrostatic forces hold ions in the lattice, preventing individual units from escaping into vapor phase.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L033Q10",
+    "question": "Which of the following compounds is an electrolyte in aqueous solution?",
+    "options": [
+      "Pure sucrose sugar",
+      "Liquid ethanol",
+      "Potassium bromide",
+      "Gaseous carbon dioxide"
+    ],
+    "answer": 2,
+    "explanation": "Potassium bromide (KBr) dissociates completely into K+ and Br- ions in water, acting as a strong electrolyte.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  }
+]

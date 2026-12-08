@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L037Q1",
+    "question": "Why is carbon dioxide (CO2) nonpolar overall even though each C=O bond is polar?",
+    "options": [
+      "Carbon and oxygen share electrons equally",
+      "The two bond dipoles point in the exact same direction",
+      "Its linear geometry causes the two dipoles to cancel",
+      "Oxygen atoms lose their electronegativity in gas"
+    ],
+    "answer": 2,
+    "explanation": "The two equal C=O bond dipoles point in exactly opposite directions (180°), canceling each other out to yield zero net dipole.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L037Q2",
+    "question": "Why is water (H2O) a polar molecule?",
+    "options": [
+      "Water possesses a completely linear, symmetric geometry",
+      "Hydrogen atoms transfer electrons to oxygen",
+      "Hydrogen bonds cancel out the internal dipoles",
+      "Its bent shape prevents bond dipoles from canceling"
+    ],
+    "answer": 3,
+    "explanation": "Because water has a bent shape (104.5°), the two polar O-H bond dipoles add vectorially to produce a net molecular dipole.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L037Q3",
+    "question": "Which of the following molecules has polar bonds but is nonpolar overall due to symmetry?",
+    "options": [
+      "Carbon tetrachloride (CCl4)",
+      "Water (H2O)",
+      "Ammonia (NH3)",
+      "Hydrogen fluoride (HF)"
+    ],
+    "answer": 0,
+    "explanation": "In tetrahedral CCl4, four identical polar C-Cl bond dipoles pull symmetrically in opposite directions, canceling completely.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L037Q4",
+    "question": "Which of the following molecules is polar?",
+    "options": [
+      "Methane (CH4)",
+      "Ammonia (NH3)",
+      "Boron trifluoride (BF3)",
+      "Carbon dioxide (CO2)"
+    ],
+    "answer": 1,
+    "explanation": "Ammonia has a trigonal pyramidal shape with a lone pair at the apex, resulting in an asymmetrical net dipole.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L037Q5",
+    "question": "What requirement must be met for a molecule to be polar overall?",
+    "options": [
+      "It must contain exclusively single covalent bond links",
+      "It must possess an even number of atoms",
+      "It must have polar bonds and asymmetrical shape",
+      "It must have complete ionic electron transfer"
+    ],
+    "answer": 2,
+    "explanation": "A polar molecule requires polar bonds whose dipole vectors do not cancel due to molecular asymmetry.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L037Q6",
+    "question": "Why is boron trifluoride (BF3) nonpolar despite containing three highly polar B-F bonds?",
+    "options": [
+      "Boron atoms have zero electronegativity",
+      "The fluorine atoms do not attract electrons",
+      "The bonds alternate between single and double",
+      "The three dipoles cancel in trigonal planar symmetry"
+    ],
+    "answer": 3,
+    "explanation": "The three bond dipoles point toward the corners of an equilateral triangle (120° apart) in a plane, canceling vectorially.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L037Q7",
+    "question": "What is the net dipole moment of a methane (CH4) molecule?",
+    "options": [
+      "0 Debye (zero dipole)",
+      "1.85 Debye",
+      "3.98 Debye",
+      "0.50 Debye"
+    ],
+    "answer": 0,
+    "explanation": "Due to perfect tetrahedral symmetry, the net dipole moment of methane is exactly zero.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L037Q8",
+    "question": "How does a stream of liquid water respond when a statically charged rod is brought near it?",
+    "options": [
+      "The water stream bends directly away from the rod",
+      "The water stream bends toward the charged rod",
+      "The stream instantly freezes into solid ice",
+      "The stream shows zero deflection whatsoever"
+    ],
+    "answer": 1,
+    "explanation": "Water molecules are polar dipoles; they orient their opposite partial charge toward the rod, creating an attractive deflection.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L037Q9",
+    "question": "Which chloromethane compound has the greatest net molecular dipole moment?",
+    "options": [
+      "Carbon tetrachloride (CCl4)",
+      "Chloroform (CHCl3)",
+      "Dichloromethane (CH2Cl2)",
+      "Chloromethane (CH3Cl)"
+    ],
+    "answer": 3,
+    "explanation": "In CH3Cl, the single polar C-Cl bond dipole is reinforced by the three C-H bonds, producing the strongest net dipole.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L037Q10",
+    "question": "Why is ozone (O3) a polar molecule even though it consists solely of oxygen atoms?",
+    "options": [
+      "One oxygen atom carries three extra protons",
+      "Ozone has a perfectly linear symmetrical shape",
+      "It has a bent geometry with a formal charge dipole",
+      "The oxygen atoms belong to different isotopes"
+    ],
+    "answer": 2,
+    "explanation": "Ozone has a bent geometry and resonance formal charges (O=O+-O-) that create an asymmetrical charge distribution and net dipole.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L074Q1",
+    "question": "What precipitate forms when aqueous sodium hydroxide is added dropwise to a solution of iron(II) ions?",
+    "options": [
+      "A reddish-brown gelatinous precipitate",
+      "A dirty green precipitate of Fe(OH)2",
+      "A bright yellow crystalline precipitate",
+      "A dense chalky-white precipitate"
+    ],
+    "answer": 1,
+    "explanation": "Iron(II) ions react with hydroxide ions to precipitate dirty green iron(II) hydroxide, Fe(OH)2.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L074Q2",
+    "question": "What precipitate forms when aqueous NaOH is added to iron(III) ions?",
+    "options": [
+      "A dark emerald-green precipitate",
+      "A dark grey metallic precipitate mass",
+      "A pure snowy-white precipitate",
+      "A reddish-brown precipitate of Fe(OH)3"
+    ],
+    "answer": 3,
+    "explanation": "Iron(III) ions react with hydroxide ions to form insoluble reddish-brown iron(III) hydroxide, Fe(OH)3.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L074Q3",
+    "question": "What happens when excess aqueous ammonia is added to a light blue precipitate of copper(II) hydroxide?",
+    "options": [
+      "The precipitate dissolves to form a deep royal blue solution",
+      "Precipitate turns yellow, releasing pure oxygen",
+      "The precipitate turns jet black without dissolving",
+      "The precipitate remains completely insoluble and unchanged"
+    ],
+    "answer": 0,
+    "explanation": "Excess ammonia dissolves Cu(OH)2 by forming the soluble deep royal blue tetraamminecopper(II) complex, [Cu(NH3)4(H2O)2]2+.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L074Q4",
+    "question": "Which cation forms a white precipitate with NaOH that redissolves in excess NaOH but NOT in excess NH3?",
+    "options": [
+      "Zinc ion (Zn2+)",
+      "Aluminium ion (Al3+)",
+      "Calcium ion (Ca2+)",
+      "Copper(II) ion (Cu2+)"
+    ],
+    "answer": 1,
+    "explanation": "Al(OH)3 is amphoteric, dissolving in excess NaOH to form [Al(OH)4]-, but aqueous ammonia is too weak a base to redissolve it.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L074Q5",
+    "question": "Which cation forms a white hydroxide precipitate that dissolves in excess of BOTH aqueous NaOH and aqueous NH3?",
+    "options": [
+      "Lead(II) ion (Pb2+)",
+      "Aluminium ion (Al3+)",
+      "Zinc ion (Zn2+)",
+      "Magnesium ion (Mg2+)"
+    ],
+    "answer": 2,
+    "explanation": "Zn(OH)2 dissolves in excess NaOH (forming tetrahydroxozincate) and in excess NH3 (forming tetraamminezinc complex [Zn(NH3)4]2+).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L074Q6",
+    "question": "What test confirms the presence of ammonium ions (NH4+) in an unknown solid or solution?",
+    "options": [
+      "Adding barium chloride to produce a dense white precipitate",
+      "Adding acidified silver nitrate to yield a yellow precipitate",
+      "Adding dilute hydrochloric acid producing vigorous effervescence",
+      "Warming with aqueous NaOH evolves ammonia gas turning litmus blue"
+    ],
+    "answer": 3,
+    "explanation": "Warming ammonium salts with sodium hydroxide produces ammonia gas (NH4+ + OH- → NH3 + H2O), which turns damp red litmus paper blue.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L074Q7",
+    "question": "Why does a dirty green precipitate of Fe(OH)2 turn reddish-brown at the surface when exposed to air?",
+    "options": [
+      "Dissolved oxygen oxidizes iron(II) to iron(III) hydroxide",
+      "Carbon dioxide in air converts hydroxide into green carbonate",
+      "Ambient humidity dissolves the precipitate into solvated green ions",
+      "Light catalyzes photochemical breakdown into dark metal flakes"
+    ],
+    "answer": 0,
+    "explanation": "Dissolved atmospheric oxygen oxidizes green Fe(OH)2 to reddish-brown iron(III) hydroxide: 4 Fe(OH)2 + O2 + 2 H2O → 4 Fe(OH)3.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L074Q8",
+    "question": "What observation occurs when aqueous NaOH is added to a solution containing calcium ions (Ca2+)?",
+    "options": [
+      "A yellow precipitate that dissolves in excess base",
+      "A white precipitate of Ca(OH)2 insoluble in excess NaOH",
+      "A green precipitate that turns brown on standing",
+      "No observable change because calcium hydroxide is totally soluble"
+    ],
+    "answer": 1,
+    "explanation": "Calcium ions form a white precipitate of slightly soluble Ca(OH)2 that does not dissolve in excess sodium hydroxide.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L074Q9",
+    "question": "Which chemical reagent distinguishes between aluminium (Al3+) and lead(II) (Pb2+) ions in solution?",
+    "options": [
+      "Aqueous sodium hydroxide (both form identical white salts)",
+      "Phenolphthalein indicator solution (both are acidic)",
+      "Potassium iodide solution (Pb2+ forms bright yellow PbI2)",
+      "Litmus indicator paper (both show neutral reaction)"
+    ],
+    "answer": 2,
+    "explanation": "Adding potassium iodide gives a distinctive bright canary-yellow precipitate of lead(II) iodide (PbI2) with Pb2+, while Al3+ gives no precipitate.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L074Q10",
+    "question": "What property explains why Al(OH)3 and Zn(OH)2 dissolve in excess sodium hydroxide?",
+    "options": [
+      "They are completely ionic salts with low lattice energies",
+      "They contain unstable peroxide bonds that decompose in base",
+      "They have high volatility and sublimate in basic conditions",
+      "They are amphoteric hydroxides forming complex anions"
+    ],
+    "answer": 3,
+    "explanation": "Amphoteric hydroxides react with excess hydroxide ions to form soluble complex coordination anions ([Al(OH)4]- and [Zn(OH)4]2-).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  }
+]

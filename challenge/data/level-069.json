@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L069Q1",
+    "question": "What monomer is polymerized to produce poly(chloroethene), commonly known as PVC?",
+    "options": [
+      "Ethene gas monomer",
+      "Chloroethene (vinyl chloride)",
+      "Dichloroethene monomer",
+      "Chloromethane gas monomer"
+    ],
+    "answer": 1,
+    "explanation": "Poly(chloroethene) (PVC) is formed by the addition polymerization of chloroethene (vinyl chloride, CH2=CHCl).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L069Q2",
+    "question": "What is the key chemical distinction between addition and condensation polymerization?",
+    "options": [
+      "Addition requires natural enzymes while condensation uses heat",
+      "Addition polymers are water-soluble while condensation are not",
+      "Condensation eliminates small byproduct molecules like H2O",
+      "Condensation occurs solely between identical alkene monomers"
+    ],
+    "answer": 2,
+    "explanation": "Condensation polymerization links bifunctional monomers with the simultaneous elimination of a small molecule such as water or HCl.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L069Q3",
+    "question": "Which linkage joins monomer units in condensation polyesters such as Terylene (PET)?",
+    "options": [
+      "Amide peptide linkage (-CONH-)",
+      "Ether glycosidic linkage (-C-O-C-)",
+      "Carbon-carbon single sigma bond",
+      "Ester functional linkage (-COO-)"
+    ],
+    "answer": 3,
+    "explanation": "Polyesters form when dicarboxylic acid monomers react with diol monomers, linking together through repeated ester bonds (-COO-).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L069Q4",
+    "question": "Which synthetic polyamide fiber is formed by reacting a diamine with a dicarboxylic acid?",
+    "options": [
+      "Nylon polymer fiber",
+      "Terylene polyester fiber",
+      "Polystyrene foam plastic",
+      "Polypropene woven rope"
+    ],
+    "answer": 0,
+    "explanation": "Nylon (e.g., Nylon 6,6) is a synthetic polyamide formed by condensation of 1,6-diaminohexane and hexanedioic acid.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L069Q5",
+    "question": "Why are addition polymers like polyethene extremely resistant to environmental biological breakdown?",
+    "options": [
+      "They contain toxic chlorine atoms that poison bacterial cells",
+      "Their saturated non-polar C-C backbone lacks hydrolyzable bonds",
+      "They dissolve rapidly in rainwater, preventing bacterial contact",
+      "Their covalent bonds are continually reinforced by UV sunlight"
+    ],
+    "answer": 1,
+    "explanation": "Addition polymers have strong, non-polar carbon-carbon backbone bonds that microbial enzymes cannot recognize or hydrolyze.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L069Q6",
+    "question": "What toxic gas is released during the incomplete combustion or high-heat incineration of PVC plastic?",
+    "options": [
+      "Methane gas (CH4)",
+      "Sulfur dioxide gas (SO2)",
+      "Hydrogen chloride gas (HCl)",
+      "Ammonia gas (NH3)"
+    ],
+    "answer": 2,
+    "explanation": "Burning PVC releases corrosive and toxic hydrogen chloride (HCl) gas due to the chlorinated polymer backbone.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L069Q7",
+    "question": "What type of polymer is natural rubber, derived from the sap of Hevea brasiliensis trees?",
+    "options": [
+      "A synthetic polyamide fiber",
+      "A polycyclic aromatic hydrocarbon",
+      "A cross-linked thermosetting resin",
+      "Poly(cis-1,4-isoprene) addition polymer"
+    ],
+    "answer": 3,
+    "explanation": "Natural rubber is an addition polymer consisting of repeating cis-1,4-isoprene (2-methylbuta-1,3-diene) monomer units.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L069Q8",
+    "question": "What industrial process heats natural rubber with sulfur to create cross-links between polymer chains?",
+    "options": [
+      "Vulcanization process",
+      "Saponification process",
+      "Catalytic hydrocracking",
+      "Fractional distillation"
+    ],
+    "answer": 0,
+    "explanation": "Vulcanization heats rubber with sulfur, introducing disulfide cross-links between polyisoprene chains to enhance elasticity and heat resistance.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L069Q9",
+    "question": "What structural feature enables high-density polyethene (HDPE) to be stiffer and stronger than LDPE?",
+    "options": [
+      "HDPE contains extensive aromatic rings throughout its main chain",
+      "HDPE incorporates ionic cross-links between adjacent chains",
+      "Minimal chain branching allows close packing and high crystallinity",
+      "HDPE contains alternating double bonds throughout its backbone"
+    ],
+    "answer": 2,
+    "explanation": "Linear chains in HDPE pack closely together in crystalline arrays, generating strong dispersion forces that increase density and tensile strength.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L069Q10",
+    "question": "What defines a thermosetting plastic compared to a thermoplastic polymer?",
+    "options": [
+      "Thermosets soften when heated and solidify when cooled",
+      "Thermosets dissolve in water without any chemical change",
+      "Thermosets form solely through free-radical addition",
+      "Thermosets form permanent cross-links and char on heating"
+    ],
+    "answer": 3,
+    "explanation": "Thermosetting plastics have extensive covalent cross-links that do not break upon heating; instead of melting, they decompose and char.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  }
+]

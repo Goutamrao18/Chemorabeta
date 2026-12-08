@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L012Q1",
+    "question": "What fundamental property defines the atomic number of an element?",
+    "options": [
+      "Total neutrons in its nucleus",
+      "Number of protons in its nucleus",
+      "Total nucleons in its nucleus",
+      "Number of valence electrons"
+    ],
+    "answer": 1,
+    "explanation": "The atomic number equals the number of protons and uniquely identifies the element.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L012Q2",
+    "question": "If an atom has 8 protons in its nucleus, which element must it be?",
+    "options": [
+      "Nitrogen",
+      "Carbon",
+      "Oxygen",
+      "Fluorine"
+    ],
+    "answer": 2,
+    "explanation": "Oxygen is uniquely defined on the periodic table by having an atomic number of 8.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L012Q3",
+    "question": "What happens to an atom's identity if a proton is added to its nucleus?",
+    "options": [
+      "It becomes an isotope of the same atom",
+      "It becomes an unstable negative ion",
+      "Its chemical identity remains identical",
+      "It transforms into a different element"
+    ],
+    "answer": 3,
+    "explanation": "Changing the number of protons changes the atomic number, creating an entirely different element.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L012Q4",
+    "question": "How many protons are present in a neutral sodium atom with atomic number 11?",
+    "options": [
+      "11 protons",
+      "12 protons",
+      "23 protons",
+      "22 protons"
+    ],
+    "answer": 0,
+    "explanation": "The atomic number indicates the exact count of protons, so sodium has 11 protons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L012Q5",
+    "question": "How many electrons does a neutral carbon atom have if its atomic number is 6?",
+    "options": [
+      "12 electrons",
+      "6 electrons",
+      "8 electrons",
+      "4 electrons"
+    ],
+    "answer": 1,
+    "explanation": "A neutral atom has an equal number of electrons and protons to maintain electrical neutrality.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L012Q6",
+    "question": "Why can two atoms never have the same atomic number yet be different elements?",
+    "options": [
+      "Elements are classified by their neutron counts",
+      "Every element has a distinct physical state",
+      "Atomic number is unique to each specific element",
+      "Electron counts can change the elemental identity"
+    ],
+    "answer": 2,
+    "explanation": "Each element is defined exclusively by its unique number of protons, or atomic number.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L012Q7",
+    "question": "Which symbol in nuclear chemistry standard notation represents atomic number?",
+    "options": [
+      "The letter A",
+      "The letter M",
+      "The letter N",
+      "The letter Z"
+    ],
+    "answer": 3,
+    "explanation": "In standard nuclear notation, Z denotes the atomic number and A denotes the mass number.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L012Q8",
+    "question": "An unknown neutral atom has 15 electrons. What is its atomic number?",
+    "options": [
+      "15",
+      "30",
+      "31",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "In a neutral atom, the electron count equals the proton count, which is the atomic number.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L012Q9",
+    "question": "Which element has an atomic number of 1?",
+    "options": [
+      "Helium",
+      "Lithium",
+      "Hydrogen",
+      "Beryllium"
+    ],
+    "answer": 2,
+    "explanation": "Hydrogen has one proton in its nucleus, giving it an atomic number of 1.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L012Q10",
+    "question": "How are elements ordered in the modern periodic table?",
+    "options": [
+      "In order of increasing atomic mass",
+      "In order of increasing atomic number",
+      "In order of increasing neutron count",
+      "In order of decreasing valence level"
+    ],
+    "answer": 1,
+    "explanation": "Moseley organized the modern periodic table in order of increasing atomic number (number of protons).",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  }
+]

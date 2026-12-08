@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L035Q1",
+    "question": "What occurs when two identical nonmetal atoms form a covalent bond (like H2 or Cl2)?",
+    "options": [
+      "Electrons are shared equally in a nonpolar bond",
+      "Electrons transfer completely into an ionic bond",
+      "One atom acquires a permanent full ionic charge",
+      "The bond develops a strong permanent dipole pull"
+    ],
+    "answer": 0,
+    "explanation": "Because electronegativities are identical (ΔEN = 0), electron pairs are shared equally, creating a nonpolar covalent bond.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L035Q2",
+    "question": "What type of bond forms when two bonded atoms have an electronegativity difference between 0.4 and 1.8?",
+    "options": [
+      "Nonpolar covalent bond",
+      "Polar covalent bond",
+      "Pure ionic bond",
+      "Metallic bond"
+    ],
+    "answer": 1,
+    "explanation": "An intermediate electronegativity difference (0.4 - 1.8) results in unequal electron sharing, producing a polar covalent bond.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L035Q3",
+    "question": "In a polar covalent hydrogen chloride (H-Cl) bond, which atom bears a partial negative charge (δ-)?",
+    "options": [
+      "Hydrogen because it has a smaller atomic mass",
+      "Neither atom because sharing is equal",
+      "Chlorine because it is more electronegative",
+      "Both atoms because of electron repulsion"
+    ],
+    "answer": 2,
+    "explanation": "Chlorine has a higher electronegativity (3.16 vs 2.20), pulling electron density toward itself and acquiring a δ- charge.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L035Q4",
+    "question": "What symbol is commonly used to indicate a partial electrical charge in polar bonds?",
+    "options": [
+      "The Greek letter alpha (α)",
+      "The Greek letter lambda (λ)",
+      "The Greek letter sigma (σ)",
+      "The Greek letter delta (δ)"
+    ],
+    "answer": 3,
+    "explanation": "The lowercase Greek delta (δ+ or δ-) denotes partial charges resulting from unequal electron sharing.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L035Q5",
+    "question": "Which of the following single bonds is the most polar?",
+    "options": [
+      "H-F",
+      "H-Cl",
+      "H-Br",
+      "H-I"
+    ],
+    "answer": 0,
+    "explanation": "Fluorine has the highest electronegativity difference with hydrogen (ΔEN = 3.98 - 2.20 = 1.78), making H-F the most polar.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L035Q6",
+    "question": "What does a dipole moment measure in a chemical bond?",
+    "options": [
+      "The total nuclear spin orientation of bonded atoms",
+      "The magnitude and direction of charge separation",
+      "The frequency of molecular vibrational stretch",
+      "The speed of valence electrons orbiting cores"
+    ],
+    "answer": 1,
+    "explanation": "A dipole moment (μ = Q * r) quantifies the magnitude of separated charges and the distance between them.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L035Q7",
+    "question": "What generally happens to bond polarity if the electronegativity difference between two bonded atoms exceeds 2.0?",
+    "options": [
+      "The bond becomes purely nonpolar covalent",
+      "The bond turns into a metallic matrix",
+      "Electrons transfer to form an ionic bond",
+      "The two atoms repel and cannot bond"
+    ],
+    "answer": 2,
+    "explanation": "When ΔEN > 2.0, electron transfer is predominantly complete, giving the bond predominantly ionic character.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L035Q8",
+    "question": "Why is the carbon-hydrogen bond in hydrocarbons usually considered nonpolar?",
+    "options": [
+      "Carbon and hydrogen atoms have identical atomic radii",
+      "Both atoms share electrons in a triple link",
+      "Hydrogen loses its electron completely to C",
+      "The difference in electronegativity is small"
+    ],
+    "answer": 3,
+    "explanation": "The electronegativity difference between C (2.55) and H (2.20) is only 0.35, rendering C-H bonds essentially nonpolar.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L035Q9",
+    "question": "In a dipole vector arrow (↦), which way does the arrow point by chemistry convention?",
+    "options": [
+      "Toward the more electronegative atom",
+      "Toward the more electropositive atom",
+      "Toward the larger atomic nucleus",
+      "Toward the region of lowest density"
+    ],
+    "answer": 0,
+    "explanation": "The cross represents the positive end (δ+), and the arrow points toward the negative partial charge (δ-).",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L035Q10",
+    "question": "Which pair of atoms will form a covalent bond with the highest percentage of ionic character?",
+    "options": [
+      "Carbon and oxygen",
+      "Silicon and fluorine",
+      "Nitrogen and chlorine",
+      "Phosphorus and sulfur"
+    ],
+    "answer": 1,
+    "explanation": "Fluorine (3.98) and silicon (1.90) have ΔEN = 2.08, conferring very high ionic character to the polar covalent bond.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  }
+]

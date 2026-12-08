@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L013Q1",
+    "question": "What does the mass number of an atom represent?",
+    "options": [
+      "The average mass of all known isotopes",
+      "The total number of protons and electrons",
+      "The total number of protons and neutrons",
+      "The number of neutrons in electron shells"
+    ],
+    "answer": 2,
+    "explanation": "The mass number (A) is the sum of protons and neutrons residing in the nucleus.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L013Q2",
+    "question": "How is the number of neutrons in an atom calculated?",
+    "options": [
+      "Atomic number plus mass number",
+      "Electrons minus atomic number",
+      "Mass number times atomic number",
+      "Mass number minus atomic number"
+    ],
+    "answer": 3,
+    "explanation": "Subtracting the atomic number (protons) from the mass number (protons + neutrons) yields the neutron count.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L013Q3",
+    "question": "An atom has 6 protons and 8 neutrons. What is its mass number?",
+    "options": [
+      "14",
+      "12",
+      "2",
+      "48"
+    ],
+    "answer": 0,
+    "explanation": "Mass number equals protons plus neutrons: 6 + 8 = 14.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L013Q4",
+    "question": "A phosphorus atom has atomic number 15 and mass number 31. How many neutrons does it have?",
+    "options": [
+      "31 neutrons",
+      "16 neutrons",
+      "15 neutrons",
+      "46 neutrons"
+    ],
+    "answer": 1,
+    "explanation": "Number of neutrons = 31 - 15 = 16 neutrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L013Q5",
+    "question": "Why are electrons excluded when calculating the mass number of an atom?",
+    "options": [
+      "Electrons possess a negative charge",
+      "Electrons reside within the nucleus",
+      "Electrons have negligible mass",
+      "Electrons constantly emit photons"
+    ],
+    "answer": 2,
+    "explanation": "Electrons have about 1/1836 the mass of a nucleon, so their contribution to atomic mass is negligible.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L013Q6",
+    "question": "An atom of chlorine has a mass number of 35 and contains 17 protons. How many neutrons are in its nucleus?",
+    "options": [
+      "35 neutrons",
+      "52 neutrons",
+      "17 neutrons",
+      "18 neutrons"
+    ],
+    "answer": 3,
+    "explanation": "Subtracting 17 protons from the mass number 35 gives 18 neutrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L013Q7",
+    "question": "Which term describes the total count of protons and neutrons in a nucleus?",
+    "options": [
+      "Nucleon number",
+      "Atomic constant",
+      "Electron number",
+      "Orbital quotient"
+    ],
+    "answer": 0,
+    "explanation": "Nucleon number is another term for mass number because protons and neutrons are nucleons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L013Q8",
+    "question": "If an atom has 20 protons and 20 neutrons, what is its approximate mass in amu?",
+    "options": [
+      "20 amu",
+      "40 amu",
+      "60 amu",
+      "10 amu"
+    ],
+    "answer": 1,
+    "explanation": "Each nucleon has an approximate mass of 1 amu, giving a total mass of roughly 40 amu.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L013Q9",
+    "question": "A neutral atom with mass number 19 has 10 neutrons. How many electrons does it have?",
+    "options": [
+      "19 electrons",
+      "10 electrons",
+      "29 electrons",
+      "9 electrons"
+    ],
+    "answer": 3,
+    "explanation": "Protons = 19 - 10 = 9; in a neutral atom, electron count equals proton count (9).",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L013Q10",
+    "question": "Can two different elements have the same mass number?",
+    "options": [
+      "No, mass numbers are strictly unique",
+      "No, only isotopes can share a mass",
+      "Yes, if their total nucleons are equal",
+      "Yes, because all elements share mass"
+    ],
+    "answer": 2,
+    "explanation": "Isobars are atoms of different elements (different proton counts) that have the same total mass number, like C-14 and N-14.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  }
+]

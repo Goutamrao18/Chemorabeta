@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L094Q1",
+    "question": "What is the solubility product (Ksp) expression for the sparingly soluble salt silver chloride, AgCl(s)?",
+    "options": [
+      "Ksp = [Ag+] + [Cl-]",
+      "Ksp = [Ag+] · [Cl-]",
+      "Ksp = [Ag+] · [Cl-] / [AgCl]",
+      "Ksp = [Ag+]^2 · [Cl-]"
+    ],
+    "answer": 1,
+    "explanation": "For the equilibrium AgCl(s) ⇌ Ag+(aq) + Cl-(aq), pure solid AgCl has activity 1, so Ksp = [Ag+][Cl-].",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L094Q2",
+    "question": "What is the relationship between molar solubility (s) and Ksp for calcium fluoride, CaF2(s)?",
+    "options": [
+      "Ksp = s^2 formula",
+      "Ksp = 2 · s^2 formula",
+      "Ksp = 27 · s^4 formula",
+      "Ksp = 4 · s^3 formula"
+    ],
+    "answer": 3,
+    "explanation": "CaF2(s) ⇌ Ca2+ + 2 F-. [Ca2+] = s, [F-] = 2s. Ksp = [Ca2+][F-]^2 = (s)(2s)^2 = 4s^3.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L094Q3",
+    "question": "What condition determines whether a precipitate will form when two ionic solutions are mixed?",
+    "options": [
+      "Reaction quotient Qsp exceeds solubility product Ksp (Qsp > Ksp)",
+      "Reaction quotient Qsp is less than solubility product Ksp",
+      "The solution reaches dynamic chemical equilibrium (Qsp = Ksp)",
+      "The temperature of the mixed solution drops to absolute zero"
+    ],
+    "answer": 0,
+    "explanation": "Precipitation occurs only when the ion product Qsp exceeds the saturation threshold Ksp, driving equilibrium back to solid precipitate.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L094Q4",
+    "question": "How does adding solid sodium chloride affect the solubility of silver chloride in water?",
+    "options": [
+      "It increases AgCl solubility by increasing the temperature",
+      "It decreases AgCl solubility due to the common ion effect",
+      "It has zero effect because NaCl is completely soluble",
+      "It converts AgCl into soluble elemental silver metal"
+    ],
+    "answer": 1,
+    "explanation": "Adding Cl- ions from NaCl shifts the equilibrium AgCl(s) ⇌ Ag+ + Cl- to the left by Le Chatelier's principle, decreasing AgCl solubility.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L094Q5",
+    "question": "If the Ksp of a 1:1 salt AB is 1.0 × 10^-10, what is its molar solubility (s) in pure water?",
+    "options": [
+      "1.0 × 10^-10 mol · L^-1",
+      "1.0 × 10^-20 mol · L^-1",
+      "1.0 × 10^-5 mol · L^-1",
+      "2.0 × 10^-5 mol · L^-1"
+    ],
+    "answer": 2,
+    "explanation": "For a 1:1 salt, Ksp = s^2. Therefore, s = √(Ksp) = √(1.0 × 10^-10) = 1.0 × 10^-5 mol·L^-1.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L094Q6",
+    "question": "Why can selective precipitation separate Cu2+ and Fe2+ ions in acidic hydrogen sulfide (H2S) solution?",
+    "options": [
+      "FeS is a liquid at room temperature while CuS is solid",
+      "H2S reacts exclusively with copper ions in all conditions",
+      "Iron ions cannot form bonds with divalent sulfide anions",
+      "CuS has a much smaller Ksp and precipitates at low [S2-]"
+    ],
+    "answer": 3,
+    "explanation": "In acid, H2S dissociation is suppressed, giving very low [S2-]; CuS has an extremely low Ksp (10^-36) and precipitates, while FeS (Ksp 10^-18) stays dissolved.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L094Q7",
+    "question": "What are the SI units of Ksp for a 1:2 salt like lead(II) chloride, PbCl2?",
+    "options": [
+      "mol^3 · L^-3 units",
+      "mol^2 · L^-2 units",
+      "mol · L^-1 units",
+      "Dimensionless quantity"
+    ],
+    "answer": 0,
+    "explanation": "Ksp = [Pb2+][Cl-]^2. Units: (mol·L^-1) × (mol·L^-1)^2 = mol^3·L^-3.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L094Q8",
+    "question": "Why does the insoluble salt calcium carbonate (CaCO3) dissolve in dilute hydrochloric acid?",
+    "options": [
+      "Chloride ions form a much more stable insoluble precipitate",
+      "H+ removes CO3 2- ions as CO2 and H2O, driving dissolution",
+      "Hydrochloric acid lowers the temperature below freezing",
+      "CaCO3 reacts with water to form insoluble calcium oxide"
+    ],
+    "answer": 1,
+    "explanation": "H+ reacts with carbonate ions to form H2CO3 which decomposes into H2O and CO2(g); removing CO3 2- drives CaCO3 dissolution by Le Chatelier's principle.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L094Q9",
+    "question": "Why is barium sulfate (BaSO4) safe to ingest as a medical contrast medium despite Ba2+ toxicity?",
+    "options": [
+      "Ba2+ ions are non-toxic when surrounded by gastrointestinal acids",
+      "The stomach lining actively absorbs barium into fatty tissues",
+      "Its extremely low Ksp (10^-10) ensures virtually zero free Ba2+",
+      "Barium sulfate evaporates harmlessly out of the body"
+    ],
+    "answer": 2,
+    "explanation": "BaSO4 is so insoluble (Ksp ~ 1.1 × 10^-10) that the concentration of toxic free Ba2+ ions in the digestive tract remains far below harmful thresholds.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L094Q10",
+    "question": "How does temperature generally affect the solubility product (Ksp) of most sparingly soluble salts?",
+    "options": [
+      "Ksp decreases uniformly because dissolution is exothermic in nature",
+      "Ksp remains completely constant at all temperatures",
+      "Ksp drops to zero when thermal kinetic energy increases",
+      "Ksp increases with temp because dissolution is endothermic"
+    ],
+    "answer": 3,
+    "explanation": "For most sparingly soluble salts, lattice breakdown absorbs heat (endothermic), so raising temperature increases solubility and Ksp.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  }
+]

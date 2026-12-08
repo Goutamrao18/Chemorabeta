@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L038Q1",
+    "question": "What is a polyatomic ion?",
+    "options": [
+      "An isolated individual atom that gained three electrons",
+      "A neutral molecule with polar covalent bonds",
+      "A heavy metal nucleus emitting alpha particles",
+      "A covalently bonded group of atoms with a charge"
+    ],
+    "answer": 3,
+    "explanation": "A polyatomic ion consists of two or more covalently bonded atoms that carry an overall positive or negative electrical charge.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L038Q2",
+    "question": "What types of bonding exist in solid sodium nitrate (NaNO3)?",
+    "options": [
+      "Both ionic and covalent bonding",
+      "Purely ionic bonding only",
+      "Purely covalent bonding only",
+      "Metallic and hydrogen bonding"
+    ],
+    "answer": 0,
+    "explanation": "Ionic bonds hold Na+ cations and NO3- anions together, while covalent bonds hold the nitrogen and oxygen atoms within NO3-.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L038Q3",
+    "question": "What is the formula and charge of the sulfate polyatomic ion?",
+    "options": [
+      "SO3 2-",
+      "SO4 2-",
+      "SO4 1-",
+      "S2O3 2-"
+    ],
+    "answer": 1,
+    "explanation": "The sulfate ion consists of one sulfur atom and four oxygens carrying an overall -2 charge (SO4 2-).",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L038Q4",
+    "question": "What is the only common positively charged polyatomic ion in introductory chemistry?",
+    "options": [
+      "Hydronium (H3O+)",
+      "Hydroxide (OH-)",
+      "Ammonium (NH4+)",
+      "Nitrate (NO3-)"
+    ],
+    "answer": 2,
+    "explanation": "The ammonium cation (NH4+) is the most common positive polyatomic ion, forming salts like NH4Cl.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L038Q5",
+    "question": "What is the chemical formula of calcium phosphate?",
+    "options": [
+      "CaPO4",
+      "Ca2PO4",
+      "Ca(PO4)2",
+      "Ca3(PO4)2"
+    ],
+    "answer": 3,
+    "explanation": "To balance three Ca2+ ions (+6) with two PO4 3- ions (-6), parentheses enclose the polyatomic unit: Ca3(PO4)2.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L038Q6",
+    "question": "What is the charge of the carbonate polyatomic ion in CaCO3?",
+    "options": [
+      "-2",
+      "-1",
+      "-3",
+      "+2"
+    ],
+    "answer": 0,
+    "explanation": "Because calcium is +2, the carbonate ion (CO3 2-) carries a net charge of -2.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L038Q7",
+    "question": "Why must parentheses be used around polyatomic ions in chemical formulas (such as Mg(OH)2)?",
+    "options": [
+      "To indicate that the ions are weakly bonded",
+      "To apply the subscript to the entire group",
+      "To show that the compound is organic in nature",
+      "To signify that the compound is a liquid"
+    ],
+    "answer": 1,
+    "explanation": "Parentheses ensure the subscript multiplies every atom in the polyatomic ion, indicating two OH groups in Mg(OH)2.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L038Q8",
+    "question": "What is the name of the polyatomic ion with the chemical formula OH-?",
+    "options": [
+      "Hydride",
+      "Oxide",
+      "Hydroxide",
+      "Peroxide"
+    ],
+    "answer": 2,
+    "explanation": "OH- is the hydroxide ion, a fundamental polyatomic anion characteristic of basic solutions.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L038Q9",
+    "question": "What happens to a polyatomic ion when a salt dissolves in water?",
+    "options": [
+      "It stays together as an intact polyatomic unit",
+      "It breaks apart completely into isolated atoms",
+      "It loses all valence electrons to the solvent",
+      "It transforms into an uncharged noble gas atom"
+    ],
+    "answer": 0,
+    "explanation": "The internal covalent bonds of the polyatomic ion remain intact when it dissociates from the ionic lattice in water.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L038Q10",
+    "question": "Which salt contains both ionic bonds and coordinate covalent bonds?",
+    "options": [
+      "Sodium chloride (NaCl)",
+      "Potassium fluoride (KF)",
+      "Magnesium oxide (MgO)",
+      "Ammonium chloride (NH4Cl)"
+    ],
+    "answer": 3,
+    "explanation": "NH4Cl has ionic bonds between NH4+ and Cl-, and a coordinate covalent bond formed when NH3 bonds with H+.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  }
+]

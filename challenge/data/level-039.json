@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L039Q1",
+    "question": "Which model best describes the bonding in solid metals?",
+    "options": [
+      "Fixed pairs of localized covalent electrons in orbitals",
+      "Positive metal ions in a sea of delocalized electrons",
+      "Rigid alternating arrays of cations and anions",
+      "Neutral atoms held solely by dispersion forces"
+    ],
+    "answer": 1,
+    "explanation": "The electron sea model describes positive metal cations immersed in a fluid sea of delocalized valence electrons.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L039Q2",
+    "question": "Why are metals malleable (able to be hammered into thin sheets) rather than brittle?",
+    "options": [
+      "Their atoms have no electrical charge",
+      "Covalent bonds can stretch indefinitely",
+      "Metal cation layers slide without repelling",
+      "Electrons are tightly fixed to nuclei"
+    ],
+    "answer": 2,
+    "explanation": "Delocalized electrons buffer shifting cations, allowing layers to slip past each other without shattering the structure.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L039Q3",
+    "question": "Why are metals excellent conductors of electricity in the solid state?",
+    "options": [
+      "Their atomic nuclei vibrate at high speed",
+      "Protons can migrate freely through the lattice",
+      "They contain high concentrations of moisture",
+      "Delocalized valence electrons move freely"
+    ],
+    "answer": 3,
+    "explanation": "Delocalized valence electrons are free to move throughout the metallic crystal lattice under an applied electrical potential.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L039Q4",
+    "question": "What causes the characteristic shiny luster of polished metal surfaces?",
+    "options": [
+      "Free electrons absorb and re-emit incident light",
+      "Internal nuclear reactions emit visible photons",
+      "A thin film of transparent liquid covers metals",
+      "Static magnetic dipoles polarize ambient light"
+    ],
+    "answer": 0,
+    "explanation": "Delocalized surface electrons readily absorb light photons and immediately re-emit them as reflected light.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L039Q5",
+    "question": "Why does tungsten have an exceptionally high melting point (3,422 °C) compared to sodium (98 °C)?",
+    "options": [
+      "Sodium is radioactive and self-heats",
+      "Tungsten has many more bonding d electrons",
+      "Tungsten is a brittle nonmetallic solid",
+      "Sodium forms ionic bonds with atmosphere"
+    ],
+    "answer": 1,
+    "explanation": "Tungsten involves both s and partially filled d electrons in metallic bonding, producing immensely strong metallic bonds.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L039Q6",
+    "question": "What is an alloy?",
+    "options": [
+      "A pure chemical element with high density",
+      "A chemical compound with fixed ionic ratios",
+      "A metallic solid mixture of two or more elements",
+      "A mineral containing only nonmetal elements"
+    ],
+    "answer": 2,
+    "explanation": "An alloy is a solid homogeneous solution or mixture composed of a base metal and one or more other elements.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L039Q7",
+    "question": "Why is bronze harder and stronger than pure copper?",
+    "options": [
+      "Tin atoms remove all electrons from copper",
+      "Bronze forms an ionic ceramic crystal lattice",
+      "Tin atoms make copper lighter and less dense",
+      "Different sized tin atoms disrupt sliding planes"
+    ],
+    "answer": 3,
+    "explanation": "Larger tin atoms disrupt the regular copper lattice, making it harder for atomic layers to slide past one another.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L039Q8",
+    "question": "What is the property called that allows metals to be drawn into long, thin wires?",
+    "options": [
+      "Ductility",
+      "Malleability",
+      "Viscosity",
+      "Volatility"
+    ],
+    "answer": 0,
+    "explanation": "Ductility is the mechanical property of a material that allows it to be stretched into wires under tensile stress.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L039Q9",
+    "question": "What happens to the electrical conductivity of metals as temperature increases?",
+    "options": [
+      "Conductivity increases exponentially",
+      "Conductivity remains perfectly constant",
+      "Conductivity decreases slightly",
+      "Conductivity drops instantly to zero"
+    ],
+    "answer": 2,
+    "explanation": "Higher temperatures cause metal cations to vibrate more vigorously, scattering flowing electrons and increasing resistance.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L039Q10",
+    "question": "Which of the following is an example of an interstitial alloy?",
+    "options": [
+      "Brass (copper and zinc)",
+      "Steel (iron and carbon)",
+      "Bronze (copper and tin)",
+      "Sterling silver (silver and copper)"
+    ],
+    "answer": 1,
+    "explanation": "In steel, small carbon atoms fit into the interstitial spaces between larger iron atoms in the lattice.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  }
+]

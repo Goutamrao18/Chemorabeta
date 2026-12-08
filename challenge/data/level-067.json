@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L067Q1",
+    "question": "What is the primary organic product when a primary alcohol is gently oxidized and distilled immediately?",
+    "options": [
+      "A ketone liquid product",
+      "An aldehyde volatile",
+      "A carboxylic acid liquid",
+      "A fragrant liquid ester"
+    ],
+    "answer": 1,
+    "explanation": "Controlled oxidation of a primary alcohol with immediate distillation removes the aldehyde before it can oxidize further into a carboxylic acid.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L067Q2",
+    "question": "What organic product forms when a secondary alcohol like propan-2-ol is oxidized?",
+    "options": [
+      "Propanoic acid solution",
+      "Propanal volatile aldehyde",
+      "Propanone (acetone ketone)",
+      "Propyl ethanoate ester"
+    ],
+    "answer": 2,
+    "explanation": "Oxidation of a secondary alcohol removes two hydrogens to create a carbonyl carbon bonded to two alkyl groups: a ketone (propanone).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L067Q3",
+    "question": "Why do tertiary alcohols resist oxidation under mild laboratory conditions?",
+    "options": [
+      "They are completely shielded by strong intramolecular hydrogen bonds",
+      "Their hydroxyl groups lack lone electron pairs for oxidizing attack",
+      "Their steric hindrance prevents contact with aqueous reagents",
+      "The carbon bearing the -OH group has no hydrogen atom attached"
+    ],
+    "answer": 3,
+    "explanation": "Oxidation requires removing a hydrogen from the hydroxyl-bearing carbon; because tertiary carbons hold no C-H bonds, they resist oxidation.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L067Q4",
+    "question": "What colour change is observed when acidified potassium dichromate(VI) oxidizes an alcohol?",
+    "options": [
+      "Orange Cr2O7(2-) turns green Cr(3+)",
+      "Purple MnO4(-) turns colourless Mn(2+)",
+      "Pale yellow turns deep royal blue",
+      "Dark brown turns bright canary yellow"
+    ],
+    "answer": 0,
+    "explanation": "Orange dichromate(VI) ions (Cr2O7^2-) are reduced to green chromium(III) ions (Cr^3+) as the alcohol is oxidized.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L067Q5",
+    "question": "What observable result occurs when an aldehyde is warmed with Tollens' reagent?",
+    "options": [
+      "A brick-red precipitate of copper(I) oxide forms",
+      "A shiny metallic silver mirror coats the glass wall",
+      "Vigorous bubbling evolves flammable hydrogen gas",
+      "The solution forms an insoluble dark brown gel"
+    ],
+    "answer": 1,
+    "explanation": "Tollens' reagent ([Ag(NH3)2]+) oxidizes aldehydes while silver ions are reduced to metallic silver, forming a silver mirror.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L067Q6",
+    "question": "What visual result indicates a positive test when an aldehyde is heated with Fehling's solution?",
+    "options": [
+      "A pungent white smoke of ammonium chloride evolves",
+      "The deep blue solution forms a yellow sulfur suspension",
+      "The blue solution produces a brick-red Cu2O precipitate",
+      "The clear solution turns permanently bright violet"
+    ],
+    "answer": 2,
+    "explanation": "Aliphatic aldehydes reduce blue copper(II) tartrate complex in Fehling's solution to an insoluble brick-red copper(I) oxide (Cu2O) precipitate.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L067Q7",
+    "question": "Why do ketones give negative results with Tollens' and Fehling's reagents?",
+    "options": [
+      "Ketones are insoluble in alkaline aqueous test solutions",
+      "Ketones react with ammonia to form volatile amine salts",
+      "Ketones have lower boiling points than isomeric aldehydes",
+      "Ketones lack an oxidizable hydrogen atom on the carbonyl carbon"
+    ],
+    "answer": 3,
+    "explanation": "Ketones have two alkyl groups bonded to the carbonyl carbon, so they cannot be oxidized easily without cleaving strong carbon-carbon bonds.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L067Q8",
+    "question": "What apparatus setup ensures complete oxidation of a primary alcohol to a carboxylic acid?",
+    "options": [
+      "Refluxing with excess acidified oxidizing agent",
+      "Fractional distillation with immediate collection",
+      "Vacuum sublimation at low ambient temperature",
+      "Downward displacement of air in a gas syringe"
+    ],
+    "answer": 0,
+    "explanation": "Heating under reflux prevents volatile aldehyde intermediate vapours from escaping, allowing complete oxidation to the carboxylic acid.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L067Q9",
+    "question": "What reducing agent cleanly reduces both aldehydes and ketones back to alcohols?",
+    "options": [
+      "Concentrated nitric acid (HNO3)",
+      "Sodium borohydride (NaBH4)",
+      "Potassium permanganate (KMnO4)",
+      "Dilute hydrochloric acid (HCl)"
+    ],
+    "answer": 1,
+    "explanation": "Sodium borohydride (NaBH4) supplies hydride nucleophiles (H-) that reduce aldehydes to primary alcohols and ketones to secondary alcohols.",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  },
+  {
+    "id": "L067Q10",
+    "question": "What yellow crystalline solid forms when propanone reacts with alkaline iodine (iodoform test)?",
+    "options": [
+      "Iodomethane (methyl iodide)",
+      "Diiodomethane dense liquid",
+      "Triiodomethane (CHI3 iodoform)",
+      "Tetraiodomethane crystals"
+    ],
+    "answer": 2,
+    "explanation": "Compounds with a methyl carbonyl group (CH3-C=O) react with alkaline iodine to form an antiseptic-smelling yellow precipitate of triiodomethane (CHI3).",
+    "difficulty": "Hard",
+    "points": 250,
+    "topic": "Organic Chemistry"
+  }
+]

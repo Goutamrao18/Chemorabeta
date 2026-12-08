@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L076Q1",
+    "question": "What reagent pair is used to test for sulfate ions (SO4 2-) in aqueous solution?",
+    "options": [
+      "Aqueous silver nitrate acidified with dilute nitric acid solution",
+      "Aqueous sodium hydroxide and aluminium metal turnings",
+      "Aqueous potassium iodide acidified with sulfuric acid",
+      "Aqueous barium chloride acidified with dilute hydrochloric acid"
+    ],
+    "answer": 3,
+    "explanation": "Acidified barium chloride reacts with sulfate ions to form an insoluble white precipitate of barium sulfate (BaSO4).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L076Q2",
+    "question": "Why is dilute HCl added before barium chloride when testing for sulfate ions?",
+    "options": [
+      "To destroy carbonate or sulfite ions forming false precipitates",
+      "To oxidize sulfate ions to persulfate ions for fast precipitation",
+      "To ensure the solution remains alkaline throughout the test",
+      "To precipitate barium ions so they react as colloidal solids"
+    ],
+    "answer": 0,
+    "explanation": "Acidification decomposes carbonate (CO3 2-) and sulfite (SO3 2-), both of which form white barium precipitates that would give false positives.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L076Q3",
+    "question": "How does barium sulfite (BaSO3) behave when dilute hydrochloric acid is added to the precipitate?",
+    "options": [
+      "It remains completely insoluble and unaffected by added acids",
+      "It dissolves, evolving choking sulfur dioxide gas",
+      "It turns immediately jet black and releases hydrogen gas",
+      "It dissolves quietly without producing any gas or odour"
+    ],
+    "answer": 1,
+    "explanation": "Unlike BaSO4, barium sulfite dissolves in dilute HCl, releasing sulfur dioxide gas (SO2): BaSO3 + 2 HCl → BaCl2 + H2O + SO2.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L076Q4",
+    "question": "What observation confirms carbonate ions (CO3 2-) when dilute acid is added to an unknown sample?",
+    "options": [
+      "A pale yellow precipitate of elemental sulfur forms",
+      "A brown choking gas evolving that turns starch-iodide blue",
+      "Brisk effervescence releasing gas that turns limewater milky",
+      "A dense white cloud of ammonium chloride smoke appears"
+    ],
+    "answer": 2,
+    "explanation": "Acids react with carbonates to produce carbon dioxide (CO2), which bubbles vigorously and turns aqueous calcium hydroxide (limewater) milky.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L076Q5",
+    "question": "Why should sulfuric acid never be used to acidify a barium chloride test?",
+    "options": [
+      "Sulfuric acid reduces barium ions into barium metal flakes",
+      "Sulfuric acid dissolves barium sulfate as fast as it forms",
+      "Sulfuric acid reacts to form chlorine",
+      "Sulfuric acid contains sulfate ions, causing a false positive"
+    ],
+    "answer": 3,
+    "explanation": "Sulfuric acid contains sulfate ions (SO4 2-), which immediately precipitate insoluble BaSO4 regardless of the analyte.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L076Q6",
+    "question": "What colour change occurs when sulfur dioxide gas (SO2) from a sulfite reaction contacts acidified potassium dichromate(VI)?",
+    "options": [
+      "The orange dichromate solution turns green",
+      "The purple solution turns completely colourless",
+      "The pale yellow solution forms a black precipitate",
+      "The colourless solution turns bright royal blue"
+    ],
+    "answer": 0,
+    "explanation": "SO2 is a reducing agent that reduces orange dichromate(VI) ions (Cr2O7 2-) to green chromium(III) ions (Cr 3+).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L076Q7",
+    "question": "What happens when acidified potassium manganate(VII) paper is exposed to sulfur dioxide gas?",
+    "options": [
+      "The paper turns from bright green to deep orange",
+      "The purple manganate paper is decolourised to colourless",
+      "The white paper develops a permanent shiny silver coating",
+      "The paper turns dark brown due to manganese dioxide precipitation"
+    ],
+    "answer": 1,
+    "explanation": "Sulfur dioxide reduces purple manganate(VII) ions (MnO4-) to colourless manganese(II) ions (Mn2+).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L076Q8",
+    "question": "How can hydrogen carbonate (bicarbonate, HCO3-) be distinguished from carbonate (CO3 2-) in solution?",
+    "options": [
+      "Adding dilute acid produces gas solely with hydrogen carbonate",
+      "Carbonate gives crimson flame while hydrogen carbonate does not",
+      "Cold aqueous magnesium sulfate precipitates MgCO3 with CO3 2-",
+      "Hydrogen carbonate turns universal indicator paper deep purple"
+    ],
+    "answer": 2,
+    "explanation": "Cold MgSO4 produces an immediate white precipitate of MgCO3 with CO3 2-, but soluble Mg(HCO3)2 remains in solution unless boiled.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L076Q9",
+    "question": "What white precipitate forms when carbon dioxide gas is bubbled through limewater?",
+    "options": [
+      "Calcium hydrogen carbonate (Ca(HCO3)2)",
+      "Calcium sulfate dihydrate (gypsum)",
+      "Calcium chloride hexahydrate (CaCl2)",
+      "Calcium carbonate precipitate (CaCO3)"
+    ],
+    "answer": 3,
+    "explanation": "Carbon dioxide reacts with calcium hydroxide solution to form an insoluble white precipitate of calcium carbonate (CaCO3).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L076Q10",
+    "question": "Why does milky limewater turn clear again if excess carbon dioxide gas is continuously bubbled through it?",
+    "options": [
+      "Insoluble CaCO3 converts to soluble calcium hydrogen carbonate",
+      "Excess carbon dioxide chemically decomposes all calcium atoms",
+      "High acidity causes the water to evaporate completely from solution",
+      "The precipitate settles into dense transparent colloidal crystals"
+    ],
+    "answer": 0,
+    "explanation": "Excess CO2 converts insoluble CaCO3 into soluble calcium hydrogen carbonate: CaCO3 + H2O + CO2 → Ca(HCO3)2.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  }
+]

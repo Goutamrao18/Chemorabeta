@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L036Q1",
+    "question": "What fundamental principle underpins Valence Shell Electron Pair Repulsion (VSEPR) theory?",
+    "options": [
+      "Electrons attract each other to form compact rings",
+      "Electron pairs repel each other and stay far apart",
+      "Nuclear protons dictate all external spatial shapes",
+      "Lone pairs rotate continuously around central nuclei"
+    ],
+    "answer": 1,
+    "explanation": "VSEPR theory states that valence electron pairs (bonding and non-bonding) arrange around a central atom to minimize mutual repulsion.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L036Q2",
+    "question": "What is the molecular geometry of a methane (CH4) molecule?",
+    "options": [
+      "Square planar",
+      "Trigonal pyramidal",
+      "Tetrahedral",
+      "Linear"
+    ],
+    "answer": 2,
+    "explanation": "With four bonding electron pairs and zero lone pairs, CH4 adopts a symmetric tetrahedral geometry.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L036Q3",
+    "question": "What is the ideal bond angle in a tetrahedral molecule like methane (CH4)?",
+    "options": [
+      "90.0 degrees",
+      "120.0 degrees",
+      "180.0 degrees",
+      "109.5 degrees"
+    ],
+    "answer": 3,
+    "explanation": "Four equivalent electron domains in 3D space distribute symmetrically at angles of 109.5°.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L036Q4",
+    "question": "What is the molecular shape of a carbon dioxide (CO2) molecule?",
+    "options": [
+      "Linear",
+      "Bent",
+      "Trigonal planar",
+      "T-shaped"
+    ],
+    "answer": 0,
+    "explanation": "The central carbon in CO2 has two double bonds and zero lone pairs, producing a linear shape with a 180° bond angle.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L036Q5",
+    "question": "Why is the bond angle in a water molecule (H2O) roughly 104.5° rather than 109.5°?",
+    "options": [
+      "Hydrogen atoms repel each other electrostatically",
+      "Lone pairs exert greater repulsion than bond pairs",
+      "Oxygen's nuclear charge pulls the bonds closer",
+      "The hydrogen nuclei lose mass during covalent bond"
+    ],
+    "answer": 1,
+    "explanation": "Non-bonding lone pairs are more diffuse and exert stronger repulsion than bonding pairs, compressing the H-O-H angle to 104.5°.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L036Q6",
+    "question": "What is the molecular shape of an ammonia (NH3) molecule?",
+    "options": [
+      "Trigonal planar geometry",
+      "Tetrahedral",
+      "Trigonal pyramidal",
+      "T-shaped"
+    ],
+    "answer": 2,
+    "explanation": "Nitrogen has three bonding pairs and one lone pair, yielding a trigonal pyramidal shape with a bond angle of ~107°.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L036Q7",
+    "question": "What is the molecular geometry of boron trifluoride (BF3)?",
+    "options": [
+      "Trigonal pyramidal",
+      "Tetrahedral",
+      "T-shaped",
+      "Trigonal planar"
+    ],
+    "answer": 3,
+    "explanation": "Boron has three bonding pairs and zero lone pairs, orienting in a flat plane with 120° bond angles.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L036Q8",
+    "question": "How many electron domains (bonding groups and lone pairs) surround the oxygen in water (H2O)?",
+    "options": [
+      "4 electron domains",
+      "2 electron domains",
+      "3 electron domains",
+      "6 electron domains"
+    ],
+    "answer": 0,
+    "explanation": "Oxygen has two single bonding domains and two non-bonding lone pairs, totaling four electron domains.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L036Q9",
+    "question": "What is the molecular shape of a beryllium dichloride (BeCl2) molecule in the gas phase?",
+    "options": [
+      "Bent",
+      "Trigonal planar",
+      "Linear",
+      "Tetrahedral"
+    ],
+    "answer": 2,
+    "explanation": "Beryllium forms two single bonds with no lone pairs on the central atom, producing a linear 180° geometry.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L036Q10",
+    "question": "Which type of electron pair repulsion is the strongest according to VSEPR theory?",
+    "options": [
+      "Bond pair - bond pair repulsion",
+      "Lone pair - lone pair repulsion",
+      "Lone pair - bond pair repulsion",
+      "Nuclear core - electron repulsion"
+    ],
+    "answer": 1,
+    "explanation": "Repulsion strengths follow: lone pair–lone pair > lone pair–bonding pair > bonding pair–bonding pair.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  }
+]

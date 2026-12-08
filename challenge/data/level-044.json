@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L044Q1",
+    "question": "What standard conditions define Standard Temperature and Pressure (STP) historically?",
+    "options": [
+      "25 °C and 1.0 atm pressure",
+      "100 °C and 1.0 atm pressure",
+      "0 K and 101.3 kPa pressure",
+      "0 °C and 1.0 atm pressure"
+    ],
+    "answer": 3,
+    "explanation": "Standard Temperature and Pressure (STP) is defined as 0 °C (273.15 K) and 1.0 atm (101.3 kPa).",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L044Q2",
+    "question": "What is the volume occupied by one mole of any ideal gas at standard STP (1 atm, 0 °C)?",
+    "options": [
+      "22.4 liters",
+      "24.5 liters",
+      "1.00 liter",
+      "11.2 liters"
+    ],
+    "answer": 0,
+    "explanation": "At STP (1 atm, 273.15 K), one mole of any ideal gas occupies approximately 22.4 liters.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L044Q3",
+    "question": "What volume does 0.50 moles of oxygen gas (O2) occupy at standard STP?",
+    "options": [
+      "22.4 liters",
+      "11.2 liters",
+      "5.60 liters",
+      "44.8 liters"
+    ],
+    "answer": 1,
+    "explanation": "V = 0.50 mol * 22.4 L/mol = 11.2 liters.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L044Q4",
+    "question": "What does Avogadro's Law state regarding gases at identical temperature and pressure?",
+    "options": [
+      "Gas density is identical for all gases",
+      "Gas volume is inversely proportional to moles",
+      "Equal volumes contain equal numbers of moles",
+      "Gas molecules have identical kinetic speeds"
+    ],
+    "answer": 2,
+    "explanation": "Avogadro's Law states that equal volumes of gases at the same temperature and pressure contain equal numbers of particles.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L044Q5",
+    "question": "How many moles of gas are present in a 44.8 L cylinder of nitrogen at STP?",
+    "options": [
+      "1.0 mole",
+      "0.50 moles",
+      "4.0 moles",
+      "2.0 moles"
+    ],
+    "answer": 3,
+    "explanation": "n = V / Vm = 44.8 L / 22.4 L/mol = 2.0 moles.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L044Q6",
+    "question": "Which gas occupies the largest volume at STP: 10 g of H2, 10 g of O2, or 10 g of N2?",
+    "options": [
+      "10 grams of H2 gas",
+      "10 grams of O2 gas",
+      "10 grams of N2 gas",
+      "All occupy identical volume"
+    ],
+    "answer": 0,
+    "explanation": "Hydrogen has the smallest molar mass (2.02 g/mol), yielding the most moles (~5.0 mol) and therefore the largest volume (~111 L).",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L044Q7",
+    "question": "What is the density of oxygen gas (O2, molar mass 32.00 g/mol) at STP in g/L?",
+    "options": [
+      "0.71 g/L",
+      "1.43 g/L",
+      "2.86 g/L",
+      "32.0 g/L"
+    ],
+    "answer": 1,
+    "explanation": "Density = Molar mass / Molar volume = 32.00 g/mol / 22.4 L/mol approx 1.43 g/L.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L044Q8",
+    "question": "What happens to the volume of one mole of gas if temperature increases while pressure stays constant?",
+    "options": [
+      "The gas volume decreases linearly",
+      "The gas volume remains unchanged",
+      "The gas volume expands proportionally",
+      "The gas volume drops instantly to zero"
+    ],
+    "answer": 2,
+    "explanation": "By Charles's Law (V proportional to T), gas volume expands proportionally with absolute temperature at constant pressure.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L044Q9",
+    "question": "Under IUPAC standard ambient temperature and pressure (SATP: 25 °C and 100 kPa), what is the molar volume?",
+    "options": [
+      "24.8 liters per mole",
+      "22.4 liters per mole",
+      "18.0 liters per mole",
+      "30.5 liters per mole"
+    ],
+    "answer": 0,
+    "explanation": "At warmer room temperature (298.15 K) and 100 kPa, the molar volume of an ideal gas expands to ~24.79 L/mol.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L044Q10",
+    "question": "How many molecules are contained in 2.24 liters of carbon dioxide gas at STP?",
+    "options": [
+      "6.022 * 10^23 molecules",
+      "1.204 * 10^23 molecules",
+      "3.011 * 10^21 molecules",
+      "6.022 * 10^22 molecules"
+    ],
+    "answer": 3,
+    "explanation": "n = 2.24 / 22.4 = 0.10 mol; 0.10 * 6.022 * 10^23 = 6.022 * 10^22 molecules.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  }
+]

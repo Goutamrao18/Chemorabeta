@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L046Q1",
+    "question": "What does the percent composition by mass of a compound represent?",
+    "options": [
+      "The percentage of total volume per atom",
+      "The percentage of total mass for each element",
+      "The ratio of moles of solute per solution",
+      "The speed of diffusion during distillation"
+    ],
+    "answer": 1,
+    "explanation": "Percent composition is the percentage by mass of each individual element contributing to a compound's total mass.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L046Q2",
+    "question": "What is the percent by mass of oxygen in water (H2O, molar mass 18.02 g/mol)?",
+    "options": [
+      "11.2%",
+      "50.0%",
+      "88.8%",
+      "33.3%"
+    ],
+    "answer": 2,
+    "explanation": "(16.00 / 18.02) * 100% approx 88.8%.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L046Q3",
+    "question": "What is the percent by mass of hydrogen in water (H2O)?",
+    "options": [
+      "88.8%",
+      "25.0%",
+      "33.3%",
+      "11.2%"
+    ],
+    "answer": 3,
+    "explanation": "100% - 88.8% = 11.2% (or 2.02 / 18.02 * 100% approx 11.2%).",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L046Q4",
+    "question": "What is the percent by mass of carbon in methane (CH4, molar mass 16.04 g/mol)?",
+    "options": [
+      "74.9%",
+      "25.1%",
+      "50.0%",
+      "20.0%"
+    ],
+    "answer": 0,
+    "explanation": "(12.01 / 16.04) * 100% approx 74.9%.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L046Q5",
+    "question": "A 10.0 g sample contains 4.0 g of calcium and 6.0 g of oxygen. What is the mass percent of calcium?",
+    "options": [
+      "60.0%",
+      "40.0%",
+      "25.0%",
+      "66.7%"
+    ],
+    "answer": 1,
+    "explanation": "(4.0 g / 10.0 g) * 100% = 40.0%.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L046Q6",
+    "question": "What must the sum of the mass percentages of all elements in a pure compound equal?",
+    "options": [
+      "50.0%",
+      "Depends on mass",
+      "100.0%",
+      "Avogadro number"
+    ],
+    "answer": 2,
+    "explanation": "By the Law of Conservation of Mass, the percentages of all constituent elements must sum to 100%.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L046Q7",
+    "question": "What is the percent by mass of oxygen in carbon dioxide (CO2, molar mass 44.01 g/mol)?",
+    "options": [
+      "27.3%",
+      "50.0%",
+      "36.4%",
+      "72.7%"
+    ],
+    "answer": 3,
+    "explanation": "2(16.00) / 44.01 * 100% = 32.00 / 44.01 approx 72.7%.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L046Q8",
+    "question": "What is the mass percent of water in copper(II) sulfate pentahydrate (CuSO4 * 5H2O, molar mass 249.7 g/mol)?",
+    "options": [
+      "36.1%",
+      "18.0%",
+      "50.0%",
+      "20.0%"
+    ],
+    "answer": 0,
+    "explanation": "5(18.02) = 90.1 g; (90.1 / 249.7) * 100% approx 36.1%.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L046Q9",
+    "question": "Why do compounds with identical percent compositions sometimes have completely different chemical properties?",
+    "options": [
+      "Their elements have different nuclear charges",
+      "They contain different isotopes of carbon",
+      "They are isomers with different atomic layouts",
+      "Percent composition changes in liquid state"
+    ],
+    "answer": 2,
+    "explanation": "Isomers have identical elemental formulas and percent compositions, but different structural bonding and properties.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L046Q10",
+    "question": "How much iron can theoretically be extracted from 100 kg of pure Fe2O3 (iron mass percent 69.9%)?",
+    "options": [
+      "50.0 kg",
+      "69.9 kg",
+      "30.1 kg",
+      "77.7 kg"
+    ],
+    "answer": 1,
+    "explanation": "100 kg * 0.699 = 69.9 kg of iron.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  }
+]

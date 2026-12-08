@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L097Q1",
+    "question": "What products form at the cathode and anode during the electrolysis of molten sodium chloride (NaCl)?",
+    "options": [
+      "Hydrogen gas at cathode and oxygen gas at anode",
+      "Liquid sodium metal at cathode and chlorine gas at anode",
+      "Sodium hydroxide at the cathode and hydrogen gas at anode",
+      "Solid sodium chlorate at both electrodes"
+    ],
+    "answer": 1,
+    "explanation": "In molten NaCl, Na+ is reduced to liquid sodium metal at the cathode (Na+ + e- → Na), and Cl- is oxidized to chlorine gas at the anode (2 Cl- → Cl2 + 2 e-).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L097Q2",
+    "question": "What products are discharged during the electrolysis of concentrated aqueous sodium chloride (brine)?",
+    "options": [
+      "Sodium metal at cathode and chlorine gas at anode",
+      "Sodium metal at cathode and oxygen gas at anode",
+      "Hydrogen gas at cathode, chlorine gas at anode, NaOH in solution",
+      "Hydrogen gas at cathode and oxygen gas at anode"
+    ],
+    "answer": 2,
+    "explanation": "H+ is reduced preferentially over Na+ forming H2(g); Cl- is oxidized over OH- forming Cl2(g); leaving Na+ and OH- in solution (caustic soda).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L097Q3",
+    "question": "What is Faraday's constant (F ≈ 96,485 C·mol^-1)?",
+    "options": [
+      "The energy required to break one mole of ionic bonds",
+      "The velocity of an electron traveling across a vacuum",
+      "The voltage produced by a single electrochemical half-cell",
+      "The electric charge carried by one mole of electrons"
+    ],
+    "answer": 3,
+    "explanation": "Faraday's constant represents the total magnitude of electrical charge carried by one mole of electrons: F = e · NA ≈ 96,485 C·mol^-1.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L097Q4",
+    "question": "How many moles of electrons are required to electroplate 1 mole of copper metal from Cu2+ solution?",
+    "options": [
+      "2 moles of electrons (2 Faradays)",
+      "1 mole of electrons (1 Faraday)",
+      "3 moles of electrons (3 Faradays)",
+      "4 moles of electrons (4 Faradays)"
+    ],
+    "answer": 0,
+    "explanation": "The cathode half-reaction is Cu2+(aq) + 2 e- → Cu(s), requiring 2 moles of electrons (2 F) per mole of copper deposited.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L097Q5",
+    "question": "Why is molten cryolite (Na3AlF6) added to bauxite in the industrial Hall-Héroult extraction of aluminium?",
+    "options": [
+      "Cryolite oxidizes aluminium ions into gaseous atoms",
+      "Cryolite dissolves Al2O3, lowering melting point from 2000 to 950 °C",
+      "Cryolite prevents graphite anodes from burning into CO2",
+      "Cryolite eliminates electrical conductivity in the molten bath"
+    ],
+    "answer": 1,
+    "explanation": "Pure alumina melts at over 2050 °C; dissolving it in molten cryolite lowers the operating temperature to ~950 °C and improves conductivity.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L097Q6",
+    "question": "Why must the graphite anodes in the Hall-Héroult process be replaced regularly?",
+    "options": [
+      "They dissolve completely in the molten cryolite solvent",
+      "They are crushed by mechanical agitation of the molten bath",
+      "Released oxygen reacts with hot carbon anodes, burning them into CO2",
+      "They undergo spontaneous radioactive decay during electrolysis"
+    ],
+    "answer": 2,
+    "explanation": "Oxygen released at the anode reacts with carbon electrodes at ~950 °C (C + O2 → CO2), continuously consuming the graphite anodes.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L097Q7",
+    "question": "What is the only chemical byproduct emitted by a hydrogen-oxygen fuel cell during operation?",
+    "options": [
+      "Carbon dioxide gas (CO2)",
+      "Nitrogen dioxide gas (NO2)",
+      "Sulfur dioxide gas (SO2)",
+      "Pure water vapour (H2O)"
+    ],
+    "answer": 3,
+    "explanation": "The overall reaction is 2 H2(g) + O2(g) → 2 H2O(l), producing clean water and electrical energy with zero greenhouse gas emissions.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L097Q8",
+    "question": "What chemical species migrates between electrodes during the charging and discharging of a lithium-ion battery?",
+    "options": [
+      "Lithium cations (Li+) intercalating into electrode lattices",
+      "Gaseous molecular lithium atoms bubbling through the solvent",
+      "Molten metallic lithium flowing through copper wires",
+      "Solid lithium chloride precipitate crystals expanding"
+    ],
+    "answer": 0,
+    "explanation": "Lithium-ion batteries operate via intercalation: Li+ ions shuttle reversibly between graphite and metal oxide lattice layers.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L097Q9",
+    "question": "If a current of 2.00 A flows through an electrolytic cell for 965 seconds, how many Coulombs of charge pass?",
+    "options": [
+      "482.5 Coulombs",
+      "1930 Coulombs",
+      "965 Coulombs",
+      "3860 Coulombs"
+    ],
+    "answer": 1,
+    "explanation": "Electric charge Q = I · t = 2.00 A × 965 s = 1930 C.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L097Q10",
+    "question": "What material serves as the anode in a fully charged lead-acid automotive battery?",
+    "options": [
+      "Solid lead(IV) dioxide (PbO2)",
+      "Lead(II) sulfate (PbSO4)",
+      "Spongy porous lead metal (Pb)",
+      "Zinc metal casing"
+    ],
+    "answer": 2,
+    "explanation": "The negative electrode (anode during discharge) is spongy lead (Pb), while the positive electrode (cathode) is lead dioxide (PbO2).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  }
+]

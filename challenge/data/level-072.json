@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L072Q1",
+    "question": "Which Bunsen burner flame provides the most intense, soot-free heat for laboratory crucibles?",
+    "options": [
+      "The yellow luminous safety flame with the air hole fully closed",
+      "The wavy orange reducing flame with the air hole slightly open",
+      "The roaring non-luminous blue flame with the air hole fully open",
+      "The flickering white flickering flame with maximum gas flow"
+    ],
+    "answer": 2,
+    "explanation": "Fully opening the air hole mixes ample oxygen for complete combustion, creating a roaring non-luminous blue flame with maximum heat.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L072Q2",
+    "question": "What is the primary purpose of storing a hot, dry crucible inside a desiccator before weighing?",
+    "options": [
+      "To allow volatile gases to escape freely into the room",
+      "To rapidly quench the crucible in liquid cooling agents",
+      "To protect the porcelain crucible from thermal shock breakage",
+      "To prevent the cooled sample from reabsorbing atmospheric moisture"
+    ],
+    "answer": 3,
+    "explanation": "A desiccator contains a drying agent (desiccant) that maintains dry air, preventing anhydrous samples from absorbing ambient moisture as they cool.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L072Q3",
+    "question": "Which separation technique is significantly faster than gravity filtration for collecting crystalline precipitates?",
+    "options": [
+      "Vacuum filtration using a Büchner funnel and suction flask",
+      "Fractional distillation using a Vigreux fractionating column",
+      "Liquid-liquid extraction using a pear-shaped separating funnel",
+      "Paper chromatography using an organic mobile solvent phase"
+    ],
+    "answer": 0,
+    "explanation": "Vacuum (suction) filtration creates reduced pressure beneath the Büchner funnel, drawing liquid rapidly through the filter paper.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L072Q4",
+    "question": "Which apparatus is used to separate two immiscible liquids like oil and water?",
+    "options": [
+      "A Liebing glass condenser tube",
+      "A pear-shaped glass separating funnel",
+      "A rotary evaporator glass flask",
+      "A sintered glass Gooch crucible"
+    ],
+    "answer": 1,
+    "explanation": "A separating funnel allows two immiscible liquid layers of different densities to settle and be drawn off individually via a stopcock.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L072Q5",
+    "question": "What is the critical safety rule when preparing a dilute solution from concentrated sulfuric acid?",
+    "options": [
+      "Pour water rapidly into the acid while swirling in an ice bath",
+      "Mix equal volumes simultaneously in a sealed volumetric flask",
+      "Always add acid slowly down the side into water with stirring",
+      "Boil the concentrated acid first before introducing distilled water"
+    ],
+    "answer": 2,
+    "explanation": "Always add acid to water ('AA' rule); the large heat capacity of water absorbs the intense exothermic heat of hydration without boiling and splashing.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L072Q6",
+    "question": "Why are anti-bumping granules (boiling chips) added to a distillation flask prior to heating?",
+    "options": [
+      "They lower the boiling point of the liquid mixture",
+      "They chemically neutralize acidic byproducts in the vapour phase",
+      "They react with dissolved gases to prevent oxidation",
+      "They provide nucleation sites to ensure smooth, calm boiling"
+    ],
+    "answer": 3,
+    "explanation": "Boiling chips provide microscopic porous cavities where vapour bubbles form smoothly, preventing hazardous superheating and liquid 'bumping'.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L072Q7",
+    "question": "Which laboratory apparatus is specifically designed to safely handle toxic, noxious, or choking vapours?",
+    "options": [
+      "A ducted laboratory fume hood",
+      "A high-temperature muffle furnace",
+      "An ultrasonic cleaning bath tank",
+      "A mechanical benchtop centrifuge"
+    ],
+    "answer": 0,
+    "explanation": "A fume hood continuously exhausts toxic, flammable, or noxious gases away from the user into external ventilation.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L072Q8",
+    "question": "Why should water always enter the lower inlet and exit the upper outlet of a Liebig condenser?",
+    "options": [
+      "It prevents thermal stress cracking in the outer glass jacket",
+      "It ensures the jacket fills completely with water for cooling",
+      "It accelerates the flow velocity of condensing organic vapours",
+      "It reduces water consumption by gravity drainage through the tube"
+    ],
+    "answer": 1,
+    "explanation": "Filling from the bottom ensures the entire condenser jacket remains full of cooling water without air pockets, maximizing heat transfer.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L072Q9",
+    "question": "What is the proper method for smelling an unknown chemical vapour produced in a test tube?",
+    "options": [
+      "Place the rim directly beneath both nostrils and inhale deeply",
+      "Heat the tube vigorously until dense white smoke enters the room",
+      "Hold the tube at arm's length and gently waft vapours toward the nose",
+      "Seal the tube with a stopper and shake violently before sniffing"
+    ],
+    "answer": 2,
+    "explanation": "Wafting gently with the hand directs only a small, diluted quantity of vapour toward the nose, preventing acute mucous membrane irritation.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L072Q10",
+    "question": "What should immediately be done if concentrated alkali splashes into a student's eye?",
+    "options": [
+      "Neutralize the alkali immediately with 1 M hydrochloric acid",
+      "Cover both eyes with an airtight gauze pad and sit quietly",
+      "Apply moisturizing ophthalmic oil drops directly to the cornea",
+      "Flush with continuous eyewash water for at least 15 to 20 minutes"
+    ],
+    "answer": 3,
+    "explanation": "Strong alkalis saponify corneal tissues; immediate, prolonged rinsing with copious clean water for 15-20 minutes is critical to minimize damage.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  }
+]

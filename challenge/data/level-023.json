@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L023Q1",
+    "question": "How many valence electrons do Group 2 alkaline earth metals have?",
+    "options": [
+      "1 valence electron",
+      "3 valence electrons",
+      "2 valence electrons",
+      "4 valence electrons"
+    ],
+    "answer": 2,
+    "explanation": "All Group 2 alkaline earth metals have an outer electron configuration of ns2.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L023Q2",
+    "question": "What is the common ionic charge formed by alkaline earth metals in compounds?",
+    "options": [
+      "+1",
+      "-2",
+      "-1",
+      "+2"
+    ],
+    "answer": 3,
+    "explanation": "Alkaline earth metals lose both outer valence electrons to form stable +2 cations.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L023Q3",
+    "question": "How do the hardness and melting points of Group 2 metals compare to Group 1 metals?",
+    "options": [
+      "Group 2 metals are harder with higher melting points",
+      "Group 2 metals are much softer with lower melting points",
+      "Both groups have identical hardness and melting points",
+      "Group 2 metals are completely liquid at room temperature"
+    ],
+    "answer": 0,
+    "explanation": "With two delocalized valence electrons per atom, Group 2 elements exhibit stronger metallic bonding than Group 1.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L023Q4",
+    "question": "What bright phenomenon occurs when magnesium ribbon burns in air?",
+    "options": [
+      "A quiet blue flame with soot",
+      "An intense blinding white light",
+      "A deep crimson sparks shower",
+      "An odorless bubbling gas"
+    ],
+    "answer": 1,
+    "explanation": "Burning magnesium reacts with oxygen to form magnesium oxide (MgO), emitting intense white light.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L023Q5",
+    "question": "Which alkaline earth metal does not react with water even at high temperatures?",
+    "options": [
+      "Calcium",
+      "Barium",
+      "Beryllium",
+      "Magnesium"
+    ],
+    "answer": 2,
+    "explanation": "Beryllium is the least reactive member and forms a protective oxide layer that resists reaction with water.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L023Q6",
+    "question": "What flame test color is characteristic of calcium compounds?",
+    "options": [
+      "Emerald green",
+      "Lilac purple",
+      "Golden yellow",
+      "Brick red"
+    ],
+    "answer": 3,
+    "explanation": "Excited calcium ions emit a characteristic brick-red (orange-red) light in a flame test.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L023Q7",
+    "question": "What is the trend in water reactivity when moving down Group 2 from magnesium to barium?",
+    "options": [
+      "Reactivity with water increases",
+      "Reactivity with water decreases",
+      "Reactivity remains unchanged",
+      "Reactivity ceases completely"
+    ],
+    "answer": 0,
+    "explanation": "Larger atomic radius down Group 2 lowers ionization energy, so barium reacts vigorously with cold water.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L023Q8",
+    "question": "Which Group 2 element is an essential structural component of human bones and teeth?",
+    "options": [
+      "Strontium",
+      "Calcium",
+      "Beryllium",
+      "Barium"
+    ],
+    "answer": 1,
+    "explanation": "Calcium forms calcium hydroxyapatite, the primary mineral matrix of bones and tooth enamel.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L023Q9",
+    "question": "Why are Group 2 elements termed 'alkaline earth' metals historically?",
+    "options": [
+      "Their pure metals dissolve into soil",
+      "Their salts are acidic when in water",
+      "They are extracted only from deep clay",
+      "Their oxides form alkaline solutions"
+    ],
+    "answer": 3,
+    "explanation": "Early chemists called heat-resistant metal oxides 'earths', and Group 2 oxides form alkaline solutions in water.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L023Q10",
+    "question": "What happens to the atomic radius when moving down Group 2?",
+    "options": [
+      "Atomic radius stays constant",
+      "Atomic radius decreases steadily",
+      "Atomic radius increases steadily",
+      "Atomic radius fluctuates unevenly"
+    ],
+    "answer": 2,
+    "explanation": "Each successive period down Group 2 adds a new occupied electron shell, increasing atomic size.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  }
+]

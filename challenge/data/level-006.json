@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L006Q1",
+    "question": "Which mathematical formula is used to calculate the density of an object?",
+    "options": [
+      "Density = Mass multiplied by Volume",
+      "Density = Volume divided by Mass",
+      "Density = Mass divided by Volume",
+      "Density = Mass added to Volume"
+    ],
+    "answer": 2,
+    "explanation": "Density is calculated by dividing mass by volume (rho = m / V).",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L006Q2",
+    "question": "How can the volume of an irregular pebble be measured in a lab?",
+    "options": [
+      "Measure its sides using a metric ruler",
+      "Weigh the pebble on an electronic balance",
+      "Heat the pebble until it vaporizes",
+      "Measure water displaced in a cylinder"
+    ],
+    "answer": 3,
+    "explanation": "Submerging the pebble in water displaces a volume of water equal to the pebble's volume.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L006Q3",
+    "question": "Why does a piece of pine wood float when placed in a tank of water?",
+    "options": [
+      "The density of wood is less than the density of water",
+      "The density of wood is greater than that of water",
+      "Wood repels water molecules through surface charge",
+      "Wood contains tiny vacuum bubbles trapped inside"
+    ],
+    "answer": 0,
+    "explanation": "An object floats in water if its density is less than the density of water (1.0 g/cm³).",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L006Q4",
+    "question": "In chemistry lab measurements, 1 milliliter (mL) is equal to which unit?",
+    "options": [
+      "1 cubic meter (m³)",
+      "1 cubic centimeter (cm³)",
+      "10 cubic millimeters (mm³)",
+      "1 cubic decimeter (dm³)"
+    ],
+    "answer": 1,
+    "explanation": "One milliliter (1 mL) is defined as exactly equal to one cubic centimeter (1 cm³).",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L006Q5",
+    "question": "If an aluminum cube of density 2.7 g/cm³ is cut in half, what is the density of one half?",
+    "options": [
+      "It decreases to 1.35 g/cm³",
+      "It increases to 5.40 g/cm³",
+      "It remains constant at 2.7 g/cm³",
+      "It decreases to 0.90 g/cm³"
+    ],
+    "answer": 2,
+    "explanation": "Density is an intensive property; halving the block reduces mass and volume proportionally.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L006Q6",
+    "question": "If three immiscible liquids are layered in a cylinder, which one floats on top?",
+    "options": [
+      "The liquid with the heaviest total mass",
+      "The liquid with the highest density",
+      "The liquid with the lowest boiling point",
+      "The liquid with the lowest density"
+    ],
+    "answer": 3,
+    "explanation": "The liquid with the lowest density floats on top of denser immiscible liquids.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L006Q7",
+    "question": "A stone has a mass of 30 g and a volume of 10 cm³. What is its density?",
+    "options": [
+      "3.0 g/cm³",
+      "300 g/cm³",
+      "0.33 g/cm³",
+      "20 g/cm³"
+    ],
+    "answer": 0,
+    "explanation": "Density = mass / volume = 30 g / 10 cm³ = 3.0 g/cm³.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L006Q8",
+    "question": "Why does solid ice float on liquid water?",
+    "options": [
+      "Ice contains lighter hydrogen atoms",
+      "Ice is less dense than liquid water",
+      "Ice is pushed upward by air bubbles",
+      "Ice is warmer than the liquid water"
+    ],
+    "answer": 1,
+    "explanation": "Ice expands upon freezing, forming an open structure that makes it less dense than liquid water.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L006Q9",
+    "question": "Which of the following properties is an extensive property that depends on sample size?",
+    "options": [
+      "Melting point",
+      "Physical density",
+      "Boiling point",
+      "Total mass"
+    ],
+    "answer": 3,
+    "explanation": "Total mass depends on how much matter is present, making it an extensive property.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L006Q10",
+    "question": "Which apparatus is used along with a balance to find the density of a regular block?",
+    "options": [
+      "A metric ruler to measure its dimensions",
+      "A thermometer to read the temperature",
+      "A Bunsen burner to dry the block",
+      "A burette to dispense liquid on it"
+    ],
+    "answer": 0,
+    "explanation": "A ruler measures length, width, and height to compute volume, which is divided into mass for density.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  }
+]

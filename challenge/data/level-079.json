@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L079Q1",
+    "question": "Which property is essential for a substance used as a primary standard in volumetric analysis?",
+    "options": [
+      "High volatility so that any excess solid quickly evaporates away",
+      "High purity, known formula, air stability, and high molar mass",
+      "Strong hygroscopic tendency to absorb water from atmosphere",
+      "Rapid decomposition upon exposure to normal laboratory light"
+    ],
+    "answer": 1,
+    "explanation": "Primary standards must have high purity, stability in air (non-hygroscopic), known stoichiometry, and high molar mass to minimize weighing error.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L079Q2",
+    "question": "Why cannot solid sodium hydroxide (NaOH) serve as a primary analytical standard?",
+    "options": [
+      "NaOH does not dissolve in room-temperature distilled water",
+      "NaOH reacts explosively with glass volumetric containers",
+      "NaOH absorbs atmospheric moisture and CO2, altering its mass",
+      "NaOH decomposes into metallic sodium under visible room light"
+    ],
+    "answer": 2,
+    "explanation": "NaOH is deliquescent and absorbs atmospheric moisture and carbon dioxide (forming Na2CO3), making accurate mass determination impossible.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L079Q3",
+    "question": "What term describes titration volume results that agree within ± 0.10 cm³ of each other?",
+    "options": [
+      "Equimolar volumes",
+      "Stoichiometric titres",
+      "Theoretical end points",
+      "Concordant titres"
+    ],
+    "answer": 3,
+    "explanation": "Concordant titres are consecutive titration volumes that agree closely, typically within 0.10 cm³, and are averaged to find the mean titre.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L079Q4",
+    "question": "Why is the first rough (trial) titration volume excluded when calculating the mean titre?",
+    "options": [
+      "It is done quickly and likely overshoots the true end point",
+      "The indicator requires one cycle to calibrate to the analyte",
+      "The burette glass requires initial pre-soaking before delivery",
+      "The first run uses twice the volume of titrant as later runs"
+    ],
+    "answer": 0,
+    "explanation": "The trial run is an exploratory titration performed rapidly to find an approximate end point and is excluded from the concordant average.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L079Q5",
+    "question": "If 25.0 cm³ of 0.100 M HCl neutralizes 20.0 cm³ of NaOH, what is the molarity of the NaOH?",
+    "options": [
+      "0.100 M concentration",
+      "0.125 M concentration",
+      "0.080 M concentration",
+      "0.250 M concentration"
+    ],
+    "answer": 1,
+    "explanation": "Moles HCl = 0.0250 × 0.100 = 0.00250 mol. In a 1:1 reaction, moles NaOH = 0.00250. Concentration = 0.00250 / 0.0200 = 0.125 M.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L079Q6",
+    "question": "How many moles of NaOH are needed to neutralize 25.0 cm³ of 0.200 M sulfuric acid (H2SO4)?",
+    "options": [
+      "0.00250 moles NaOH",
+      "0.00500 moles NaOH",
+      "0.01000 moles NaOH",
+      "0.02000 moles NaOH"
+    ],
+    "answer": 2,
+    "explanation": "Moles H2SO4 = 0.0250 × 0.200 = 0.00500 mol. Since H2SO4 is diprotic (2 NaOH : 1 H2SO4), moles NaOH needed = 2 × 0.00500 = 0.0100 mol.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L079Q7",
+    "question": "What indicator is ideal for titrating a strong acid with a weak base like ammonia?",
+    "options": [
+      "Phenolphthalein indicator",
+      "Universal indicator paper",
+      "Litmus solution indicator",
+      "Methyl orange indicator"
+    ],
+    "answer": 3,
+    "explanation": "Strong acid-weak base titrations produce an acidic equivalence point (pH 4–6) due to salt hydrolysis, matching methyl orange's range (3.1–4.4).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L079Q8",
+    "question": "What indicator is ideal for titrating a weak acid (e.g., ethanoic acid) with a strong base (NaOH)?",
+    "options": [
+      "Phenolphthalein indicator",
+      "Methyl orange indicator",
+      "Bromocresol green indicator",
+      "Methyl red indicator"
+    ],
+    "answer": 0,
+    "explanation": "A weak acid-strong base titration yields a basic equivalence point (pH 8–9) from conjugate base hydrolysis, matching phenolphthalein (8.2–10.0).",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L079Q9",
+    "question": "What is the mass of anhydrous sodium carbonate (Na2CO3, M = 106.0 g/mol) needed to prepare 250 cm³ of 0.100 M solution?",
+    "options": [
+      "10.60 g of solid",
+      "5.30 g of solid",
+      "2.65 g of solid",
+      "1.33 g of solid"
+    ],
+    "answer": 2,
+    "explanation": "Moles needed = 0.250 L × 0.100 mol/L = 0.0250 mol. Mass = 0.0250 mol × 106.0 g/mol = 2.65 g.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L079Q10",
+    "question": "What is the key difference between the equivalence point and the end point in a titration?",
+    "options": [
+      "Equivalence is found visually while end point is calculated",
+      "The end point must occur at pH 7.00 whereas equivalence varies",
+      "Equivalence point is purely theoretical and cannot be reached",
+      "Equivalence is the stoichiometric point; end point changes colour"
+    ],
+    "answer": 3,
+    "explanation": "The equivalence point is the exact stoichiometric ratio of reactants; the end point is the physical point where the indicator changes colour.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  }
+]

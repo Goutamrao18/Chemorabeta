@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L011Q1",
+    "question": "Which subatomic particle carries a negative electrical charge?",
+    "options": [
+      "The electron orbiting the nucleus",
+      "The proton in the atomic nucleus",
+      "The neutron in the atomic nucleus",
+      "The alpha particle in radiation"
+    ],
+    "answer": 0,
+    "explanation": "Electrons carry a relative charge of -1 and move around the nucleus.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L011Q2",
+    "question": "Where is nearly all of an atom's mass concentrated?",
+    "options": [
+      "Distributed evenly in the cloud",
+      "Inside the dense central nucleus",
+      "In the outermost electron shells",
+      "Between the electron energy gaps"
+    ],
+    "answer": 1,
+    "explanation": "Protons and neutrons reside in the nucleus and account for over 99.9% of the atom's total mass.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L011Q3",
+    "question": "Which subatomic particle has no electrical charge?",
+    "options": [
+      "A positively charged proton",
+      "A negatively charged electron",
+      "An electrically neutral neutron",
+      "A positively charged alpha ion"
+    ],
+    "answer": 2,
+    "explanation": "Neutrons carry zero electric charge and reside alongside protons in the nucleus.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L011Q4",
+    "question": "How does the mass of an electron compare to the mass of a proton?",
+    "options": [
+      "An electron is equal in mass to a proton",
+      "An electron is about ten times heavier",
+      "An electron is double the proton's mass",
+      "An electron has less than 1/1800th the mass"
+    ],
+    "answer": 3,
+    "explanation": "An electron has a negligible mass of approximately 1/1836th of an atomic mass unit compared to a proton.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L011Q5",
+    "question": "Why is a neutral atom electrically uncharged overall?",
+    "options": [
+      "Protons and electrons are equal in number",
+      "Neutrons cancel out electron charge values",
+      "Protons have twice the charge of electrons",
+      "Electrons lose charge when orbiting shells"
+    ],
+    "answer": 0,
+    "explanation": "Equal numbers of positive protons and negative electrons balance to produce a net charge of zero.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L011Q6",
+    "question": "Which subatomic particles are collectively referred to as nucleons?",
+    "options": [
+      "Electrons and neutrons together",
+      "Protons and neutrons together",
+      "Protons and electrons together",
+      "Positrons and photons together"
+    ],
+    "answer": 1,
+    "explanation": "Protons and neutrons are called nucleons because both reside in the atomic nucleus.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L011Q7",
+    "question": "What fundamental force holds protons and neutrons together in the nucleus?",
+    "options": [
+      "Gravitational attraction",
+      "Electrostatic repulsion",
+      "The strong nuclear force",
+      "The magnetic dipole pull"
+    ],
+    "answer": 2,
+    "explanation": "The strong nuclear force overcomes electrostatic repulsion between positive protons at short distances.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L011Q8",
+    "question": "What electrical charge does an isolated atomic nucleus possess?",
+    "options": [
+      "A neutral zero charge",
+      "A variable polarity",
+      "A net negative charge",
+      "A net positive charge"
+    ],
+    "answer": 3,
+    "explanation": "Because the nucleus contains positive protons and neutral neutrons, its net charge is always positive.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L011Q9",
+    "question": "Which subatomic particle is directly involved in chemical bonding?",
+    "options": [
+      "Valence electron",
+      "Nuclear proton",
+      "Thermal neutron",
+      "Core alpha meson"
+    ],
+    "answer": 0,
+    "explanation": "Chemical bonds form through the sharing, gain, or loss of outer-shell valence electrons.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  },
+  {
+    "id": "L011Q10",
+    "question": "Which pair of subatomic particles have approximately the same mass?",
+    "options": [
+      "Electrons and protons",
+      "Protons and neutrons",
+      "Electrons and neutrons",
+      "Positrons and protons"
+    ],
+    "answer": 1,
+    "explanation": "Protons and neutrons both have a relative mass of approximately 1 atomic mass unit.",
+    "difficulty": "Easy",
+    "points": 125,
+    "topic": "Atomic Structure"
+  }
+]

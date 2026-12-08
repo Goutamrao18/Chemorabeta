@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L034Q1",
+    "question": "What is a single covalent bond composed of?",
+    "options": [
+      "One transferred valence electron",
+      "Two transferred valence electrons",
+      "Four shared valence electrons",
+      "One shared pair of electrons"
+    ],
+    "answer": 3,
+    "explanation": "A single covalent bond consists of one pair of shared electrons (2 electrons total) between two atoms.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L034Q2",
+    "question": "How many shared pairs of electrons form the double bond in an oxygen molecule (O2)?",
+    "options": [
+      "Two shared electron pairs",
+      "One shared electron pair",
+      "Three shared electron pairs",
+      "Four shared electron pairs"
+    ],
+    "answer": 0,
+    "explanation": "An O2 molecule shares two pairs of electrons (4 electrons total) to give both oxygen atoms an octet.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L034Q3",
+    "question": "How many electrons are shared in the triple bond of a nitrogen molecule (N2)?",
+    "options": [
+      "3 electrons",
+      "6 electrons",
+      "4 electrons",
+      "8 electrons"
+    ],
+    "answer": 1,
+    "explanation": "A triple bond contains three shared electron pairs, totaling six shared electrons.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L034Q4",
+    "question": "What is the relationship between bond order, bond length, and bond strength?",
+    "options": [
+      "Higher bond order always produces longer and weaker bonds",
+      "Bond order has no correlation with bond length",
+      "Higher bond order means shorter and stronger bonds",
+      "Triple bonds are the longest and easiest to break"
+    ],
+    "answer": 2,
+    "explanation": "Greater electron sharing increases nuclear attraction, pulling atoms closer together and strengthening the bond.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L034Q5",
+    "question": "Which carbon-carbon bond is the shortest and strongest?",
+    "options": [
+      "Carbon-carbon single bond (C-C)",
+      "Carbon-carbon double bond (C=C)",
+      "Carbon-carbon aromatic bond",
+      "Carbon-carbon triple bond (C≡C)"
+    ],
+    "answer": 3,
+    "explanation": "A carbon-carbon triple bond has a bond order of 3, making it significantly shorter and stronger than single or double bonds.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L034Q6",
+    "question": "What type of covalent overlap forms the first bond in any covalent link?",
+    "options": [
+      "A sigma (σ) bond",
+      "A pi (π) bond",
+      "A delta (δ) bond",
+      "An ionic bridge"
+    ],
+    "answer": 0,
+    "explanation": "The first bond between two atoms is always a head-on cylindrically symmetrical sigma (σ) bond.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L034Q7",
+    "question": "What orbitals overlap side-by-side to form a pi (π) bond in a double bond?",
+    "options": [
+      "Hybridized tetrahedral sp3 orbitals",
+      "Unhybridized parallel p orbitals",
+      "Direct head-on s orbitals",
+      "Spherical 1s inner orbitals"
+    ],
+    "answer": 1,
+    "explanation": "Pi bonds form from the sideways overlap of parallel, unhybridized p orbitals above and below the internuclear axis.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L034Q8",
+    "question": "Why is nitrogen gas (N2) chemically unreactive under ordinary ambient conditions?",
+    "options": [
+      "Nitrogen atoms lack valence electron shells",
+      "Nitrogen forms an unstable ionic lattice",
+      "It has a very high bond dissociation energy",
+      "Its triple bond repels all oxygen molecules"
+    ],
+    "answer": 2,
+    "explanation": "The N≡N triple bond has an immense bond energy (945 kJ/mol), making it difficult to cleave in chemical reactions.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L034Q9",
+    "question": "What is a coordinate covalent (dative) bond?",
+    "options": [
+      "A bond where one atom contributes both electrons",
+      "A bond formed by the transfer of three electrons",
+      "A temporary bond caused by fluctuating dipoles",
+      "A bond shared between more than three atoms"
+    ],
+    "answer": 0,
+    "explanation": "In a coordinate covalent bond, one atom donates both electrons in the shared pair (e.g. in NH4+).",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  },
+  {
+    "id": "L034Q10",
+    "question": "How many lone pairs of electrons remain on the oxygen atom in a water molecule (H2O)?",
+    "options": [
+      "0 lone pairs",
+      "1 lone pair",
+      "3 lone pairs",
+      "2 lone pairs"
+    ],
+    "answer": 3,
+    "explanation": "Oxygen shares two of its six valence electrons with two hydrogens, leaving four non-bonding electrons as two lone pairs.",
+    "difficulty": "Medium",
+    "points": 175,
+    "topic": "Chemical Bonding"
+  }
+]

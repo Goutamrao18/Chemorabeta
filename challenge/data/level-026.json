@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L026Q1",
+    "question": "Why are Group 18 noble gases chemically unreactive under standard conditions?",
+    "options": [
+      "They lack electrons in their atomic cloud",
+      "They possess completely full valence shells",
+      "Their nuclei emit repelling alpha energy",
+      "Their atoms are bonded into giant chains"
+    ],
+    "answer": 1,
+    "explanation": "Noble gases have full valence shells (2 for helium, 8 for others), conferring exceptional chemical stability.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L026Q2",
+    "question": "How many valence electrons does a neutral helium atom have?",
+    "options": [
+      "8 valence electrons",
+      "1 valence electron",
+      "2 valence electrons",
+      "0 valence electrons"
+    ],
+    "answer": 2,
+    "explanation": "Helium has only two total electrons, which completely fill its single 1s energy shell (a stable duet).",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L026Q3",
+    "question": "Which noble gas is commonly used in weather balloons and airships due to its low density and non-flammability?",
+    "options": [
+      "Hydrogen",
+      "Nitrogen",
+      "Argon",
+      "Helium"
+    ],
+    "answer": 3,
+    "explanation": "Helium is much less dense than air and, unlike hydrogen, is completely inert and non-flammable.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L026Q4",
+    "question": "Which noble gas is the most abundant in Earth's atmosphere (~0.93%)?",
+    "options": [
+      "Argon",
+      "Neon",
+      "Helium",
+      "Krypton"
+    ],
+    "answer": 0,
+    "explanation": "Argon makes up approximately 0.93% of Earth's atmosphere, primarily produced by the decay of potassium-40.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L026Q5",
+    "question": "What physical state do all noble gases occupy at room temperature?",
+    "options": [
+      "Volatile liquids",
+      "Monatomic gases",
+      "Diatomic gases",
+      "Crystalline solids"
+    ],
+    "answer": 1,
+    "explanation": "Because they do not form chemical bonds with each other, noble gases exist as isolated individual atoms (monatomic gases).",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L026Q6",
+    "question": "What happens to the boiling points and densities of noble gases down Group 18?",
+    "options": [
+      "Both decrease steadily down the group",
+      "Both remain entirely constant",
+      "Both increase steadily down the group",
+      "Density increases while boiling drops"
+    ],
+    "answer": 2,
+    "explanation": "Larger electron clouds down the group increase London dispersion forces, raising boiling points and density.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L026Q7",
+    "question": "Which radioactive noble gas can seep into basements from decaying uranium rocks in the ground?",
+    "options": [
+      "Xenon",
+      "Krypton",
+      "Argon",
+      "Radon"
+    ],
+    "answer": 3,
+    "explanation": "Radon-222 is a dense, radioactive gas produced by uranium decay that can accumulate in enclosed basements.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L026Q8",
+    "question": "Why is argon gas used to fill incandescent light bulbs?",
+    "options": [
+      "It prevents tungsten filament from burning",
+      "It emits bright white light when energized",
+      "It reduces electrical resistance in circuits",
+      "It absorbs excess heat by chemical reaction"
+    ],
+    "answer": 0,
+    "explanation": "Argon provides an unreactive inert atmosphere that prevents the hot tungsten filament from oxidizing.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L026Q9",
+    "question": "Under extreme conditions, which noble gas was the first synthesized into a stable chemical compound (XePtF6)?",
+    "options": [
+      "Helium",
+      "Neon",
+      "Xenon",
+      "Argon"
+    ],
+    "answer": 2,
+    "explanation": "In 1962, Neil Bartlett synthesized xenon hexafluoroplatinate, proving heavy noble gases can react with strong oxidizers.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  },
+  {
+    "id": "L026Q10",
+    "question": "What color glow is emitted by a genuine neon gas discharge sign?",
+    "options": [
+      "Vivid blue",
+      "Red-orange",
+      "Bright green",
+      "Pale purple"
+    ],
+    "answer": 1,
+    "explanation": "Pure neon gas glows with a characteristic reddish-orange light when an electric current passes through it.",
+    "difficulty": "Medium",
+    "points": 150,
+    "topic": "Periodic Table"
+  }
+]

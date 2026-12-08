@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L049Q1",
+    "question": "What is the definition of molarity (M) in chemistry?",
+    "options": [
+      "Grams of solute per liter of solvent",
+      "Moles of solute per liter of solution",
+      "Moles of solute per kilogram of solvent",
+      "Volume of solute per volume of solution"
+    ],
+    "answer": 1,
+    "explanation": "Molarity (M) is defined as the number of moles of solute dissolved per liter of total solution.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L049Q2",
+    "question": "What is the molarity of a solution containing 2.0 moles of NaCl dissolved in 4.0 liters of solution?",
+    "options": [
+      "2.0 M",
+      "8.0 M",
+      "0.50 M",
+      "0.25 M"
+    ],
+    "answer": 2,
+    "explanation": "M = n / V = 2.0 mol / 4.0 L = 0.50 M.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L049Q3",
+    "question": "How many moles of solute are present in 250 mL of a 2.0 M sodium hydroxide solution?",
+    "options": [
+      "1.0 mole",
+      "2.0 moles",
+      "0.25 moles",
+      "0.50 moles"
+    ],
+    "answer": 3,
+    "explanation": "250 mL = 0.250 L; n = M * V = 2.0 M * 0.250 L = 0.50 moles.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L049Q4",
+    "question": "What formula is used to calculate concentrations during a solution dilution?",
+    "options": [
+      "M1V1 = M2V2",
+      "M1/V1 = M2/V2",
+      "M1M2 = V1V2",
+      "M1 + V1 = M2 + V2"
+    ],
+    "answer": 0,
+    "explanation": "The dilution equation M1V1 = M2V2 reflects that moles of solute remain constant when adding solvent.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L049Q5",
+    "question": "If 100 mL of 6.0 M HCl is diluted to a final volume of 600 mL, what is the new molarity?",
+    "options": [
+      "0.50 M",
+      "1.0 M",
+      "2.0 M",
+      "0.10 M"
+    ],
+    "answer": 1,
+    "explanation": "M2 = (M1 * V1) / V2 = (6.0 M * 100 mL) / 600 mL = 1.0 M.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L049Q6",
+    "question": "What laboratory glassware is specifically designed to prepare standard solutions of precise volume?",
+    "options": [
+      "Graduated beaker",
+      "Erlenmeyer flask",
+      "Volumetric flask",
+      "Buret reservoir"
+    ],
+    "answer": 2,
+    "explanation": "A volumetric flask is calibrated with high accuracy to contain a specific total volume at a designated temperature.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L049Q7",
+    "question": "What mass of NaOH (40.0 g/mol) is needed to prepare 1.0 L of a 0.50 M solution?",
+    "options": [
+      "40.0 grams",
+      "80.0 grams",
+      "10.0 grams",
+      "20.0 grams"
+    ],
+    "answer": 3,
+    "explanation": "n = 0.50 mol/L * 1.0 L = 0.50 mol; m = 0.50 mol * 40.0 g/mol = 20.0 grams.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L049Q8",
+    "question": "Why does molarity vary slightly with changing temperature?",
+    "options": [
+      "Liquid volume expands or contracts with temperature",
+      "Solute molecules gain mass as temperature rises",
+      "Thermal energy converts solvent into solute ions",
+      "Avogadro number shifts at elevated temperatures"
+    ],
+    "answer": 0,
+    "explanation": "Because liquids expand when heated, solution volume increases with temperature, causing molarity to decrease slightly.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L049Q9",
+    "question": "What is the concentration of chloride ions (Cl-) in a 0.20 M solution of calcium chloride (CaCl2)?",
+    "options": [
+      "0.20 M",
+      "0.10 M",
+      "0.40 M",
+      "0.60 M"
+    ],
+    "answer": 2,
+    "explanation": "Each CaCl2 dissociates into two Cl- ions: [Cl-] = 2 * 0.20 M = 0.40 M.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  },
+  {
+    "id": "L049Q10",
+    "question": "What concentration unit expresses moles of solute per kilogram of solvent?",
+    "options": [
+      "Molarity",
+      "Molality",
+      "Normality",
+      "Mole fraction"
+    ],
+    "answer": 1,
+    "explanation": "Molality (m) is moles of solute per kilogram of solvent and is temperature-independent.",
+    "difficulty": "Medium",
+    "points": 200,
+    "topic": "Mole Concept"
+  }
+]

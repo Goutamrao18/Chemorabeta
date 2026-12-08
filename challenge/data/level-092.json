@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L092Q1",
+    "question": "Why is potassium manganate(VII) (KMnO4) considered a self-indicating titrant in acidic solutions?",
+    "options": [
+      "It changes from yellow to dark blue when acid is neutralized",
+      "It forms a fluorescent precipitate at the exact equivalence point",
+      "Intense purple MnO4- is reduced to virtually colourless Mn2+",
+      "It releases bubbles of carbon dioxide gas at the end point"
+    ],
+    "answer": 2,
+    "explanation": "MnO4- ions are intensely purple, while product Mn2+ ions are practically colourless; the first persistent pale pink drop signals the end point.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L092Q2",
+    "question": "Why must dilute sulfuric acid (H2SO4), rather than HCl or HNO3, be used to acidify KMnO4 titrations?",
+    "options": [
+      "H2SO4 precipitates manganese ions as insoluble white sulfate",
+      "H2SO4 acts as a primary standard that neutralizes basic impurities",
+      "H2SO4 reduces manganate(VII) ions before the titration begins",
+      "HCl oxidizes to Cl2, while HNO3 is itself an oxidizing agent"
+    ],
+    "answer": 3,
+    "explanation": "KMnO4 oxidizes chloride in HCl to chlorine gas (causing titre error), while HNO3 acts as a competing oxidizer; sulfate in H2SO4 resists oxidation.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L092Q3",
+    "question": "What is a disproportionation redox reaction?",
+    "options": [
+      "A reaction where an element is simultaneously oxidized and reduced",
+      "A reaction where two different metals exchange coordination ligands",
+      "Reactants decompose completely into separate gaseous elements",
+      "A reaction where oxidation numbers of all atoms remain unchanged"
+    ],
+    "answer": 0,
+    "explanation": "In a disproportionation reaction, atoms of the same element in a single oxidation state are simultaneously oxidized and reduced into two different states.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L092Q4",
+    "question": "In the decomposition 2 H2O2(aq) → 2 H2O(l) + O2(g), how do oxygen's oxidation numbers change?",
+    "options": [
+      "Oxygen is reduced from -1 to -2 oxidation state throughout",
+      "Oxygen is oxidized from -1 to 0 and reduced from -1 to -2",
+      "Oxygen is oxidized from -2 to 0 only",
+      "Oxygen oxidation states do not change"
+    ],
+    "answer": 1,
+    "explanation": "In hydrogen peroxide (H2O2), oxygen has an oxidation state of -1; it disproportionates into H2O (-2, reduced) and O2 (0, oxidized).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L092Q5",
+    "question": "What indicator is added near the end point in an iodine-thiosulfate titration?",
+    "options": [
+      "Phenolphthalein indicator",
+      "Methyl orange indicator",
+      "Starch indicator solution",
+      "Potassium chromate indicator"
+    ],
+    "answer": 2,
+    "explanation": "Starch indicator forms a deep blue-black complex with trace triiodide/iodine; the end point is a sharp transition from dark blue-black to colourless.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L092Q6",
+    "question": "Why should starch indicator only be added when the iodine solution turns pale straw-yellow?",
+    "options": [
+      "Starch evaporates if added to dark iodine solutions",
+      "Starch reduces thiosulfate ions if added prematurely",
+      "Starch decomposes into glucose in concentrated acid",
+      "High iodine concentrations bind starch irreversibly"
+    ],
+    "answer": 3,
+    "explanation": "At high iodine concentrations, iodine molecules become trapped irreversibly within the helical amylose structure, making the end point sluggish.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L092Q7",
+    "question": "What products form when chlorine gas reacts with cold, dilute aqueous sodium hydroxide?",
+    "options": [
+      "Sodium chloride, sodium chlorate(I) (bleach), and water",
+      "Sodium chlorate(V), sodium chloride, and pure hydrogen gas",
+      "Sodium chloride, sodium perchlorate, and oxygen gas",
+      "Sodium hydride, chlorine dioxide, and liquid water"
+    ],
+    "answer": 0,
+    "explanation": "Cl2 + 2 NaOH → NaCl + NaClO + H2O. Chlorine disproportionates from 0 into chloride (-1) and chlorate(I) (+1, active bleaching agent).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L092Q8",
+    "question": "What products form when chlorine gas reacts with hot, concentrated aqueous sodium hydroxide?",
+    "options": [
+      "Sodium chloride, sodium chlorate(I), and water",
+      "Sodium chloride, sodium chlorate(V) (NaClO3), and water",
+      "Sodium perchlorate, sodium hydride, and pure oxygen gas",
+      "Sodium oxide, chlorine gas, and hydrochloric acid"
+    ],
+    "answer": 1,
+    "explanation": "3 Cl2 + 6 NaOH → 5 NaCl + NaClO3 + 3 H2O. In hot alkali, chlorine disproportionates from 0 to -1 (in NaCl) and +5 (in NaClO3).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L092Q9",
+    "question": "How many moles of electrons are transferred when 1 mole of MnO4- is reduced to Mn2+ in acid?",
+    "options": [
+      "1 mole of electrons",
+      "3 moles of electrons",
+      "5 moles of electrons",
+      "7 moles of electrons"
+    ],
+    "answer": 2,
+    "explanation": "The half-equation is MnO4- + 8 H+ + 5 e- → Mn2+ + 4 H2O, transferring exactly 5 moles of electrons per mole of manganate(VII).",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  },
+  {
+    "id": "L092Q10",
+    "question": "What is the mole ratio of thiosulfate ions (S2O3 2-) to iodine (I2) in the standard titration?",
+    "options": [
+      "1 mole S2O3 2- to 1 mole I2",
+      "1 mole S2O3 2- to 2 moles I2",
+      "3 moles S2O3 2- to 1 mole I2",
+      "2 moles S2O3 2- to 1 mole I2"
+    ],
+    "answer": 3,
+    "explanation": "The balanced redox equation is 2 S2O3 2- + I2 → S4O6 2- + 2 I-, establishing a 2:1 stoichiometry between thiosulfate and iodine.",
+    "difficulty": "Advanced",
+    "points": 325,
+    "topic": "Advanced Mixed Chemistry"
+  }
+]

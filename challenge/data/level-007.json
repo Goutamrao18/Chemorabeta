@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L007Q1",
+    "question": "In a saltwater solution, what are the salt and water called respectively?",
+    "options": [
+      "Salt is the solvent; water is the solute",
+      "Salt is the solute; water is the solvent",
+      "Salt is a mixture; water is a compound",
+      "Salt is a product; water is a reactant"
+    ],
+    "answer": 1,
+    "explanation": "The solute is the substance that dissolves (salt), and the solvent is the dissolving liquid (water).",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L007Q2",
+    "question": "What is a solution called when no more solute can dissolve in it at that temperature?",
+    "options": [
+      "An unsaturated solution",
+      "A dilute weak solution",
+      "A saturated solution",
+      "A filtered pure liquid"
+    ],
+    "answer": 2,
+    "explanation": "A saturated solution contains the maximum amount of dissolved solute possible at that temperature.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L007Q3",
+    "question": "What usually happens to the solubility of solid sugar in water as the water is heated?",
+    "options": [
+      "Solubility drops rapidly to zero",
+      "Solubility remains strictly unchanged",
+      "Sugar transforms into an insoluble gas",
+      "Solubility increases as temperature rises"
+    ],
+    "answer": 3,
+    "explanation": "Heating water increases the solubility of most solid solutes like sugar.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L007Q4",
+    "question": "What is a solution called if it can still dissolve more solute at its current temperature?",
+    "options": [
+      "An unsaturated solution",
+      "A saturated solution",
+      "A supersaturated liquid",
+      "A solid mixture"
+    ],
+    "answer": 0,
+    "explanation": "An unsaturated solution contains less than the maximum solute capacity at that temperature.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L007Q5",
+    "question": "How does stirring affect the speed at which sugar crystals dissolve in water?",
+    "options": [
+      "Stirring stops all dissolving action",
+      "Stirring causes sugar to dissolve faster",
+      "Stirring permanently reduces solubility",
+      "Stirring converts the sugar into gas"
+    ],
+    "answer": 1,
+    "explanation": "Stirring brings fresh solvent molecules into contact with the solute surfaces, speeding up dissolution.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L007Q6",
+    "question": "What term describes a substance that cannot dissolve in water, such as sand?",
+    "options": [
+      "Soluble",
+      "Dilute",
+      "Insoluble",
+      "Aqueous"
+    ],
+    "answer": 2,
+    "explanation": "A substance that does not dissolve in a given solvent is described as insoluble.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L007Q7",
+    "question": "What does the term 'aqueous solution' mean in chemistry?",
+    "options": [
+      "A solid melted by very high heat",
+      "A mixture containing oily liquids",
+      "A gas dissolved in another dry gas",
+      "A substance dissolved in water"
+    ],
+    "answer": 3,
+    "explanation": "An aqueous solution is a solution in which water acts as the solvent.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L007Q8",
+    "question": "What happens if a hot, saturated solution of copper sulfate is left to cool down slowly?",
+    "options": [
+      "Solid crystals form in the dish",
+      "The entire solution turns into gas",
+      "All the water freezes into ice",
+      "Copper sulfate decomposes into copper"
+    ],
+    "answer": 0,
+    "explanation": "Because solubility decreases as temperature drops, excess solute crystallizes out of solution.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L007Q9",
+    "question": "Which of the following describes a dilute solution?",
+    "options": [
+      "A small amount of solute in a solvent",
+      "The maximum amount of solute dissolved",
+      "A solution that cannot take in water",
+      "A solid compound that never dissolves"
+    ],
+    "answer": 0,
+    "explanation": "A dilute solution contains a relatively small quantity of solute dissolved in the solvent.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L007Q10",
+    "question": "What happens to the solubility of gases in water as the water temperature increases?",
+    "options": [
+      "Gas solubility increases rapidly",
+      "Gas solubility decreases in water",
+      "Gas solubility stays fully fixed",
+      "Gases turn into insoluble solids"
+    ],
+    "answer": 1,
+    "explanation": "Higher temperatures give dissolved gas molecules enough kinetic energy to escape from the liquid.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  }
+]

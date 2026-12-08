@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L003Q1",
+    "question": "What is the best definition of a chemical element?",
+    "options": [
+      "A blend of two or more compounds",
+      "A substance made of one type of atom",
+      "A solution containing dissolved salt",
+      "A compound that decomposes on heating"
+    ],
+    "answer": 1,
+    "explanation": "An element is a pure substance consisting of only one kind of atom.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L003Q2",
+    "question": "Which of the following is classified as a pure chemical compound?",
+    "options": [
+      "Clean atmospheric air",
+      "Natural ocean seawater",
+      "Pure distilled water",
+      "Solid yellow brass"
+    ],
+    "answer": 2,
+    "explanation": "Pure distilled water is a compound made of hydrogen and oxygen bonded in fixed ratios.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L003Q3",
+    "question": "Why is clean atmospheric air classified as a mixture?",
+    "options": [
+      "Air consists of only one single type of atom",
+      "The gases in air are joined by ionic bonds",
+      "Air cannot be compressed inside a steel tank",
+      "The gases in air are mixed without chemical bonds"
+    ],
+    "answer": 3,
+    "explanation": "Air is a mixture because gases like nitrogen and oxygen blend physically without bonding.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L003Q4",
+    "question": "Which of the following substances is an element?",
+    "options": [
+      "Pure gold metal",
+      "Table salt crystals",
+      "Table sugar grains",
+      "Carbon dioxide gas"
+    ],
+    "answer": 0,
+    "explanation": "Gold is a pure element made entirely of gold atoms.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L003Q5",
+    "question": "How can the parts of a physical mixture be separated?",
+    "options": [
+      "By breaking chemical bonds",
+      "By using physical separation methods",
+      "By splitting atomic nuclei in half",
+      "By passing an electric current"
+    ],
+    "answer": 1,
+    "explanation": "Mixtures can be separated by physical techniques like filtration because components are not chemically bonded.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L003Q6",
+    "question": "What does the formula CO2 show about carbon dioxide gas?",
+    "options": [
+      "It is a mixture of two separate carbon gases",
+      "It is an element with two bonded oxygen atoms",
+      "It is a compound of carbon and oxygen",
+      "It is a solution of carbon dissolved in water"
+    ],
+    "answer": 2,
+    "explanation": "Carbon dioxide is a compound containing carbon and oxygen chemically bonded in a 1:2 ratio.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L003Q7",
+    "question": "Which of these is a heterogeneous mixture with visibly separate parts?",
+    "options": [
+      "Filtered clear apple juice",
+      "Dissolved salty tap water",
+      "Clean compressed air",
+      "Sand mixed with liquid water"
+    ],
+    "answer": 3,
+    "explanation": "Sand and water form a heterogeneous mixture because insoluble sand particles remain visibly separate.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L003Q8",
+    "question": "What is true about the elements in a pure compound?",
+    "options": [
+      "They combine in a fixed, definite ratio",
+      "They combine in random, changing ratios",
+      "They can be separated with filter paper",
+      "They retain their individual properties"
+    ],
+    "answer": 0,
+    "explanation": "Compounds always contain elements chemically combined in fixed, definite proportions.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L003Q9",
+    "question": "Which material is an alloy, meaning a solid mixture of metals?",
+    "options": [
+      "Pure copper wire",
+      "Solid brass metal",
+      "Table salt crystal",
+      "Distilled water ice"
+    ],
+    "answer": 1,
+    "explanation": "Brass is an alloy made by melting copper and zinc metals together without chemical bonding.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  },
+  {
+    "id": "L003Q10",
+    "question": "How does table sugar differ from a bowl of sand and sugar grains?",
+    "options": [
+      "Sugar in a bowl cannot dissolve in water",
+      "Sugar molecules turn into carbon in a bowl",
+      "Sugar is a compound; the bowl is a mixture",
+      "The bowl is an element; sugar is an alloy"
+    ],
+    "answer": 2,
+    "explanation": "Sugar is a pure chemical compound, whereas sand and sugar mixed in a bowl form a physical mixture.",
+    "difficulty": "Easy",
+    "points": 100,
+    "topic": "Chemistry Fundamentals"
+  }
+]

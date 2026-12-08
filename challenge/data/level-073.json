@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L073Q1",
+    "question": "Which flame colour confirms the presence of lithium ions (Li+) in a flame test?",
+    "options": [
+      "Carmine / crimson red flame",
+      "Apple-green emission flame",
+      "Golden yellow emission flame",
+      "Lilac / pale violet flame"
+    ],
+    "answer": 0,
+    "explanation": "Excited lithium ions emit photons corresponding to strong wavelengths in the red region, producing a characteristic crimson flame.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L073Q2",
+    "question": "What characteristic flame emission colour is observed for sodium ions (Na+)?",
+    "options": [
+      "Deep sky-blue flame",
+      "Intense persistent yellow-orange",
+      "Faint pale pink flame",
+      "Brick-red coloured flame"
+    ],
+    "answer": 1,
+    "explanation": "Sodium gives an intense, persistent yellow-orange flame due to emission at the atomic 589 nm D-line doublet.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L073Q3",
+    "question": "Why is blue cobalt glass used when testing for potassium ions (K+) in the presence of sodium?",
+    "options": [
+      "Cobalt glass intensifies all emitted ultraviolet light bands",
+      "Cobalt glass catalyzes electron transitions in potassium atoms",
+      "Cobalt glass absorbs yellow sodium light, transmitting lilac",
+      "Cobalt glass converts visible light into infrared emission bands"
+    ],
+    "answer": 2,
+    "explanation": "Cobalt glass filters out the intense yellow light emitted by trace sodium contaminants, allowing the lilac potassium emission to be observed.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L073Q4",
+    "question": "Which metal ion produces a characteristic apple-green flame colour?",
+    "options": [
+      "Calcium ion (Ca2+)",
+      "Strontium ion (Sr2+)",
+      "Potassium ion (K+)",
+      "Barium ion (Ba2+)"
+    ],
+    "answer": 3,
+    "explanation": "Barium ions (Ba2+) impart a distinct pale apple-green colour to a non-luminous Bunsen flame.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L073Q5",
+    "question": "What flame test colour identifies calcium ions (Ca2+)?",
+    "options": [
+      "Brick-red (orange-red) flame",
+      "Bright emerald-green emission",
+      "Pure canary-yellow flame",
+      "Pale azure-blue flame"
+    ],
+    "answer": 0,
+    "explanation": "Calcium ions emit characteristic wavelengths producing an orange-red or brick-red flame.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L073Q6",
+    "question": "Which metal ion produces a brilliant blue-green colour in a Bunsen flame?",
+    "options": [
+      "Iron(II) cation species",
+      "Copper(II) ion (Cu2+)",
+      "Zinc(II) ion (Zn2+)",
+      "Magnesium ion (Mg2+)"
+    ],
+    "answer": 1,
+    "explanation": "Copper(II) halides or salts produce a characteristic vivid blue-green flame emission.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L073Q7",
+    "question": "Why is concentrated hydrochloric acid used to clean the nichrome wire before a flame test?",
+    "options": [
+      "It removes all metal oxides by precipitating them as sulfides",
+      "It plates a layer of inert chlorine gas onto the wire surface",
+      "It converts contaminants to volatile metal chlorides that vaporize",
+      "It acts as a chemical catalyst for atomic electron excitation"
+    ],
+    "answer": 2,
+    "explanation": "Concentrated HCl forms volatile metal chlorides that vaporize cleanly from the wire when heated in the Bunsen flame.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L073Q8",
+    "question": "What physical mechanism generates the light colours observed during a flame test?",
+    "options": [
+      "Nuclear fusion of light alkali metal nuclei",
+      "Scattering of white flame light by smoke particles",
+      "Thermal vaporization of wire alloy into glowing metal atoms",
+      "Electrons relax from excited states, emitting photons"
+    ],
+    "answer": 3,
+    "explanation": "Thermal energy excites electrons to higher atomic energy levels; upon relaxing back to lower states, they emit photons of specific discrete wavelengths.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L073Q9",
+    "question": "Which pair of metals produces very similar red flame colours requiring careful distinction?",
+    "options": [
+      "Lithium (crimson) and strontium (scarlet)",
+      "Barium (green) and potassium (lilac)",
+      "Sodium (golden yellow) and calcium (brick-red)",
+      "Copper (blue-green) and iron (gold)"
+    ],
+    "answer": 0,
+    "explanation": "Both lithium (carmine/crimson) and strontium (scarlet/crimson) give deep red flames; spectroscopy or chemical tests distinguish them.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  },
+  {
+    "id": "L073Q10",
+    "question": "Why does magnesium metal fail to produce a distinct flame test color like sodium or copper?",
+    "options": [
+      "Magnesium cannot be vaporized by a Bunsen burner flame",
+      "Magnesium forms covalent bonds preventing electron excitation",
+      "Emitted wavelengths lie predominantly in the ultraviolet range",
+      "Magnesium absorbs all incoming visible light like a black body"
+    ],
+    "answer": 2,
+    "explanation": "Electron transitions in magnesium emit energy predominantly in the ultraviolet range, invisible to the human eye, showing no characteristic flame colour.",
+    "difficulty": "Hard",
+    "points": 275,
+    "topic": "Lab & Qualitative Analysis"
+  }
+]
