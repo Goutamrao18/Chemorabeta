@@ -1,10 +1,17 @@
 package com.example.ui.components
 
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
@@ -21,6 +28,7 @@ import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.Insights
 import androidx.compose.material.icons.outlined.MenuBook
 import androidx.compose.material.icons.outlined.Quiz
+import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.Insights
 import androidx.compose.material.icons.rounded.LocalFireDepartment
@@ -29,6 +37,7 @@ import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -39,9 +48,12 @@ import androidx.compose.material3.NavigationRailItemDefaults
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
@@ -60,12 +72,8 @@ import coil.compose.SubcomposeAsyncImage
 import coil.request.ImageRequest
 import com.example.R
 import com.example.ui.navigation.ChemoraRoutes
-import com.example.ui.theme.AccentCyan
-import com.example.ui.theme.AccentCyanTint
-import com.example.ui.theme.BgDeep
-import com.example.ui.theme.CardElevated
-import com.example.ui.theme.CardSurface
 import com.example.ui.theme.LineSubtle
+import com.example.ui.theme.LocalAppSettings
 import com.example.ui.theme.TextMuted
 import com.example.ui.theme.TextPrimary
 import com.example.ui.theme.WarnAmber
@@ -113,30 +121,61 @@ val chemoraDestinations = listOf(
 @Composable
 fun ChemoraTopBar(
     streakDays: Int,
+    onOpenSettings: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val settings = LocalAppSettings.current
+    val accent = MaterialTheme.colorScheme.primary
+    val bg = MaterialTheme.colorScheme.background
+
+    // Animate strictly in draw phase (zero TopBar recompositions!)
+    val animateGlow = settings.ambientEffectsEnabled && !settings.reduceMotion
+    val glowAlphaState = if (animateGlow) {
+        rememberInfiniteTransition(label = "brand_glow").animateFloat(
+            initialValue = 0.22f,
+            targetValue = 0.52f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(durationMillis = 2600, easing = FastOutSlowInEasing),
+                repeatMode = RepeatMode.Reverse
+            ),
+            label = "brand_glow_alpha"
+        )
+    } else null
+
     Surface(
-        color = BgDeep.copy(alpha = 0.94f),
+        color = bg.copy(alpha = 0.96f),
         modifier = modifier.fillMaxWidth()
     ) {
-        androidx.compose.foundation.layout.Column {
+        Column {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
                     .windowInsetsPadding(WindowInsets.statusBars)
-                    .padding(horizontal = 16.dp, vertical = 10.dp),
+                    .padding(start = 16.dp, end = 6.dp, top = 6.dp, bottom = 6.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Image(
-                        painter = painterResource(id = R.drawable.ic_chemora_mark),
-                        contentDescription = null,
-                        modifier = Modifier.size(30.dp)
-                    )
-                    Spacer(modifier = Modifier.width(10.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Box(
+                        contentAlignment = Alignment.Center,
+                        modifier = Modifier
+                            .size(36.dp)
+                            .drawBehind {
+                                val alpha = glowAlphaState?.value ?: 0.22f
+                                drawCircle(
+                                    brush = Brush.radialGradient(
+                                        colors = listOf(accent.copy(alpha = alpha), Color.Transparent)
+                                    )
+                                )
+                            }
+                    ) {
+                        Image(
+                            painter = painterResource(id = R.drawable.ic_chemora_mark),
+                            contentDescription = null,
+                            modifier = Modifier.size(28.dp)
+                        )
+                    }
+                    Spacer(modifier = Modifier.width(8.dp))
                     Text(
                         text = stringResource(R.string.brand_wordmark),
                         style = MaterialTheme.typography.titleMedium.copy(
@@ -147,30 +186,47 @@ fun ChemoraTopBar(
                     )
                 }
 
-                val streakCd = stringResource(R.string.streak_content_desc, streakDays)
-                Surface(
-                    shape = RoundedCornerShape(999.dp),
-                    color = WarnAmber.copy(alpha = 0.1f),
-                    border = BorderStroke(1.dp, WarnBorder),
-                    modifier = Modifier
-                        .semantics { contentDescription = streakCd }
-                        .testTag("streak_chip")
-                ) {
-                    Row(
-                        modifier = Modifier.padding(horizontal = 11.dp, vertical = 5.dp),
-                        verticalAlignment = Alignment.CenterVertically
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    if (settings.showStreakBadge) {
+                        val streakCd = stringResource(R.string.streak_content_desc, streakDays)
+                        Surface(
+                            shape = RoundedCornerShape(999.dp),
+                            color = WarnAmber.copy(alpha = 0.1f),
+                            border = BorderStroke(1.dp, WarnBorder),
+                            modifier = Modifier
+                                .semantics { contentDescription = streakCd }
+                                .testTag("streak_chip")
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.LocalFireDepartment,
+                                    contentDescription = null,
+                                    tint = WarnAmber,
+                                    modifier = Modifier.size(16.dp)
+                                )
+                                Spacer(modifier = Modifier.width(4.dp))
+                                Text(
+                                    text = stringResource(R.string.streak_days_format, streakDays),
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = WarnAmber
+                                )
+                            }
+                        }
+                        Spacer(modifier = Modifier.width(2.dp))
+                    }
+
+                    IconButton(
+                        onClick = onOpenSettings,
+                        modifier = Modifier.testTag("settings_button")
                     ) {
                         Icon(
-                            imageVector = Icons.Rounded.LocalFireDepartment,
-                            contentDescription = null,
-                            tint = WarnAmber,
-                            modifier = Modifier.size(16.dp)
-                        )
-                        Spacer(modifier = Modifier.width(4.dp))
-                        Text(
-                            text = stringResource(R.string.streak_days_format, streakDays),
-                            style = MaterialTheme.typography.labelMedium,
-                            color = WarnAmber
+                            imageVector = Icons.Outlined.Settings,
+                            contentDescription = stringResource(R.string.cd_settings),
+                            tint = TextPrimary,
+                            modifier = Modifier.size(22.dp)
                         )
                     }
                 }
@@ -185,10 +241,12 @@ fun ChemoraBottomBar(
     currentRoute: String,
     onNavigate: (String) -> Unit
 ) {
-    androidx.compose.foundation.layout.Column {
+    val accent = MaterialTheme.colorScheme.primary
+    val bg = MaterialTheme.colorScheme.background
+    Column {
         HorizontalDivider(thickness = 1.dp, color = LineSubtle)
         NavigationBar(
-            containerColor = BgDeep,
+            containerColor = bg,
             contentColor = TextPrimary,
             tonalElevation = 0.dp
         ) {
@@ -213,9 +271,9 @@ fun ChemoraBottomBar(
                         )
                     },
                     colors = NavigationBarItemDefaults.colors(
-                        selectedIconColor = AccentCyan,
-                        selectedTextColor = AccentCyan,
-                        indicatorColor = AccentCyanTint,
+                        selectedIconColor = accent,
+                        selectedTextColor = accent,
+                        indicatorColor = accent.copy(alpha = 0.14f),
                         unselectedIconColor = TextMuted,
                         unselectedTextColor = TextMuted
                     )
@@ -230,8 +288,10 @@ fun ChemoraNavRail(
     currentRoute: String,
     onNavigate: (String) -> Unit
 ) {
+    val accent = MaterialTheme.colorScheme.primary
+    val bg = MaterialTheme.colorScheme.background
     NavigationRail(
-        containerColor = BgDeep,
+        containerColor = bg,
         contentColor = TextPrimary,
         modifier = Modifier
             .windowInsetsPadding(WindowInsets.statusBars)
@@ -258,9 +318,9 @@ fun ChemoraNavRail(
                     )
                 },
                 colors = NavigationRailItemDefaults.colors(
-                    selectedIconColor = AccentCyan,
-                    selectedTextColor = AccentCyan,
-                    indicatorColor = AccentCyanTint,
+                    selectedIconColor = accent,
+                    selectedTextColor = accent,
+                    indicatorColor = accent.copy(alpha = 0.14f),
                     unselectedIconColor = TextMuted,
                     unselectedTextColor = TextMuted
                 )
@@ -273,8 +333,8 @@ fun ChemoraNavRail(
 fun TagBadge(
     text: String,
     modifier: Modifier = Modifier,
-    color: Color = AccentCyan,
-    background: Color = AccentCyanTint
+    color: Color = MaterialTheme.colorScheme.primary,
+    background: Color = MaterialTheme.colorScheme.primaryContainer
 ) {
     Box(
         modifier = modifier
@@ -302,7 +362,7 @@ fun FormulaPill(
 ) {
     Surface(
         shape = RoundedCornerShape(8.dp),
-        color = CardElevated,
+        color = MaterialTheme.colorScheme.surfaceVariant,
         border = BorderStroke(1.dp, LineSubtle),
         modifier = modifier
     ) {
@@ -326,13 +386,14 @@ fun ApparatusThumb(
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
+    val surfaceColor = MaterialTheme.colorScheme.surfaceVariant
     if (imageAssetPath.isBlank()) {
         Box(
             modifier = modifier
                 .fillMaxWidth()
                 .height(height)
                 .clip(RoundedCornerShape(10.dp))
-                .background(CardElevated),
+                .background(surfaceColor),
             contentAlignment = Alignment.Center
         ) {
             Icon(
@@ -343,6 +404,14 @@ fun ApparatusThumb(
             )
         }
     } else {
+        val request = remember(imageAssetPath) {
+            ImageRequest.Builder(context)
+                .data("file:///android_asset/$imageAssetPath")
+                .memoryCacheKey(imageAssetPath)
+                .size(256)
+                .crossfade(false)
+                .build()
+        }
         Box(
             modifier = modifier
                 .fillMaxWidth()
@@ -353,10 +422,7 @@ fun ApparatusThumb(
             contentAlignment = Alignment.Center
         ) {
             SubcomposeAsyncImage(
-                model = ImageRequest.Builder(context)
-                    .data("file:///android_asset/$imageAssetPath")
-                    .crossfade(true)
-                    .build(),
+                model = request,
                 contentDescription = contentDescription,
                 contentScale = ContentScale.Fit,
                 modifier = Modifier
@@ -367,7 +433,7 @@ fun ApparatusThumb(
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(height - 12.dp)
-                            .background(CardSurface),
+                            .background(surfaceColor),
                         contentAlignment = Alignment.Center
                     ) {
                         Icon(

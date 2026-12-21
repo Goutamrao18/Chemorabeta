@@ -69,13 +69,8 @@ import com.example.ui.KnowTab
 import com.example.ui.components.ApparatusThumb
 import com.example.ui.components.FormulaPill
 import com.example.ui.components.TagBadge
-import com.example.ui.theme.AccentCyan
-import com.example.ui.theme.AccentCyanBorder
-import com.example.ui.theme.AccentCyanTint
-import com.example.ui.theme.BgDeep
-import com.example.ui.theme.CardElevated
-import com.example.ui.theme.CardSurface
 import com.example.ui.theme.LineSubtle
+import com.example.ui.theme.LocalChemoraPalette
 import com.example.ui.theme.TextMuted
 import com.example.ui.theme.TextPrimary
 
@@ -96,7 +91,7 @@ fun KnowScreen(
     Column(
         modifier = modifier
             .fillMaxSize()
-            .background(BgDeep)
+            .background(MaterialTheme.colorScheme.background)
             .padding(horizontal = 16.dp)
     ) {
         Spacer(modifier = Modifier.height(14.dp))
@@ -274,7 +269,7 @@ private fun CatalogContent(
                     Surface(
                         onClick = { onItemClick(item) },
                         shape = RoundedCornerShape(14.dp),
-                        color = CardSurface,
+                        color = MaterialTheme.colorScheme.surface,
                         border = BorderStroke(1.dp, LineSubtle),
                         modifier = Modifier
                             .fillMaxWidth()
@@ -382,10 +377,11 @@ private fun GlossaryContent(
             ) {
                 items(filtered, key = { it.id }) { term ->
                     val expanded = term.id in expandedIds
+                    val palette = LocalChemoraPalette.current
                     Surface(
                         shape = RoundedCornerShape(12.dp),
-                        color = CardSurface,
-                        border = BorderStroke(1.dp, if (expanded) AccentCyanBorder else LineSubtle),
+                        color = MaterialTheme.colorScheme.surface,
+                        border = BorderStroke(1.dp, if (expanded) palette.border else LineSubtle),
                         modifier = Modifier
                             .fillMaxWidth()
                             .testTag("glossary_term_${term.id}")
@@ -474,19 +470,31 @@ private fun KnowledgeDetailDialog(
     item: KnowledgeItem,
     onDismiss: () -> Unit
 ) {
+    val colorScheme = MaterialTheme.colorScheme
+    val palette = LocalChemoraPalette.current
     Dialog(
         onDismissRequest = onDismiss,
         properties = DialogProperties(usePlatformDefaultWidth = false)
     ) {
         Surface(
-            shape = RoundedCornerShape(18.dp),
-            color = CardSurface,
-            border = BorderStroke(1.dp, LineSubtle),
+            shape = RoundedCornerShape(20.dp),
+            color = colorScheme.surface,
+            border = BorderStroke(1.dp, palette.border.copy(alpha = 0.55f)),
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 20.dp, vertical = 24.dp)
         ) {
             Box {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(4.dp)
+                        .background(
+                            androidx.compose.ui.graphics.Brush.horizontalGradient(
+                                colors = listOf(colorScheme.primary, com.example.ui.theme.AccentSky, Color(0xFFA78BFA))
+                            )
+                        )
+                )
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -545,7 +553,7 @@ private fun KnowledgeDetailDialog(
 
                 Surface(
                     shape = CircleShape,
-                    color = CardElevated,
+                    color = colorScheme.surfaceVariant,
                     border = BorderStroke(1.dp, LineSubtle),
                     modifier = Modifier
                         .align(Alignment.TopEnd)
@@ -575,11 +583,13 @@ private fun PillTabButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val palette = LocalChemoraPalette.current
+    val accent = MaterialTheme.colorScheme.primary
     Surface(
         onClick = onClick,
         shape = RoundedCornerShape(999.dp),
-        color = if (selected) AccentCyanTint else Color.Transparent,
-        border = BorderStroke(1.dp, if (selected) AccentCyanBorder else LineSubtle),
+        color = if (selected) palette.tint else Color.Transparent,
+        border = BorderStroke(1.dp, if (selected) palette.border else LineSubtle),
         modifier = modifier.heightIn(min = 48.dp)
     ) {
         Box(
@@ -589,7 +599,7 @@ private fun PillTabButton(
             Text(
                 text = label,
                 style = MaterialTheme.typography.labelLarge,
-                color = if (selected) AccentCyan else TextMuted
+                color = if (selected) accent else TextMuted
             )
         }
     }
@@ -602,11 +612,13 @@ private fun FilterChipPill(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val palette = LocalChemoraPalette.current
+    val accent = MaterialTheme.colorScheme.primary
     Surface(
         onClick = onClick,
         shape = RoundedCornerShape(999.dp),
-        color = if (selected) AccentCyanTint else Color.Transparent,
-        border = BorderStroke(1.dp, if (selected) AccentCyanBorder else LineSubtle),
+        color = if (selected) palette.tint else Color.Transparent,
+        border = BorderStroke(1.dp, if (selected) palette.border else LineSubtle),
         modifier = modifier.heightIn(min = 48.dp)
     ) {
         Box(
@@ -616,7 +628,7 @@ private fun FilterChipPill(
             Text(
                 text = label,
                 style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Medium),
-                color = if (selected) AccentCyan else TextMuted
+                color = if (selected) accent else TextMuted
             )
         }
     }
@@ -629,6 +641,7 @@ private fun SearchInput(
     placeholder: String,
     testTag: String
 ) {
+    val colorScheme = MaterialTheme.colorScheme
     OutlinedTextField(
         value = value,
         onValueChange = onValueChange,
@@ -657,13 +670,13 @@ private fun SearchInput(
         singleLine = true,
         shape = RoundedCornerShape(12.dp),
         colors = OutlinedTextFieldDefaults.colors(
-            focusedBorderColor = AccentCyan,
+            focusedBorderColor = colorScheme.primary,
             unfocusedBorderColor = LineSubtle,
-            focusedContainerColor = CardSurface,
-            unfocusedContainerColor = CardSurface,
+            focusedContainerColor = colorScheme.surface,
+            unfocusedContainerColor = colorScheme.surface,
             focusedTextColor = TextPrimary,
             unfocusedTextColor = TextPrimary,
-            cursorColor = AccentCyan
+            cursorColor = colorScheme.primary
         ),
         modifier = Modifier
             .fillMaxWidth()

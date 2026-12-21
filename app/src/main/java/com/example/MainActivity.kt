@@ -7,6 +7,8 @@ import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.ui.ChemoraApp
 import com.example.ui.ChemoraViewModel
 import com.example.ui.theme.ChemoraTheme
@@ -22,7 +24,8 @@ class MainActivity : ComponentActivity() {
         )
         super.onCreate(savedInstanceState)
         setContent {
-            ChemoraTheme {
+            val settings by viewModel.settings.collectAsStateWithLifecycle()
+            ChemoraTheme(settings = settings) {
                 ChemoraApp(viewModel = viewModel)
             }
         }

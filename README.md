@@ -20,5 +20,5 @@ Native Android rewrite of **Chemora Beta**, a virtual chemistry lab study compan
 - Gradle Kotlin DSL (`compileSdk 36`, `minSdk 24`, JDK 21)
 
 ## Notes
-- The looping hero background video (`hero.mp4` / `hero.webm`) from the web version was replaced with the bundled hero poster (`img_hero_poster.jpg`) to keep the APK lightweight and reliable offline.
+- The original looping hero background video (`res/raw/hero.mp4`) plays muted on a continuous loop behind the Home hero card, with `img_hero_poster.jpg` as an instant first-frame fallback.
 - Service worker / web install prompt logic from the web app is not needed on native Android.

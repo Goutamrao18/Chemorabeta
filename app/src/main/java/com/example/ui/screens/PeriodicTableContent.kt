@@ -2,6 +2,7 @@ package com.example.ui.screens
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -45,8 +46,6 @@ import androidx.compose.ui.window.DialogProperties
 import com.example.R
 import com.example.data.model.PeriodicElement
 import com.example.ui.components.TagBadge
-import com.example.ui.theme.CardElevated
-import com.example.ui.theme.CardSurface
 import com.example.ui.theme.JetBrainsMonoFamily
 import com.example.ui.theme.LineSubtle
 import com.example.ui.theme.TextMuted
@@ -184,12 +183,12 @@ private fun ElementCell(
     modifier: Modifier = Modifier
 ) {
     val palette = elementCategoryColors(element.category)
-    Surface(
-        shape = RoundedCornerShape(7.dp),
-        color = palette.background,
-        border = BorderStroke(1.dp, palette.border),
+    val shape = RoundedCornerShape(7.dp)
+    Box(
         modifier = modifier
-            .clip(RoundedCornerShape(7.dp))
+            .clip(shape)
+            .background(palette.background)
+            .border(1.dp, palette.border, shape)
             .clickable(onClick = onClick)
             .testTag("element_cell_${element.symbol.lowercase()}")
     ) {
@@ -233,21 +232,21 @@ private fun PlaceholderCell(
     text: String,
     modifier: Modifier = Modifier
 ) {
-    Surface(
-        shape = RoundedCornerShape(7.dp),
-        color = CardSurface,
-        border = BorderStroke(1.dp, LineSubtle),
+    val shape = RoundedCornerShape(7.dp)
+    Box(
+        contentAlignment = Alignment.Center,
         modifier = modifier
+            .clip(shape)
+            .background(MaterialTheme.colorScheme.surface)
+            .border(1.dp, LineSubtle, shape)
     ) {
-        Box(contentAlignment = Alignment.Center) {
-            Text(
-                text = text,
-                fontFamily = JetBrainsMonoFamily,
-                fontSize = 9.sp,
-                color = TextMuted,
-                textAlign = TextAlign.Center
-            )
-        }
+        Text(
+            text = text,
+            fontFamily = JetBrainsMonoFamily,
+            fontSize = 9.sp,
+            color = TextMuted,
+            textAlign = TextAlign.Center
+        )
     }
 }
 
@@ -280,19 +279,30 @@ fun ElementDetailDialog(
         stringResource(R.string.fact_discovered) to (element.discoveredYear ?: unknown)
     )
 
+    val colorScheme = MaterialTheme.colorScheme
     Dialog(
         onDismissRequest = onDismiss,
         properties = DialogProperties(usePlatformDefaultWidth = false)
     ) {
         Surface(
-            shape = RoundedCornerShape(18.dp),
-            color = CardSurface,
+            shape = RoundedCornerShape(20.dp),
+            color = colorScheme.surface,
             border = BorderStroke(1.dp, palette.border),
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 20.dp, vertical = 24.dp)
         ) {
             Box {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(4.dp)
+                        .background(
+                            androidx.compose.ui.graphics.Brush.horizontalGradient(
+                                colors = listOf(palette.dot, palette.dot.copy(alpha = 0.25f))
+                            )
+                        )
+                )
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -318,6 +328,38 @@ fun ElementDetailDialog(
                         style = MaterialTheme.typography.headlineMedium,
                         color = TextPrimary
                     )
+
+                    if (element.shells.isNotEmpty()) {
+                        Surface(
+                            shape = RoundedCornerShape(14.dp),
+                            color = colorScheme.surfaceVariant.copy(alpha = 0.72f),
+                            border = BorderStroke(1.dp, LineSubtle),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Column(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(vertical = 12.dp),
+                                horizontalAlignment = Alignment.CenterHorizontally
+                            ) {
+                                com.example.ui.components.ElectronShellOrbital(
+                                    symbol = element.symbol,
+                                    shells = element.shells,
+                                    accentColor = palette.dot
+                                )
+                                Spacer(modifier = Modifier.height(6.dp))
+                                Text(
+                                    text = stringResource(
+                                        R.string.shells_label,
+                                        element.shells.joinToString(" · ")
+                                    ),
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = TextMuted
+                                )
+                            }
+                        }
+                    }
+
                     Text(
                         text = element.summary,
                         style = MaterialTheme.typography.bodyMedium,
@@ -326,7 +368,7 @@ fun ElementDetailDialog(
 
                     Surface(
                         shape = RoundedCornerShape(12.dp),
-                        color = CardElevated,
+                        color = colorScheme.surfaceVariant,
                         border = BorderStroke(1.dp, LineSubtle),
                         modifier = Modifier.fillMaxWidth()
                     ) {
@@ -361,7 +403,7 @@ fun ElementDetailDialog(
 
                 Surface(
                     shape = CircleShape,
-                    color = CardElevated,
+                    color = colorScheme.surfaceVariant,
                     border = BorderStroke(1.dp, LineSubtle),
                     modifier = Modifier
                         .align(Alignment.TopEnd)

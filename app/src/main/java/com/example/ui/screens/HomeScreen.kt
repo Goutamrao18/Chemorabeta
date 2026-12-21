@@ -1,14 +1,21 @@
 package com.example.ui.screens
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -24,9 +31,10 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.ExpandLess
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.Insights
 import androidx.compose.material.icons.rounded.MenuBook
@@ -47,35 +55,43 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.R
-import com.example.ui.theme.AccentCyan
-import com.example.ui.theme.AccentOnCyan
-import com.example.ui.theme.BgDeep
-import com.example.ui.theme.CardElevated
-import com.example.ui.theme.CardSurface
-import com.example.ui.theme.HeroBackdrop
+import com.example.ui.components.HeroLoopingVideo
+import com.example.ui.components.LabAmbientParticles
+import com.example.ui.components.StaggeredEntrance
+import com.example.ui.components.bouncyPress
+import com.example.ui.theme.AccentSky
+import com.example.ui.theme.GoodEmerald
+import com.example.ui.theme.JetBrainsMonoFamily
 import com.example.ui.theme.LineSubtle
+import com.example.ui.theme.LocalAppSettings
+import com.example.ui.theme.LocalChemoraPalette
 import com.example.ui.theme.TextMuted
 import com.example.ui.theme.TextPrimary
 import com.example.ui.theme.TextSecondary
+import com.example.ui.theme.WarnAmber
 
 @Composable
 fun HomeScreen(
     knowledgeCount: Int,
+    elementCount: Int,
     levelCount: Int,
+    questionCount: Int,
     onStartChallenge: () -> Unit,
     onExploreLibrary: () -> Unit,
+    onOpenProgress: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val faqs = listOf(
@@ -84,20 +100,35 @@ fun HomeScreen(
         R.string.faq_q3 to R.string.faq_a3
     )
 
+    val colorScheme = MaterialTheme.colorScheme
     LazyColumn(
         modifier = modifier
             .fillMaxSize()
-            .background(BgDeep),
+            .background(colorScheme.background),
         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 18.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         item {
-            HeroBanner(
-                onStartChallenge = onStartChallenge,
-                onExploreLibrary = onExploreLibrary,
-                modifier = Modifier.widthIn(max = 900.dp)
-            )
+            StaggeredEntrance(index = 0) {
+                HeroBanner(
+                    onStartChallenge = onStartChallenge,
+                    onExploreLibrary = onExploreLibrary,
+                    modifier = Modifier.widthIn(max = 900.dp)
+                )
+            }
+        }
+
+        item {
+            StaggeredEntrance(index = 1) {
+                LabMetricsStrip(
+                    knowledgeCount = knowledgeCount,
+                    elementCount = elementCount,
+                    levelCount = levelCount,
+                    questionCount = questionCount,
+                    modifier = Modifier.widthIn(max = 900.dp)
+                )
+            }
         }
 
         item {
@@ -105,48 +136,64 @@ fun HomeScreen(
                 modifier = Modifier
                     .fillMaxWidth()
                     .widthIn(max = 900.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
+                verticalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                FeatureCard(
-                    icon = Icons.Rounded.MenuBook,
-                    title = stringResource(R.string.feature_know_title),
-                    description = stringResource(R.string.feature_know_desc, knowledgeCount)
-                )
-                FeatureCard(
-                    icon = Icons.Rounded.Quiz,
-                    title = stringResource(R.string.feature_challenge_title),
-                    description = stringResource(R.string.feature_challenge_desc, levelCount)
-                )
-                FeatureCard(
-                    icon = Icons.Rounded.Insights,
-                    title = stringResource(R.string.feature_progress_title),
-                    description = stringResource(R.string.feature_progress_desc)
-                )
+                StaggeredEntrance(index = 2) {
+                    FeatureCard(
+                        icon = Icons.Rounded.MenuBook,
+                        accent = colorScheme.primary,
+                        title = stringResource(R.string.feature_know_title),
+                        description = stringResource(R.string.feature_know_desc, knowledgeCount),
+                        onClick = onExploreLibrary
+                    )
+                }
+                StaggeredEntrance(index = 3) {
+                    FeatureCard(
+                        icon = Icons.Rounded.Quiz,
+                        accent = GoodEmerald,
+                        title = stringResource(R.string.feature_challenge_title),
+                        description = stringResource(R.string.feature_challenge_desc, levelCount),
+                        onClick = onStartChallenge
+                    )
+                }
+                StaggeredEntrance(index = 4) {
+                    FeatureCard(
+                        icon = Icons.Rounded.Insights,
+                        accent = WarnAmber,
+                        title = stringResource(R.string.feature_progress_title),
+                        description = stringResource(R.string.feature_progress_desc),
+                        onClick = onOpenProgress
+                    )
+                }
             }
         }
 
         item {
-            Text(
-                text = stringResource(R.string.faq_heading),
-                style = MaterialTheme.typography.headlineMedium,
-                color = TextPrimary,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .widthIn(max = 900.dp)
-                    .padding(top = 12.dp, bottom = 2.dp)
-            )
+            StaggeredEntrance(index = 5) {
+                Text(
+                    text = stringResource(R.string.faq_heading),
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = TextPrimary,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .widthIn(max = 900.dp)
+                        .padding(top = 10.dp, bottom = 2.dp)
+                )
+            }
         }
 
         faqs.forEachIndexed { index, (questionRes, answerRes) ->
             item(key = "faq_$index") {
-                FaqItem(
-                    question = stringResource(questionRes),
-                    answer = stringResource(answerRes),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .widthIn(max = 900.dp)
-                        .testTag("faq_item_$index")
-                )
+                StaggeredEntrance(index = 6 + index, delayStepMs = 45) {
+                    FaqItem(
+                        question = stringResource(questionRes),
+                        answer = stringResource(answerRes),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .widthIn(max = 900.dp)
+                            .testTag("faq_item_$index")
+                    )
+                }
             }
         }
 
@@ -155,7 +202,7 @@ fun HomeScreen(
                 modifier = Modifier
                     .fillMaxWidth()
                     .widthIn(max = 900.dp)
-                    .padding(top = 18.dp, bottom = 8.dp),
+                    .padding(top = 16.dp, bottom = 8.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 HorizontalDivider(thickness = 1.dp, color = LineSubtle)
@@ -177,23 +224,56 @@ private fun HeroBanner(
     onExploreLibrary: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val settings = LocalAppSettings.current
+    val palette = LocalChemoraPalette.current
+    val colorScheme = MaterialTheme.colorScheme
+    val accent = colorScheme.primary
+    val onAccent = colorScheme.onPrimary
+    val bg = colorScheme.background
+
+    // Animate strictly in graphicsLayer draw phase when ambient effects are on
+    val animateDot = settings.ambientEffectsEnabled && !settings.reduceMotion
+    val dotPulseState = if (animateDot) {
+        rememberInfiniteTransition(label = "live_dot").animateFloat(
+            initialValue = 0.45f,
+            targetValue = 1f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(1400, easing = FastOutSlowInEasing),
+                repeatMode = RepeatMode.Reverse
+            ),
+            label = "live_dot_alpha"
+        )
+    } else null
+    val startInteraction = remember { MutableInteractionSource() }
+    val exploreInteraction = remember { MutableInteractionSource() }
+
     Surface(
-        shape = RoundedCornerShape(22.dp),
-        border = BorderStroke(1.dp, LineSubtle),
-        color = HeroBackdrop,
+        shape = RoundedCornerShape(24.dp),
+        border = BorderStroke(
+            width = 1.dp,
+            brush = Brush.linearGradient(
+                colors = listOf(accent.copy(alpha = 0.45f), LineSubtle, Color(0xFFA78BFA).copy(alpha = 0.35f))
+            )
+        ),
+        color = colorScheme.surface,
         modifier = modifier.fillMaxWidth()
     ) {
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .heightIn(min = 360.dp),
+                .heightIn(min = 390.dp)
+                .clip(RoundedCornerShape(24.dp)),
             contentAlignment = Alignment.BottomStart
         ) {
-            Image(
-                painter = painterResource(id = R.drawable.img_hero_poster),
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
+            HeroLoopingVideo(
+                videoResId = R.raw.hero,
+                posterResId = R.drawable.img_hero_poster,
+                enabled = settings.heroVideoEnabled,
                 modifier = Modifier.matchParentSize()
+            )
+            LabAmbientParticles(
+                modifier = Modifier.matchParentSize(),
+                particleCount = 10
             )
             Box(
                 modifier = Modifier
@@ -201,10 +281,10 @@ private fun HeroBanner(
                     .background(
                         Brush.verticalGradient(
                             colorStops = arrayOf(
-                                0.0f to BgDeep.copy(alpha = 0.08f),
-                                0.40f to BgDeep.copy(alpha = 0.30f),
-                                0.78f to BgDeep.copy(alpha = 0.68f),
-                                1.0f to BgDeep.copy(alpha = 0.86f)
+                                0.0f to bg.copy(alpha = 0.06f),
+                                0.38f to bg.copy(alpha = 0.28f),
+                                0.72f to bg.copy(alpha = 0.72f),
+                                1.0f to bg.copy(alpha = 0.90f)
                             )
                         )
                     )
@@ -215,7 +295,7 @@ private fun HeroBanner(
                     .background(
                         Brush.horizontalGradient(
                             colorStops = arrayOf(
-                                0.0f to BgDeep.copy(alpha = 0.35f),
+                                0.0f to bg.copy(alpha = 0.32f),
                                 0.65f to Color.Transparent
                             )
                         )
@@ -225,36 +305,57 @@ private fun HeroBanner(
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 24.dp, vertical = 28.dp),
+                    .padding(horizontal = 22.dp, vertical = 26.dp),
                 verticalArrangement = Arrangement.Bottom
             ) {
-                Text(
-                    text = stringResource(R.string.hero_eyebrow).uppercase(),
-                    style = MaterialTheme.typography.labelMedium.copy(
-                        letterSpacing = 2.sp,
-                        fontSize = 11.sp,
-                        shadow = androidx.compose.ui.graphics.Shadow(
-                            color = BgDeep.copy(alpha = 0.9f),
-                            blurRadius = 8f
+                Surface(
+                    shape = RoundedCornerShape(999.dp),
+                    color = bg.copy(alpha = 0.58f),
+                    border = BorderStroke(1.dp, palette.border.copy(alpha = 0.75f))
+                ) {
+                    Row(
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 5.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(7.dp)
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .size(7.dp)
+                                .graphicsLayer {
+                                    alpha = dotPulseState?.value ?: 1f
+                                }
+                                .clip(CircleShape)
+                                .background(accent)
                         )
-                    ),
-                    color = AccentCyan
-                )
-                Spacer(modifier = Modifier.height(10.dp))
+                        Text(
+                            text = stringResource(R.string.hero_eyebrow).uppercase(),
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                letterSpacing = 1.6.sp
+                            ),
+                            color = accent
+                        )
+                    }
+                }
+                Spacer(modifier = Modifier.height(12.dp))
                 Text(
                     text = stringResource(R.string.hero_title),
                     style = MaterialTheme.typography.displayLarge.copy(
-                        shadow = androidx.compose.ui.graphics.Shadow(
-                            color = BgDeep.copy(alpha = 0.85f),
-                            blurRadius = 14f
+                        shadow = Shadow(
+                            color = bg.copy(alpha = 0.9f),
+                            blurRadius = 16f
                         )
                     ),
                     color = TextPrimary
                 )
-                Spacer(modifier = Modifier.height(12.dp))
+                Spacer(modifier = Modifier.height(10.dp))
                 Text(
                     text = stringResource(R.string.hero_subtitle),
-                    style = MaterialTheme.typography.bodyLarge,
+                    style = MaterialTheme.typography.bodyLarge.copy(
+                        shadow = Shadow(
+                            color = bg.copy(alpha = 0.75f),
+                            blurRadius = 8f
+                        )
+                    ),
                     color = TextSecondary,
                     modifier = Modifier.widthIn(max = 560.dp)
                 )
@@ -265,32 +366,42 @@ private fun HeroBanner(
                 ) {
                     Button(
                         onClick = onStartChallenge,
+                        interactionSource = startInteraction,
                         shape = RoundedCornerShape(12.dp),
                         colors = ButtonDefaults.buttonColors(
-                            containerColor = AccentCyan,
-                            contentColor = AccentOnCyan
+                            containerColor = accent,
+                            contentColor = onAccent
                         ),
                         contentPadding = PaddingValues(horizontal = 18.dp, vertical = 12.dp),
                         modifier = Modifier
                             .heightIn(min = 48.dp)
+                            .bouncyPress(startInteraction)
                             .testTag("home_start_challenge_button")
                     ) {
                         Text(
                             text = stringResource(R.string.cta_start_challenge),
                             style = MaterialTheme.typography.labelLarge
                         )
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
+                            contentDescription = null,
+                            modifier = Modifier.size(18.dp)
+                        )
                     }
                     OutlinedButton(
                         onClick = onExploreLibrary,
+                        interactionSource = exploreInteraction,
                         shape = RoundedCornerShape(12.dp),
                         border = BorderStroke(1.dp, LineSubtle),
                         colors = ButtonDefaults.outlinedButtonColors(
-                            containerColor = CardElevated.copy(alpha = 0.85f),
+                            containerColor = colorScheme.surfaceVariant.copy(alpha = 0.84f),
                             contentColor = TextPrimary
                         ),
                         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
                         modifier = Modifier
                             .heightIn(min = 48.dp)
+                            .bouncyPress(exploreInteraction)
                             .testTag("home_explore_library_button")
                     ) {
                         Text(
@@ -305,49 +416,149 @@ private fun HeroBanner(
 }
 
 @Composable
+private fun LabMetricsStrip(
+    knowledgeCount: Int,
+    elementCount: Int,
+    levelCount: Int,
+    questionCount: Int,
+    modifier: Modifier = Modifier
+) {
+    val colorScheme = MaterialTheme.colorScheme
+    Surface(
+        shape = RoundedCornerShape(16.dp),
+        color = colorScheme.surface,
+        border = BorderStroke(1.dp, LineSubtle),
+        modifier = modifier.fillMaxWidth()
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 8.dp, vertical = 14.dp),
+            horizontalArrangement = Arrangement.SpaceEvenly
+        ) {
+            MetricPill(
+                value = knowledgeCount.toString(),
+                label = stringResource(R.string.stat_items),
+                accent = colorScheme.primary,
+                modifier = Modifier.weight(1f)
+            )
+            MetricPill(
+                value = elementCount.toString(),
+                label = stringResource(R.string.stat_elements),
+                accent = AccentSky,
+                modifier = Modifier.weight(1f)
+            )
+            MetricPill(
+                value = levelCount.toString(),
+                label = stringResource(R.string.stat_levels),
+                accent = GoodEmerald,
+                modifier = Modifier.weight(1f)
+            )
+            MetricPill(
+                value = if (questionCount >= 1000) "1k" else questionCount.toString(),
+                label = stringResource(R.string.stat_questions),
+                accent = WarnAmber,
+                modifier = Modifier.weight(1f)
+            )
+        }
+    }
+}
+
+@Composable
+private fun MetricPill(
+    value: String,
+    label: String,
+    accent: Color,
+    modifier: Modifier = Modifier
+) {
+    Column(
+        modifier = modifier,
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text(
+            text = value,
+            fontFamily = JetBrainsMonoFamily,
+            fontSize = 20.sp,
+            fontWeight = FontWeight.Bold,
+            color = accent
+        )
+        Spacer(modifier = Modifier.height(2.dp))
+        Text(
+            text = label,
+            style = MaterialTheme.typography.bodySmall.copy(fontSize = 11.sp),
+            color = TextMuted,
+            maxLines = 1
+        )
+    }
+}
+
+@Composable
 private fun FeatureCard(
     icon: ImageVector,
+    accent: Color,
     title: String,
-    description: String
+    description: String,
+    onClick: () -> Unit
 ) {
+    val interactionSource = remember { MutableInteractionSource() }
     Surface(
-        shape = RoundedCornerShape(14.dp),
-        color = CardSurface,
-        border = BorderStroke(1.dp, LineSubtle),
-        modifier = Modifier.fillMaxWidth()
+        onClick = onClick,
+        interactionSource = interactionSource,
+        shape = RoundedCornerShape(16.dp),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(
+            width = 1.dp,
+            brush = Brush.horizontalGradient(
+                colors = listOf(accent.copy(alpha = 0.34f), LineSubtle)
+            )
+        ),
+        modifier = Modifier
+            .fillMaxWidth()
+            .bouncyPress(interactionSource, pressedScale = 0.98f)
     ) {
         Row(
             modifier = Modifier.padding(16.dp),
-            verticalAlignment = Alignment.Top
+            verticalAlignment = Alignment.CenterVertically
         ) {
             Box(
                 modifier = Modifier
-                    .size(40.dp)
-                    .clip(RoundedCornerShape(10.dp))
-                    .background(AccentCyan.copy(alpha = 0.12f)),
+                    .size(46.dp)
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(
+                        Brush.linearGradient(
+                            colors = listOf(accent.copy(alpha = 0.24f), accent.copy(alpha = 0.08f))
+                        )
+                    ),
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
                     imageVector = icon,
                     contentDescription = null,
-                    tint = AccentCyan,
-                    modifier = Modifier.size(22.dp)
+                    tint = accent,
+                    modifier = Modifier.size(24.dp)
                 )
             }
             Spacer(modifier = Modifier.width(14.dp))
-            Column {
+            Column(modifier = Modifier.weight(1f)) {
                 Text(
                     text = title,
                     style = MaterialTheme.typography.titleMedium,
                     color = TextPrimary
                 )
-                Spacer(modifier = Modifier.height(4.dp))
+                Spacer(modifier = Modifier.height(3.dp))
                 Text(
                     text = description,
                     style = MaterialTheme.typography.bodyMedium,
                     color = TextMuted
                 )
             }
+            Spacer(modifier = Modifier.width(8.dp))
+            Icon(
+                imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
+                contentDescription = null,
+                tint = accent.copy(alpha = 0.8f),
+                modifier = Modifier.size(18.dp)
+            )
         }
     }
 }
@@ -358,12 +569,20 @@ private fun FaqItem(
     answer: String,
     modifier: Modifier = Modifier
 ) {
+    val reduceMotion = LocalAppSettings.current.reduceMotion
+    val colorScheme = MaterialTheme.colorScheme
+    val palette = LocalChemoraPalette.current
     var expanded by remember { mutableStateOf(false) }
+    val rotation by animateFloatAsState(
+        targetValue = if (expanded) 180f else 0f,
+        animationSpec = if (reduceMotion) tween(0) else tween(durationMillis = 200),
+        label = "faq_chevron"
+    )
 
     Surface(
         shape = RoundedCornerShape(12.dp),
-        color = CardSurface,
-        border = BorderStroke(1.dp, LineSubtle),
+        color = colorScheme.surface,
+        border = BorderStroke(1.dp, if (expanded) palette.border else LineSubtle),
         modifier = modifier
     ) {
         Column {
@@ -384,9 +603,10 @@ private fun FaqItem(
                 )
                 Spacer(modifier = Modifier.width(8.dp))
                 Icon(
-                    imageVector = if (expanded) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore,
+                    imageVector = Icons.Rounded.ExpandMore,
                     contentDescription = null,
-                    tint = TextMuted
+                    tint = if (expanded) colorScheme.primary else TextMuted,
+                    modifier = Modifier.rotate(rotation)
                 )
             }
             AnimatedVisibility(
