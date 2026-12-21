@@ -1,0 +1,6 @@
+{
+  "name": "Chemora",
+  "description": "Virtual chemistry lab: explore 148 apparatus, reagents, concepts & experiments, the 118-element periodic table, a 35-term glossary, and 100 progressive quiz levels offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

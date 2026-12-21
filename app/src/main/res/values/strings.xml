@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chemora</string>
+    <string name="brand_wordmark">CHEMORA</string>
+    <string name="streak_days_format">%1$dd</string>
+    <string name="streak_content_desc">Daily streak: %1$d days</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_know">Know</string>
+    <string name="nav_challenge">Challenge</string>
+    <string name="nav_progress">Progress</string>
+
+    <!-- Home -->
+    <string name="hero_eyebrow">Virtual chemistry lab</string>
+    <string name="hero_title">Learn the lab. Test yourself.</string>
+    <string name="hero_subtitle">Chemora is a study companion for chemistry students: explore apparatus and reagents, browse the periodic table and glossary, then work through quiz levels.</string>
+    <string name="cta_start_challenge">Start a challenge</string>
+    <string name="cta_explore_library">Explore the library</string>
+    <string name="feature_know_title">Know the lab</string>
+    <string name="feature_know_desc">Explore %1$d apparatus and chemical reagents, the periodic table and a chemistry glossary.</string>
+    <string name="feature_challenge_title">Test yourself</string>
+    <string name="feature_challenge_desc">Work through %1$d progressive challenge levels, from basic concepts to harder problems.</string>
+    <string name="feature_progress_title">Track progress</string>
+    <string name="feature_progress_desc">Your progress and daily streak are saved on this device. No sign-in needed.</string>
+    <string name="faq_heading">Frequently asked questions</string>
+    <string name="faq_q1">Do I need an account or internet?</string>
+    <string name="faq_a1">No. Everything runs on your device and works offline. Your progress is stored locally only.</string>
+    <string name="faq_q2">How do the challenges work?</string>
+    <string name="faq_a2">Each level has 10 multiple-choice questions with an explanation after every answer. Score at least 7 out of 10 to complete a level.</string>
+    <string name="faq_q3">Where is my progress saved?</string>
+    <string name="faq_a3">In this app\'s local device storage. Clearing app data or resetting progress starts fresh.</string>
+    <string name="home_footer">Chemora · college project · works offline · progress is saved on this device</string>
+
+    <!-- Know Library -->
+    <string name="know_title">Know library</string>
+    <string name="know_tab_catalog">Catalog</string>
+    <string name="know_tab_periodic">Periodic table</string>
+    <string name="know_tab_glossary">Glossary</string>
+    <string name="catalog_search_hint">Search apparatus and chemicals…</string>
+    <string name="catalog_all">All</string>
+    <string name="catalog_count_one">1 item</string>
+    <string name="catalog_count_many">%1$d items</string>
+    <string name="catalog_empty">No matches. Try a different search.</string>
+    <string name="periodic_hint">Tap an element for its details.</string>
+    <string name="fact_atomic_number">Atomic number</string>
+    <string name="fact_atomic_mass">Atomic mass</string>
+    <string name="fact_period_group">Period / group</string>
+    <string name="fact_block">Block</string>
+    <string name="fact_phase">Phase</string>
+    <string name="fact_electron_config">Electron configuration</string>
+    <string name="fact_electronegativity">Electronegativity</string>
+    <string name="fact_melting_point">Melting point</string>
+    <string name="fact_boiling_point">Boiling point</string>
+    <string name="fact_density">Density</string>
+    <string name="fact_oxidation_states">Oxidation states</string>
+    <string name="fact_discovered">Discovered</string>
+    <string name="fact_unknown">Unknown</string>
+    <string name="fact_f_block">f-block</string>
+    <string name="glossary_search_hint">Search terms…</string>
+    <string name="glossary_empty">No matching terms.</string>
+    <string name="glossary_example_label">Example: </string>
+    <string name="glossary_related_label">Related: %1$s</string>
+    <string name="cd_close">Close</string>
+
+    <!-- Challenge -->
+    <string name="challenge_title">Challenge arena</string>
+    <string name="challenge_summary">%1$d of %2$d levels completed. Score %3$d/10 or more to complete a level.</string>
+    <string name="quiz_meta_format">Level %1$d · Question %2$d of %3$d · %4$s · %5$s</string>
+    <string name="quiz_correct_prefix">Correct! </string>
+    <string name="quiz_wrong_prefix">Not quite. </string>
+    <string name="quiz_next_question">Next question</string>
+    <string name="quiz_see_results">See results</string>
+    <string name="quiz_quit_level">Quit level</string>
+    <string name="result_level_complete">Level %1$d complete</string>
+    <string name="result_level_incomplete">Level %1$d not yet complete</string>
+    <string name="result_points_run">%1$d points this run</string>
+    <string name="result_pass_message">Well done! You can move on to the next level.</string>
+    <string name="result_fail_message">You need %1$d correct answers to complete this level. Try again!</string>
+    <string name="result_try_again">Try again</string>
+    <string name="result_next_level">Next level</string>
+    <string name="result_all_levels">All levels</string>
+    <string name="result_my_progress">My progress</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Learning progress</string>
+    <string name="progress_levels_completed">Levels completed</string>
+    <string name="progress_best_points">Best points</string>
+    <string name="progress_accuracy">Accuracy on attempted levels</string>
+    <string name="progress_daily_streak">Daily streak</string>
+    <string name="progress_days_format">%1$d days</string>
+    <string name="progress_replay_format">Replay level %1$d</string>
+    <string name="progress_continue_format">Continue with level %1$d</string>
+    <string name="progress_start_level_1">Start level 1</string>
+    <string name="progress_reset">Reset progress</string>
+    <string name="reset_dialog_title">Reset progress?</string>
+    <string name="reset_dialog_body">Reset all levels and points on this device?</string>
+    <string name="reset_dialog_confirm">Reset</string>
+    <string name="reset_dialog_cancel">Cancel</string>
+
+    <!-- Common -->
+    <string name="loading_lab_data">Loading lab data…</string>
+    <string name="error_loading_data">Could not load bundled chemistry data.</string>
+</resources>
