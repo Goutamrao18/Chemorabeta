@@ -1,0 +1,53 @@
+{
+  "name": "Chemora: Virtual Chemistry Lab",
+  "short_name": "Chemora",
+  "description": "Learn lab apparatus, the periodic table and chemistry terms, then test yourself with 100 quiz levels. Works offline.",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#020816",
+  "theme_color": "#020816",
+  "lang": "en",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Challenge",
+      "short_name": "Challenge",
+      "url": "./index.html#challenge"
+    },
+    {
+      "name": "Know library",
+      "short_name": "Know",
+      "url": "./index.html#know"
+    },
+    {
+      "name": "My progress",
+      "short_name": "Progress",
+      "url": "./index.html#progress"
+    }
+  ]
+}
