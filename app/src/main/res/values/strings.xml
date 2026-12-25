@@ -198,6 +198,23 @@
     <string name="settings_reset_progress_desc">Clear completed levels and best scores on this device</string>
     <string name="reset_settings_done">Settings restored to defaults</string>
 
+    <!-- Website -->
+    <string name="web_card_title">Chemora online lab</string>
+    <string name="web_card_desc">Open chemora.runs-on.dev in-app for 38 guided experiments, interactive simulations, and extended reference guides.</string>
+    <string name="web_action_open_site">Open web lab</string>
+    <string name="web_action_experiments">38 experiments</string>
+    <string name="web_action_guides">Reference guides</string>
+    <string name="settings_section_website">Chemora website</string>
+    <string name="web_row_home_title">Chemora web lab</string>
+    <string name="web_row_home_desc">chemora.runs-on.dev · Virtual lab and interactive simulations</string>
+    <string name="web_row_experiments_title">38 guided experiments</string>
+    <string name="web_row_experiments_desc">Step-by-step chemistry practicals, observations, and safety guides</string>
+    <string name="web_row_learn_title">Reference guides</string>
+    <string name="web_row_learn_desc">Extended guides for chemicals, glassware, heating, and concepts</string>
+    <string name="web_row_privacy_title">Privacy policy</string>
+    <string name="web_row_terms_title">Terms of service</string>
+    <string name="web_row_cookies_title">Cookie policy</string>
+
     <!-- Common -->
     <string name="loading_lab_data">Loading lab data…</string>
     <string name="error_loading_data">Could not load bundled chemistry data.</string>

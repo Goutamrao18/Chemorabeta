@@ -26,10 +26,15 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.DeleteOutline
 import androidx.compose.material.icons.rounded.Info
+import androidx.compose.material.icons.rounded.Language
+import androidx.compose.material.icons.rounded.Policy
 import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material.icons.rounded.SystemUpdate
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
@@ -52,6 +57,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -83,6 +89,7 @@ import com.example.ui.theme.LineSubtle
 import com.example.ui.theme.TextMuted
 import com.example.ui.theme.TextPrimary
 import com.example.ui.theme.accentColorFor
+import com.example.util.ChemoraWebLinks
 import kotlinx.coroutines.delay
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -541,6 +548,79 @@ fun SettingsScreen(
             }
         }
 
+        // Section 6: Chemora Website
+        item {
+            val toolbarColor = bg.toArgb()
+            val openSite: (String) -> Unit = { url ->
+                ChemoraWebLinks.openInCustomTab(context, url, toolbarColor)
+            }
+            SettingsCard(
+                title = stringResource(R.string.settings_section_website),
+                surface = surface,
+                modifier = Modifier.widthIn(max = 800.dp)
+            ) {
+                ActionRow(
+                    icon = Icons.Rounded.Language,
+                    iconTint = accent,
+                    title = stringResource(R.string.web_row_home_title),
+                    description = stringResource(R.string.web_row_home_desc),
+                    onClick = { openSite(ChemoraWebLinks.BASE_URL) },
+                    trailingIcon = Icons.AutoMirrored.Rounded.OpenInNew,
+                    testTag = "settings_web_home_row"
+                )
+                HorizontalDivider(thickness = 1.dp, color = LineSubtle)
+                ActionRow(
+                    icon = Icons.Rounded.Science,
+                    iconTint = GoodEmerald,
+                    title = stringResource(R.string.web_row_experiments_title),
+                    description = stringResource(R.string.web_row_experiments_desc),
+                    onClick = { openSite(ChemoraWebLinks.EXPERIMENTS_URL) },
+                    trailingIcon = Icons.AutoMirrored.Rounded.OpenInNew,
+                    testTag = "settings_web_experiments_row"
+                )
+                HorizontalDivider(thickness = 1.dp, color = LineSubtle)
+                ActionRow(
+                    icon = Icons.AutoMirrored.Rounded.MenuBook,
+                    iconTint = accent,
+                    title = stringResource(R.string.web_row_learn_title),
+                    description = stringResource(R.string.web_row_learn_desc),
+                    onClick = { openSite(ChemoraWebLinks.LEARN_URL) },
+                    trailingIcon = Icons.AutoMirrored.Rounded.OpenInNew,
+                    testTag = "settings_web_learn_row"
+                )
+                HorizontalDivider(thickness = 1.dp, color = LineSubtle)
+                ActionRow(
+                    icon = Icons.Rounded.Policy,
+                    iconTint = TextMuted,
+                    title = stringResource(R.string.web_row_privacy_title),
+                    description = ChemoraWebLinks.PRIVACY_URL,
+                    onClick = { openSite(ChemoraWebLinks.PRIVACY_URL) },
+                    trailingIcon = Icons.AutoMirrored.Rounded.OpenInNew,
+                    testTag = "settings_web_privacy_row"
+                )
+                HorizontalDivider(thickness = 1.dp, color = LineSubtle)
+                ActionRow(
+                    icon = Icons.Rounded.Info,
+                    iconTint = TextMuted,
+                    title = stringResource(R.string.web_row_terms_title),
+                    description = ChemoraWebLinks.TERMS_URL,
+                    onClick = { openSite(ChemoraWebLinks.TERMS_URL) },
+                    trailingIcon = Icons.AutoMirrored.Rounded.OpenInNew,
+                    testTag = "settings_web_terms_row"
+                )
+                HorizontalDivider(thickness = 1.dp, color = LineSubtle)
+                ActionRow(
+                    icon = Icons.Rounded.Info,
+                    iconTint = TextMuted,
+                    title = stringResource(R.string.web_row_cookies_title),
+                    description = ChemoraWebLinks.COOKIE_POLICY_URL,
+                    onClick = { openSite(ChemoraWebLinks.COOKIE_POLICY_URL) },
+                    trailingIcon = Icons.AutoMirrored.Rounded.OpenInNew,
+                    testTag = "settings_web_cookies_row"
+                )
+            }
+        }
+
         item {
             Spacer(modifier = Modifier.height(20.dp))
         }
@@ -733,6 +813,7 @@ private fun ActionRow(
     description: String,
     onClick: () -> Unit,
     titleColor: Color = TextPrimary,
+    trailingIcon: androidx.compose.ui.graphics.vector.ImageVector? = null,
     testTag: String
 ) {
     Row(
@@ -762,6 +843,14 @@ private fun ActionRow(
                 text = description,
                 style = MaterialTheme.typography.bodySmall,
                 color = TextMuted
+            )
+        }
+        if (trailingIcon != null) {
+            Icon(
+                imageVector = trailingIcon,
+                contentDescription = null,
+                tint = TextMuted,
+                modifier = Modifier.size(18.dp)
             )
         }
     }

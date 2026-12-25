@@ -38,9 +38,12 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.Insights
+import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material.icons.rounded.Quiz
+import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.HorizontalDivider
@@ -49,6 +52,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -62,7 +66,9 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shadow
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -85,8 +91,10 @@ import com.example.ui.theme.TextMuted
 import com.example.ui.theme.TextPrimary
 import com.example.ui.theme.TextSecondary
 import com.example.ui.theme.WarnAmber
+import com.example.util.ChemoraWebLinks
 import java.util.Locale
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun HomeScreen(
     knowledgeCount: Int,
@@ -105,6 +113,11 @@ fun HomeScreen(
     )
 
     val colorScheme = MaterialTheme.colorScheme
+    val context = LocalContext.current
+    val toolbarColor = colorScheme.background.toArgb()
+    val openSite: (String) -> Unit = { url ->
+        ChemoraWebLinks.openInCustomTab(context, url, toolbarColor)
+    }
     LazyColumn(
         modifier = modifier
             .fillMaxSize()
@@ -169,11 +182,17 @@ fun HomeScreen(
                         onClick = onOpenProgress
                     )
                 }
+                StaggeredEntrance(index = 5) {
+                    WebLabCard(
+                        onOpenUrl = openSite,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
             }
         }
 
         item {
-            StaggeredEntrance(index = 5) {
+            StaggeredEntrance(index = 6) {
                 Text(
                     text = stringResource(R.string.faq_heading),
                     style = MaterialTheme.typography.headlineMedium,
@@ -188,7 +207,7 @@ fun HomeScreen(
 
         faqs.forEachIndexed { index, (questionRes, answerRes) ->
             item(key = "faq_$index") {
-                StaggeredEntrance(index = 6 + index) {
+                StaggeredEntrance(index = 7 + index) {
                     FaqItem(
                         question = stringResource(questionRes),
                         answer = stringResource(answerRes),
@@ -210,13 +229,188 @@ fun HomeScreen(
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 HorizontalDivider(thickness = 1.dp, color = LineSubtle)
-                Spacer(modifier = Modifier.height(14.dp))
+                Spacer(modifier = Modifier.height(10.dp))
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(4.dp, Alignment.CenterHorizontally),
+                    verticalArrangement = Arrangement.spacedBy(0.dp)
+                ) {
+                    TextButton(onClick = { openSite(ChemoraWebLinks.BASE_URL) }) {
+                        Text(
+                            text = "chemora.runs-on.dev",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = colorScheme.primary
+                        )
+                    }
+                    TextButton(onClick = { openSite(ChemoraWebLinks.PRIVACY_URL) }) {
+                        Text(
+                            text = stringResource(R.string.web_row_privacy_title),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = TextMuted
+                        )
+                    }
+                    TextButton(onClick = { openSite(ChemoraWebLinks.TERMS_URL) }) {
+                        Text(
+                            text = stringResource(R.string.web_row_terms_title),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = TextMuted
+                        )
+                    }
+                    TextButton(onClick = { openSite(ChemoraWebLinks.COOKIE_POLICY_URL) }) {
+                        Text(
+                            text = stringResource(R.string.web_row_cookies_title),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = TextMuted
+                        )
+                    }
+                }
                 Text(
                     text = stringResource(R.string.home_footer),
                     style = MaterialTheme.typography.bodySmall,
                     color = TextMuted,
                     textAlign = TextAlign.Center
                 )
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun WebLabCard(
+    onOpenUrl: (String) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val colorScheme = MaterialTheme.colorScheme
+    val accent = AccentSky
+    Surface(
+        shape = RoundedCornerShape(16.dp),
+        color = colorScheme.surface,
+        border = BorderStroke(
+            width = 1.dp,
+            brush = Brush.horizontalGradient(
+                colors = listOf(accent.copy(alpha = 0.40f), LineSubtle)
+            )
+        ),
+        modifier = modifier
+            .fillMaxWidth()
+            .testTag("home_web_lab_card")
+    ) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(
+                    modifier = Modifier
+                        .size(46.dp)
+                        .clip(RoundedCornerShape(12.dp))
+                        .background(
+                            Brush.linearGradient(
+                                colors = listOf(accent.copy(alpha = 0.24f), accent.copy(alpha = 0.08f))
+                            )
+                        ),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Language,
+                        contentDescription = null,
+                        tint = accent,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+                Spacer(modifier = Modifier.width(14.dp))
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = stringResource(R.string.web_card_title),
+                        style = MaterialTheme.typography.titleMedium,
+                        color = TextPrimary
+                    )
+                    Spacer(modifier = Modifier.height(2.dp))
+                    Text(
+                        text = stringResource(R.string.web_card_desc),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = TextMuted
+                    )
+                }
+            }
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                OutlinedButton(
+                    onClick = { onOpenUrl(ChemoraWebLinks.BASE_URL) },
+                    shape = RoundedCornerShape(10.dp),
+                    border = BorderStroke(1.dp, accent.copy(alpha = 0.45f)),
+                    colors = ButtonDefaults.outlinedButtonColors(
+                        containerColor = accent.copy(alpha = 0.12f),
+                        contentColor = accent
+                    ),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                    modifier = Modifier
+                        .heightIn(min = 44.dp)
+                        .testTag("home_open_web_lab_button")
+                ) {
+                    Text(
+                        text = stringResource(R.string.web_action_open_site),
+                        style = MaterialTheme.typography.labelLarge
+                    )
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Rounded.OpenInNew,
+                        contentDescription = null,
+                        modifier = Modifier.size(16.dp)
+                    )
+                }
+                OutlinedButton(
+                    onClick = { onOpenUrl(ChemoraWebLinks.EXPERIMENTS_URL) },
+                    shape = RoundedCornerShape(10.dp),
+                    border = BorderStroke(1.dp, LineSubtle),
+                    colors = ButtonDefaults.outlinedButtonColors(
+                        containerColor = colorScheme.surfaceVariant,
+                        contentColor = TextPrimary
+                    ),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                    modifier = Modifier
+                        .heightIn(min = 44.dp)
+                        .testTag("home_open_experiments_button")
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Science,
+                        contentDescription = null,
+                        tint = GoodEmerald,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(
+                        text = stringResource(R.string.web_action_experiments),
+                        style = MaterialTheme.typography.labelLarge
+                    )
+                }
+                OutlinedButton(
+                    onClick = { onOpenUrl(ChemoraWebLinks.LEARN_URL) },
+                    shape = RoundedCornerShape(10.dp),
+                    border = BorderStroke(1.dp, LineSubtle),
+                    colors = ButtonDefaults.outlinedButtonColors(
+                        containerColor = colorScheme.surfaceVariant,
+                        contentColor = TextPrimary
+                    ),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                    modifier = Modifier
+                        .heightIn(min = 44.dp)
+                        .testTag("home_open_guides_button")
+                ) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Rounded.MenuBook,
+                        contentDescription = null,
+                        tint = colorScheme.primary,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(
+                        text = stringResource(R.string.web_action_guides),
+                        style = MaterialTheme.typography.labelLarge
+                    )
+                }
             }
         }
     }
