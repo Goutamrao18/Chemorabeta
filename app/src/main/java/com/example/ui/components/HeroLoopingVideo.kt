@@ -129,18 +129,20 @@ fun HeroLoopingVideo(
             mp.setSurface(surface)
             mp.isLooping = true
             mp.setVolume(0f, 0f)
-            mp.setOnVideoSizeChangedListener { _, vw, vh ->
+            mp.setOnVideoSizeChangedListener { callbackMp, vw, vh ->
+                if (mediaPlayerRef !== callbackMp) return@setOnVideoSizeChangedListener
                 videoWidth = vw
                 videoHeight = vh
                 applyTransformIfNeeded(textureView, vw, vh)
             }
-            mp.setOnInfoListener { _, what, _ ->
-                if (what == MediaPlayer.MEDIA_INFO_VIDEO_RENDERING_START) {
+            mp.setOnInfoListener { callbackMp, what, _ ->
+                if (mediaPlayerRef === callbackMp && what == MediaPlayer.MEDIA_INFO_VIDEO_RENDERING_START) {
                     isVideoRendering = true
                 }
                 false
             }
             mp.setOnPreparedListener { preparedMp ->
+                if (mediaPlayerRef !== preparedMp) return@setOnPreparedListener
                 isPrepared = true
                 preparedMp.isLooping = true
                 preparedMp.setVolume(0f, 0f)
@@ -151,9 +153,10 @@ fun HeroLoopingVideo(
                     runCatching { preparedMp.start() }
                 }
             }
-            mp.setOnErrorListener { _, _, _ ->
-                isVideoRendering = false
-                isPrepared = false
+            mp.setOnErrorListener { errorMp, _, _ ->
+                if (mediaPlayerRef === errorMp) {
+                    releasePlayer()
+                }
                 true
             }
             mp.prepareAsync()
@@ -166,15 +169,17 @@ fun HeroLoopingVideo(
         textureViewRef?.isOpaque = isVideoRendering
     }
 
-    DisposableEffect(lifecycleOwner) {
+    DisposableEffect(lifecycleOwner, videoResId) {
         val observer = LifecycleEventObserver { _, event ->
             val mp = mediaPlayerRef
             when (event) {
                 Lifecycle.Event.ON_RESUME -> {
-                    if (isPrepared && mp != null) {
-                        runCatching {
-                            mp.setVolume(0f, 0f)
-                            if (!mp.isPlaying) mp.start()
+                    if (mp != null) {
+                        if (isPrepared) {
+                            runCatching {
+                                mp.setVolume(0f, 0f)
+                                if (!mp.isPlaying) mp.start()
+                            }
                         }
                     } else {
                         val tv = textureViewRef
@@ -185,7 +190,7 @@ fun HeroLoopingVideo(
                     }
                 }
                 Lifecycle.Event.ON_PAUSE, Lifecycle.Event.ON_STOP -> {
-                    if (mp != null) {
+                    if (mp != null && isPrepared) {
                         runCatching {
                             if (mp.isPlaying) mp.pause()
                         }

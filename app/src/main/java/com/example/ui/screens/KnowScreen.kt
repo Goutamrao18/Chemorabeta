@@ -527,7 +527,7 @@ private fun KnowledgeDetailDialog(
                         style = MaterialTheme.typography.bodyLarge,
                         color = TextPrimary
                     )
-                    if (item.formula.isNotBlank()) {
+                    if (item.formula.isNotBlank() && item.formula != "—") {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(10.dp)

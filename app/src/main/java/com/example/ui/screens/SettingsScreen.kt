@@ -8,6 +8,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -41,6 +43,7 @@ import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -55,6 +58,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.R
@@ -78,7 +83,9 @@ import com.example.ui.theme.LineSubtle
 import com.example.ui.theme.TextMuted
 import com.example.ui.theme.TextPrimary
 import com.example.ui.theme.accentColorFor
+import kotlinx.coroutines.delay
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun SettingsScreen(
     settings: AppSettings,
@@ -99,15 +106,22 @@ fun SettingsScreen(
     BackHandler(onBack = onBack)
 
     val context = LocalContext.current
-    val versionInfo = remember(context) {
-        val installed = AppUpdateChecker.getInstalledVersion(context)
-        installed.versionName to "Build ${installed.versionCode}"
+    val installedInfo = remember(context) { AppUpdateChecker.getInstalledVersion(context) }
+    val versionInfo = remember(installedInfo) {
+        installedInfo.versionName to "Build ${installedInfo.versionCode}"
     }
-    val installedVersionCode = remember(context) { AppUpdateChecker.getInstalledVersion(context).versionCode }
+    val installedVersionCode = installedInfo.versionCode
 
     var showUpdateDialog by remember { mutableStateOf(false) }
     var showResetProgressDialog by remember { mutableStateOf(false) }
     var statusNotice by remember { mutableStateOf<String?>(null) }
+
+    LaunchedEffect(statusNotice) {
+        if (statusNotice != null) {
+            delay(3500)
+            statusNotice = null
+        }
+    }
 
     val accent = MaterialTheme.colorScheme.primary
     val surface = MaterialTheme.colorScheme.surface
@@ -157,6 +171,7 @@ fun SettingsScreen(
         if (statusNotice != null) {
             item {
                 Surface(
+                    onClick = { statusNotice = null },
                     shape = RoundedCornerShape(12.dp),
                     color = GoodTint,
                     border = BorderStroke(1.dp, GoodEmerald.copy(alpha = 0.5f)),
@@ -187,9 +202,10 @@ fun SettingsScreen(
                         style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Medium),
                         color = TextPrimary
                     )
-                    Row(
+                    FlowRow(
                         modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
                         AccentPreset.entries.forEach { preset ->
                             val swatch = accentColorFor(preset)
@@ -386,10 +402,10 @@ fun SettingsScreen(
                 StatusRow(
                     label = stringResource(R.string.status_hero_video),
                     value = stringResource(
-                        if (settings.heroVideoEnabled) R.string.status_video_playing
+                        if (settings.heroVideoEnabled && !settings.reduceMotion) R.string.status_video_playing
                         else R.string.status_video_poster
                     ),
-                    valueColor = if (settings.heroVideoEnabled) accent else TextMuted
+                    valueColor = if (settings.heroVideoEnabled && !settings.reduceMotion) accent else TextMuted
                 )
                 HorizontalDivider(thickness = 1.dp, color = LineSubtle)
                 StatusRow(
@@ -631,7 +647,8 @@ private fun OptionChip(
                 fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium
             ),
             color = if (selected) accent else TextMuted,
-            maxLines = 1
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
         )
     }
 }
@@ -692,7 +709,8 @@ private fun StatusRow(
         Text(
             text = label,
             style = MaterialTheme.typography.bodyMedium,
-            color = TextMuted
+            color = TextMuted,
+            modifier = Modifier.weight(1f, fill = false)
         )
         Spacer(modifier = Modifier.width(12.dp))
         Text(
@@ -700,7 +718,9 @@ private fun StatusRow(
             fontFamily = JetBrainsMonoFamily,
             fontSize = 12.sp,
             fontWeight = FontWeight.Medium,
-            color = valueColor
+            color = valueColor,
+            textAlign = TextAlign.End,
+            modifier = Modifier.weight(1f, fill = false)
         )
     }
 }

@@ -24,15 +24,15 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.MenuBook
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.Insights
-import androidx.compose.material.icons.outlined.MenuBook
 import androidx.compose.material.icons.outlined.Quiz
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.Insights
 import androidx.compose.material.icons.rounded.LocalFireDepartment
-import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material3.HorizontalDivider
@@ -98,8 +98,8 @@ val chemoraDestinations = listOf(
     NavDestination(
         route = ChemoraRoutes.KNOW,
         labelRes = R.string.nav_know,
-        selectedIcon = Icons.Rounded.MenuBook,
-        unselectedIcon = Icons.Outlined.MenuBook,
+        selectedIcon = Icons.AutoMirrored.Rounded.MenuBook,
+        unselectedIcon = Icons.AutoMirrored.Outlined.MenuBook,
         testTag = "nav_know"
     ),
     NavDestination(
@@ -293,9 +293,8 @@ fun ChemoraNavRail(
     NavigationRail(
         containerColor = bg,
         contentColor = TextPrimary,
-        modifier = Modifier
-            .windowInsetsPadding(WindowInsets.statusBars)
-            .padding(end = 4.dp)
+        windowInsets = WindowInsets(0, 0, 0, 0),
+        modifier = Modifier.padding(end = 4.dp)
     ) {
         Spacer(modifier = Modifier.height(16.dp))
         chemoraDestinations.forEach { dest ->

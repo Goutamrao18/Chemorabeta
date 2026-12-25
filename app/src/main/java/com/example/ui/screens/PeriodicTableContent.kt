@@ -274,7 +274,7 @@ fun ElementDetailDialog(
         stringResource(R.string.fact_electronegativity) to (element.electronegativity?.toString() ?: unknown),
         stringResource(R.string.fact_melting_point) to (element.meltingPoint?.let { "$it K" } ?: unknown),
         stringResource(R.string.fact_boiling_point) to (element.boilingPoint?.let { "$it K" } ?: unknown),
-        stringResource(R.string.fact_density) to (element.density?.let { "$it g/cm³ (g/L for gases)" } ?: unknown),
+        stringResource(R.string.fact_density) to (element.density?.let { "$it g/cm³" } ?: unknown),
         stringResource(R.string.fact_oxidation_states) to (element.oxidationStates ?: unknown),
         stringResource(R.string.fact_discovered) to (element.discoveredYear ?: unknown)
     )

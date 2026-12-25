@@ -19,6 +19,8 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -35,9 +37,9 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.Insights
-import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -65,6 +67,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.R
@@ -82,6 +85,7 @@ import com.example.ui.theme.TextMuted
 import com.example.ui.theme.TextPrimary
 import com.example.ui.theme.TextSecondary
 import com.example.ui.theme.WarnAmber
+import java.util.Locale
 
 @Composable
 fun HomeScreen(
@@ -140,7 +144,7 @@ fun HomeScreen(
             ) {
                 StaggeredEntrance(index = 2) {
                     FeatureCard(
-                        icon = Icons.Rounded.MenuBook,
+                        icon = Icons.AutoMirrored.Rounded.MenuBook,
                         accent = colorScheme.primary,
                         title = stringResource(R.string.feature_know_title),
                         description = stringResource(R.string.feature_know_desc, knowledgeCount),
@@ -184,7 +188,7 @@ fun HomeScreen(
 
         faqs.forEachIndexed { index, (questionRes, answerRes) ->
             item(key = "faq_$index") {
-                StaggeredEntrance(index = 6 + index, delayStepMs = 45) {
+                StaggeredEntrance(index = 6 + index) {
                     FaqItem(
                         question = stringResource(questionRes),
                         answer = stringResource(answerRes),
@@ -218,6 +222,7 @@ fun HomeScreen(
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun HeroBanner(
     onStartChallenge: () -> Unit,
@@ -268,7 +273,7 @@ private fun HeroBanner(
             HeroLoopingVideo(
                 videoResId = R.raw.hero,
                 posterResId = R.drawable.img_hero_poster,
-                enabled = settings.heroVideoEnabled,
+                enabled = settings.heroVideoEnabled && !settings.reduceMotion,
                 modifier = Modifier.matchParentSize()
             )
             LabAmbientParticles(
@@ -360,8 +365,9 @@ private fun HeroBanner(
                     modifier = Modifier.widthIn(max = 560.dp)
                 )
                 Spacer(modifier = Modifier.height(22.dp))
-                Row(
+                FlowRow(
                     horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Button(
@@ -424,6 +430,13 @@ private fun LabMetricsStrip(
     modifier: Modifier = Modifier
 ) {
     val colorScheme = MaterialTheme.colorScheme
+    val formattedQuestions = remember(questionCount) {
+        when {
+            questionCount >= 1000 && questionCount % 1000 == 0 -> "${questionCount / 1000}k"
+            questionCount >= 1000 -> String.format(Locale.US, "%.1fk", questionCount / 1000f)
+            else -> questionCount.toString()
+        }
+    }
     Surface(
         shape = RoundedCornerShape(16.dp),
         color = colorScheme.surface,
@@ -455,7 +468,7 @@ private fun LabMetricsStrip(
                 modifier = Modifier.weight(1f)
             )
             MetricPill(
-                value = if (questionCount >= 1000) "1k" else questionCount.toString(),
+                value = formattedQuestions,
                 label = stringResource(R.string.stat_questions),
                 accent = WarnAmber,
                 modifier = Modifier.weight(1f)
@@ -487,7 +500,8 @@ private fun MetricPill(
             text = label,
             style = MaterialTheme.typography.bodySmall.copy(fontSize = 11.sp),
             color = TextMuted,
-            maxLines = 1
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
         )
     }
 }

@@ -20,7 +20,6 @@ import kotlinx.coroutines.flow.map
 import org.json.JSONObject
 import java.util.Calendar
 import kotlin.math.max
-import kotlin.math.min
 
 private val Context.chemoraDataStore: DataStore<Preferences> by preferencesDataStore(name = "chemora_prefs")
 
@@ -120,21 +119,30 @@ class ProgressRepository(private val context: Context) {
         context.chemoraDataStore.edit { prefs ->
             val last = prefs[Keys.STREAK_LAST].orEmpty()
             val count = max(0, prefs[Keys.STREAK_COUNT] ?: 0)
-            if (last != today) {
-                val nextCount = if (last == yesterday) count + 1 else 1
-                prefs[Keys.STREAK_LAST] = today
-                prefs[Keys.STREAK_COUNT] = nextCount
+            val next = computeNextStreak(lastDate = last, currentCount = count, today = today, yesterday = yesterday)
+            if (next != null) {
+                prefs[Keys.STREAK_LAST] = next.first
+                prefs[Keys.STREAK_COUNT] = next.second
             }
         }
     }
 
-    suspend fun recordLevelResult(level: Int, correct: Int, points: Int, passed: Boolean) {
+    suspend fun recordLevelResult(
+        level: Int,
+        correct: Int,
+        points: Int,
+        passed: Boolean,
+        totalQuestions: Int = 10
+    ) {
+        val safeTotal = totalQuestions.coerceAtLeast(1)
+        val safeCorrect = correct.coerceIn(0, safeTotal)
+        val safePoints = max(0, points)
         context.chemoraDataStore.edit { prefs ->
             val current = decodeProgress(prefs[Keys.PROGRESS_JSON].orEmpty()).toMutableMap()
             val prev = current[level] ?: LevelProgress()
             current[level] = LevelProgress(
-                bestCorrect = min(10, max(prev.bestCorrect, correct)),
-                bestPoints = max(prev.bestPoints, points),
+                bestCorrect = max(prev.bestCorrect, safeCorrect),
+                bestPoints = max(prev.bestPoints, safePoints),
                 done = prev.done || passed
             )
             prefs[Keys.PROGRESS_JSON] = encodeProgress(current)
@@ -145,40 +153,6 @@ class ProgressRepository(private val context: Context) {
         context.chemoraDataStore.edit { prefs ->
             prefs[Keys.PROGRESS_JSON] = "{}"
         }
-    }
-
-    private fun decodeProgress(raw: String): Map<Int, LevelProgress> {
-        if (raw.isBlank()) return emptyMap()
-        return runCatching {
-            val root = JSONObject(raw)
-            val result = linkedMapOf<Int, LevelProgress>()
-            val keys = root.keys()
-            while (keys.hasNext()) {
-                val key = keys.next()
-                val level = key.toIntOrNull() ?: continue
-                val obj = root.optJSONObject(key) ?: continue
-                result[level] = LevelProgress(
-                    bestCorrect = obj.optInt("bestCorrect", 0).coerceIn(0, 10),
-                    bestPoints = max(0, obj.optInt("bestPoints", 0)),
-                    done = obj.optBoolean("done", false)
-                )
-            }
-            result
-        }.getOrDefault(emptyMap())
-    }
-
-    private fun encodeProgress(map: Map<Int, LevelProgress>): String {
-        val root = JSONObject()
-        map.forEach { (level, record) ->
-            root.put(
-                level.toString(),
-                JSONObject()
-                    .put("bestCorrect", record.bestCorrect)
-                    .put("bestPoints", record.bestPoints)
-                    .put("done", record.done)
-            )
-        }
-        return root.toString()
     }
 
     private fun todayKey(): String = formatCalendar(Calendar.getInstance())
@@ -198,5 +172,51 @@ class ProgressRepository(private val context: Context) {
 
     companion object {
         const val PASS_THRESHOLD = 7
+
+        internal fun computeNextStreak(
+            lastDate: String,
+            currentCount: Int,
+            today: String,
+            yesterday: String
+        ): Pair<String, Int>? {
+            if (lastDate == today) return null
+            val safeCount = max(0, currentCount)
+            val nextCount = if (lastDate == yesterday) safeCount + 1 else 1
+            return today to nextCount
+        }
+
+        internal fun decodeProgress(raw: String): Map<Int, LevelProgress> {
+            if (raw.isBlank()) return emptyMap()
+            return runCatching {
+                val root = JSONObject(raw)
+                val result = linkedMapOf<Int, LevelProgress>()
+                val keys = root.keys()
+                while (keys.hasNext()) {
+                    val key = keys.next()
+                    val level = key.toIntOrNull() ?: continue
+                    val obj = root.optJSONObject(key) ?: continue
+                    result[level] = LevelProgress(
+                        bestCorrect = max(0, obj.optInt("bestCorrect", 0)),
+                        bestPoints = max(0, obj.optInt("bestPoints", 0)),
+                        done = obj.optBoolean("done", false)
+                    )
+                }
+                result
+            }.getOrDefault(emptyMap())
+        }
+
+        internal fun encodeProgress(map: Map<Int, LevelProgress>): String {
+            val root = JSONObject()
+            map.forEach { (level, record) ->
+                root.put(
+                    level.toString(),
+                    JSONObject()
+                        .put("bestCorrect", record.bestCorrect)
+                        .put("bestPoints", record.bestPoints)
+                        .put("done", record.done)
+                )
+            }
+            return root.toString()
+        }
     }
 }

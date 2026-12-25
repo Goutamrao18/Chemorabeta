@@ -11,30 +11,38 @@ android {
         applicationId = "com.aistudio.chemoralab.vqkxmp"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
 
         vectorDrawables {
             useSupportLibrary = true
         }
     }
 
+    val repoDebugKeystore = file("${rootDir}/debug.keystore")
     signingConfigs {
-        create("debugConfig") {
-            storeFile = file("${rootDir}/debug.keystore")
-            storePassword = "android"
-            keyAlias = "androiddebugkey"
-            keyPassword = "android"
+        if (repoDebugKeystore.exists()) {
+            create("debugConfig") {
+                storeFile = repoDebugKeystore
+                storePassword = "android"
+                keyAlias = "androiddebugkey"
+                keyPassword = "android"
+            }
         }
     }
 
     buildTypes {
+        val activeSigning = if (repoDebugKeystore.exists()) {
+            signingConfigs.getByName("debugConfig")
+        } else {
+            signingConfigs.getByName("debug")
+        }
         debug {
-            signingConfig = signingConfigs.getByName("debugConfig")
+            signingConfig = activeSigning
         }
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("debugConfig")
+            signingConfig = activeSigning
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
@@ -73,4 +81,7 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.coil.compose)
+
+    testImplementation(libs.junit)
+    testImplementation(libs.org.json)
 }

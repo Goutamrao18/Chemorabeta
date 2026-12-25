@@ -10,6 +10,8 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -75,6 +77,7 @@ import com.example.ui.theme.TextPrimary
 import com.example.ui.theme.WarnAmber
 import kotlin.math.roundToInt
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ProgressScreen(
     totalLevels: Int,
@@ -82,11 +85,13 @@ fun ProgressScreen(
     streak: StreakState,
     onContinueLevel: (Int) -> Unit,
     onResetProgress: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    questionCounts: Map<Int, Int> = emptyMap()
 ) {
     var showResetDialog by remember { mutableStateOf(false) }
 
     var attempted = 0
+    var attemptedQuestions = 0
     var done = 0
     var points = 0
     var correct = 0
@@ -96,6 +101,7 @@ fun ProgressScreen(
         val record = progressMap[level]
         if (record != null) {
             attempted++
+            attemptedQuestions += (questionCounts[level] ?: 10).coerceAtLeast(1)
             points += record.bestPoints
             correct += record.bestCorrect
             if (record.done) done++
@@ -108,8 +114,8 @@ fun ProgressScreen(
         }
     }
 
-    val accuracy = if (attempted > 0) {
-        ((correct.toFloat() / (attempted * 10f)) * 100f).roundToInt()
+    val accuracy = if (attemptedQuestions > 0) {
+        ((correct.toFloat() / attemptedQuestions.toFloat()) * 100f).roundToInt().coerceIn(0, 100)
     } else {
         0
     }
@@ -307,9 +313,10 @@ fun ProgressScreen(
 
             Spacer(modifier = Modifier.height(6.dp))
             StaggeredEntrance(index = 3) {
-                Row(
+                FlowRow(
                     modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     Button(
                         onClick = { onContinueLevel(nextLevel) },

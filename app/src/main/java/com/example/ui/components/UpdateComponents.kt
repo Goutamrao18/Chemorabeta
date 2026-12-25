@@ -2,7 +2,8 @@ package com.example.ui.components
 
 import android.content.Context
 import android.content.Intent
-import android.net.Uri
+import android.os.Build
+import androidx.core.net.toUri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedVisibility
@@ -45,9 +46,10 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -58,6 +60,9 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.example.R
 import com.example.data.update.AppUpdateChecker
 import com.example.data.update.UpdateCheckResult
@@ -76,7 +81,7 @@ import java.util.Locale
 
 fun openExternalUrl(context: Context, url: String) {
     runCatching {
-        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url)).apply {
+        val intent = Intent(Intent.ACTION_VIEW, url.toUri()).apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
         context.startActivity(intent)
@@ -128,6 +133,9 @@ fun InAppUpdateBanner(
                 is UpdateDownloadState.ReadyToInstall -> {
                     stringResource(R.string.update_ready_title, downloadState.version)
                 }
+                is UpdateDownloadState.Error -> {
+                    stringResource(R.string.update_download_error_title)
+                }
                 else -> stringResource(R.string.update_banner_title, update.latestVersion)
             }
             val subtitleText = when (downloadState) {
@@ -140,6 +148,9 @@ fun InAppUpdateBanner(
                 }
                 is UpdateDownloadState.ReadyToInstall -> {
                     stringResource(R.string.update_ready_banner, downloadState.version)
+                }
+                is UpdateDownloadState.Error -> {
+                    downloadState.message
                 }
                 else -> stringResource(R.string.update_banner_subtitle, update.currentVersion)
             }
@@ -265,12 +276,28 @@ fun AppUpdateDialog(
     onDismiss: () -> Unit
 ) {
     val context = LocalContext.current
+    val lifecycleOwner = LocalLifecycleOwner.current
     val colorScheme = MaterialTheme.colorScheme
     val accent = colorScheme.primary
 
-    var pendingInstallFile by remember { mutableStateOf<File?>(null) }
-    var installError by remember { mutableStateOf<String?>(null) }
+    var pendingInstallPath by rememberSaveable { mutableStateOf<String?>(null) }
+    var installError by rememberSaveable { mutableStateOf<String?>(null) }
+    var canInstallNow by rememberSaveable {
+        mutableStateOf(AppUpdateChecker.canRequestPackageInstalls(context))
+    }
     val installErrorMsg = stringResource(R.string.update_install_launch_error)
+
+    DisposableEffect(lifecycleOwner, context) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_RESUME) {
+                canInstallNow = AppUpdateChecker.canRequestPackageInstalls(context)
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose {
+            lifecycleOwner.lifecycle.removeObserver(observer)
+        }
+    }
 
     val triggerInstall: (File) -> Unit = { apkFile ->
         installError = null
@@ -283,22 +310,24 @@ fun AppUpdateDialog(
     val installPermissionLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.StartActivityForResult()
     ) {
-        val file = pendingInstallFile
-        pendingInstallFile = null
-        if (file != null && AppUpdateChecker.canRequestPackageInstalls(context)) {
-            triggerInstall(file)
+        val path = pendingInstallPath
+        pendingInstallPath = null
+        canInstallNow = AppUpdateChecker.canRequestPackageInstalls(context)
+        if (path != null && canInstallNow) {
+            triggerInstall(File(path))
         }
     }
 
     val requestInstallWithPermission: (File) -> Unit = { apkFile ->
-        if (AppUpdateChecker.canRequestPackageInstalls(context)) {
+        canInstallNow = AppUpdateChecker.canRequestPackageInstalls(context)
+        if (canInstallNow || Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
             triggerInstall(apkFile)
         } else {
-            pendingInstallFile = apkFile
+            pendingInstallPath = apkFile.absolutePath
             runCatching {
                 installPermissionLauncher.launch(AppUpdateChecker.createInstallPermissionIntent(context))
             }.onFailure {
-                pendingInstallFile = null
+                pendingInstallPath = null
                 installError = installErrorMsg
             }
         }
@@ -308,9 +337,6 @@ fun AppUpdateDialog(
     val downloadingState = downloadState as? UpdateDownloadState.Downloading
     val downloadErrorState = downloadState as? UpdateDownloadState.Error
     val availableState = state as? UpdateCheckResult.UpdateAvailable
-    val canInstallNow = remember(readyState, pendingInstallFile) {
-        AppUpdateChecker.canRequestPackageInstalls(context)
-    }
 
     val icon = when {
         readyState != null -> Icons.Rounded.InstallMobile

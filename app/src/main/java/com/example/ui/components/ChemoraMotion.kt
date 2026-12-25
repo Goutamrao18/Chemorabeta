@@ -160,7 +160,6 @@ fun Modifier.bouncyPress(
 @Composable
 fun StaggeredEntrance(
     index: Int,
-    delayStepMs: Int = 0,
     content: @Composable () -> Unit
 ) {
     val reduceMotion = LocalAppSettings.current.reduceMotion
@@ -313,7 +312,6 @@ fun ElectronShellOrbital(
     modifier: Modifier = Modifier
 ) {
     val reduceMotion = LocalAppSettings.current.reduceMotion
-    val visibleShells = remember(shells) { shells.take(6) }
     val angleState = if (!reduceMotion) {
         rememberInfiniteTransition(label = "electron_orbit").animateFloat(
             initialValue = 0f,
@@ -333,12 +331,15 @@ fun ElectronShellOrbital(
         Canvas(modifier = Modifier.fillMaxSize()) {
             val angle = angleState?.value ?: 30f
             val center = Offset(size.width / 2f, size.height / 2f)
-            val maxRadius = (size.minDimension / 2f) - 8.dp.toPx()
-            val nucleusRadius = 20.dp.toPx()
-            val count = visibleShells.size.coerceAtLeast(1)
-            val step = (maxRadius - nucleusRadius - 4.dp.toPx()) / count
+            val count = shells.size.coerceAtLeast(1)
+            val isDense = count >= 7
+            val maxRadius = (size.minDimension / 2f) - (if (isDense) 6.dp else 8.dp).toPx()
+            val nucleusRadius = (if (isDense) 17.dp else 20.dp).toPx()
+            val glowRadius = (if (isDense) 3.8.dp else 4.6.dp).toPx()
+            val coreRadius = (if (isDense) 2.0.dp else 2.4.dp).toPx()
+            val step = (maxRadius - nucleusRadius - 3.dp.toPx()) / count
 
-            visibleShells.forEachIndexed { ringIndex, electronCount ->
+            shells.forEachIndexed { ringIndex, electronCount ->
                 val radius = nucleusRadius + step * (ringIndex + 1)
                 drawCircle(
                     color = accentColor.copy(alpha = 0.25f),
@@ -355,12 +356,12 @@ fun ElectronShellOrbital(
                     val ey = center.y + (radius * sin(rad)).toFloat()
                     drawCircle(
                         color = accentColor.copy(alpha = 0.36f),
-                        radius = 4.6.dp.toPx(),
+                        radius = glowRadius,
                         center = Offset(ex, ey)
                     )
                     drawCircle(
                         color = Color.White,
-                        radius = 2.4.dp.toPx(),
+                        radius = coreRadius,
                         center = Offset(ex, ey)
                     )
                 }

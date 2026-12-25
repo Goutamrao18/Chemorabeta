@@ -201,4 +201,6 @@
     <!-- Common -->
     <string name="loading_lab_data">Loading lab data…</string>
     <string name="error_loading_data">Could not load bundled chemistry data.</string>
+    <string name="action_retry">Retry</string>
+    <string name="quiz_level_unavailable">Level %1$d is not available.</string>
 </resources>

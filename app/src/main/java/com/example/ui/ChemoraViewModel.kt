@@ -73,6 +73,9 @@ class ChemoraViewModel(application: Application) : AndroidViewModel(application)
     val downloadState: StateFlow<UpdateDownloadState> = _downloadState.asStateFlow()
 
     private var downloadJob: Job? = null
+    private var updateCheckJob: Job? = null
+    private var datasetLoadJob: Job? = null
+    private var pendingInteractiveUpdateCheck = false
 
     init {
         viewModelScope.launch {
@@ -86,13 +89,30 @@ class ChemoraViewModel(application: Application) : AndroidViewModel(application)
         loadDataset()
     }
 
-    fun checkForUpdates(silent: Boolean = false) {
-        if (_updateState.value is UpdateCheckResult.Checking) return
+    fun refreshDailyStreak() {
         viewModelScope.launch {
+            progressRepository.updateDailyStreak()
+        }
+    }
+
+    fun checkForUpdates(silent: Boolean = false) {
+        if (updateCheckJob?.isActive == true) {
             if (!silent) {
+                pendingInteractiveUpdateCheck = true
                 _updateState.value = UpdateCheckResult.Checking
             }
+            return
+        }
+        pendingInteractiveUpdateCheck = !silent
+        if (!silent) {
+            _updateState.value = UpdateCheckResult.Checking
+            if (_downloadState.value is UpdateDownloadState.Error) {
+                _downloadState.value = UpdateDownloadState.Idle
+            }
+        }
+        updateCheckJob = viewModelScope.launch {
             val result = AppUpdateChecker.checkForUpdates(getApplication())
+            val interactive = pendingInteractiveUpdateCheck
             val checkedAt = when (result) {
                 is UpdateCheckResult.UpdateAvailable -> result.checkedAtMillis
                 is UpdateCheckResult.UpToDate -> result.checkedAtMillis
@@ -100,10 +120,10 @@ class ChemoraViewModel(application: Application) : AndroidViewModel(application)
                 is UpdateCheckResult.Error -> result.checkedAtMillis
                 else -> System.currentTimeMillis()
             }
-            if (!silent || result !is UpdateCheckResult.Error) {
+            if (interactive || result !is UpdateCheckResult.Error) {
                 progressRepository.updateSettings { it.copy(lastUpdateCheckMillis = checkedAt) }
             }
-            if (!silent || result is UpdateCheckResult.UpdateAvailable) {
+            if (interactive || result is UpdateCheckResult.UpdateAvailable) {
                 _updateState.value = result
             }
         }
@@ -166,7 +186,8 @@ class ChemoraViewModel(application: Application) : AndroidViewModel(application)
     }
 
     fun loadDataset() {
-        viewModelScope.launch {
+        if (datasetLoadJob?.isActive == true) return
+        datasetLoadJob = viewModelScope.launch {
             _datasetState.value = DatasetUiState.Loading
             runCatching { dataRepository.loadDataset() }
                 .onSuccess { _datasetState.value = DatasetUiState.Success(it) }
@@ -217,12 +238,19 @@ class ChemoraViewModel(application: Application) : AndroidViewModel(application)
         _quizState.value = QuizSessionState(level = level)
     }
 
+    fun ensureQuizLevel(level: Int) {
+        if (_quizState.value.level != level) {
+            _quizState.value = QuizSessionState(level = level)
+        }
+    }
+
     fun submitAnswer(optionIndex: Int) {
         val dataset = (_datasetState.value as? DatasetUiState.Success)?.data ?: return
         val session = _quizState.value
         if (session.selectedOption != null || session.finished) return
         val questions = dataset.challenges[session.level] ?: return
         val question = questions.getOrNull(session.questionIndex) ?: return
+        if (optionIndex !in question.options.indices) return
         val isCorrect = optionIndex == question.answer
         val earned = if (isCorrect) question.points else 0
         _quizState.update {
@@ -237,17 +265,21 @@ class ChemoraViewModel(application: Application) : AndroidViewModel(application)
     fun advanceQuiz() {
         val dataset = (_datasetState.value as? DatasetUiState.Success)?.data ?: return
         val session = _quizState.value
+        if (session.finished || session.selectedOption == null) return
         val questions = dataset.challenges[session.level] ?: return
+        if (session.questionIndex !in questions.indices) return
         val isLast = session.questionIndex >= questions.lastIndex
         if (isLast) {
             val passed = session.correctCount >= ProgressRepository.PASS_THRESHOLD
             _quizState.update { it.copy(finished = true) }
             viewModelScope.launch {
+                progressRepository.updateDailyStreak()
                 progressRepository.recordLevelResult(
                     level = session.level,
                     correct = session.correctCount,
                     points = session.points,
-                    passed = passed
+                    passed = passed,
+                    totalQuestions = questions.size
                 )
             }
         } else {

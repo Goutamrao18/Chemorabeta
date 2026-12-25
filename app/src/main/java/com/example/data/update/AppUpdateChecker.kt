@@ -3,10 +3,11 @@ package com.example.data.update
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
-import android.net.Uri
 import android.os.Build
 import android.provider.Settings
+import androidx.annotation.RequiresApi
 import androidx.core.content.FileProvider
+import androidx.core.net.toUri
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.currentCoroutineContext
@@ -95,11 +96,12 @@ object AppUpdateChecker {
     const val REPO_URL = "https://github.com/$REPO_OWNER/$REPO_NAME"
     const val RELEASES_URL = "$REPO_URL/releases"
     private const val LATEST_RELEASE_API = "https://api.github.com/repos/$REPO_OWNER/$REPO_NAME/releases/latest"
-    private const val TAGS_API = "https://api.github.com/repos/$REPO_OWNER/$REPO_NAME/tags?per_page=1"
+    private const val TAGS_API = "https://api.github.com/repos/$REPO_OWNER/$REPO_NAME/tags?per_page=20"
     private const val TIMEOUT_MS = 10_000
     private const val DOWNLOAD_TIMEOUT_MS = 30_000
     private const val MAX_REDIRECTS = 5
     private const val UPDATES_DIR = "updates"
+    private const val UNKNOWN_TOTAL_PROGRESS_STEP_BYTES = 64L * 1024L
     const val AUTO_CHECK_INTERVAL_MS = 24L * 60L * 60L * 1000L
 
     fun getInstalledVersion(context: Context): InstalledVersionInfo {
@@ -134,12 +136,12 @@ object AppUpdateChecker {
             when (releaseResp.code) {
                 HttpURLConnection.HTTP_OK -> {
                     val json = JSONObject(releaseResp.body)
-                    val tagName = json.optString("tag_name").trim()
+                    val tagName = json.optNonNullString("tag_name").trim()
                     val cleanLatest = normalizeVersion(tagName)
-                    val htmlUrl = json.optString("html_url").ifBlank { RELEASES_URL }
-                    val name = json.optString("name").ifBlank { tagName.ifBlank { "New Release" } }
-                    val body = json.optString("body").trim()
-                    val publishedAt = json.optString("published_at").take(10)
+                    val htmlUrl = json.optNonNullString("html_url").ifBlank { RELEASES_URL }
+                    val name = json.optNonNullString("name").ifBlank { tagName.ifBlank { "New Release" } }
+                    val body = json.optNonNullString("body").trim()
+                    val publishedAt = json.optNonNullString("published_at").take(10)
 
                     val apkAsset = pickApkAsset(json.optJSONArray("assets"))
 
@@ -170,13 +172,28 @@ object AppUpdateChecker {
 
                 HttpURLConnection.HTTP_NOT_FOUND -> {
                     val tagsResp = httpGet(TAGS_API)
+                    if (tagsResp.code == HttpURLConnection.HTTP_FORBIDDEN) {
+                        return@withContext UpdateCheckResult.Error(
+                            message = "Update check temporarily rate-limited. Try again later.",
+                            checkedAtMillis = now
+                        )
+                    }
                     if (tagsResp.code == HttpURLConnection.HTTP_OK) {
                         val arr = JSONArray(tagsResp.body)
-                        if (arr.length() > 0) {
-                            val tagObj = arr.optJSONObject(0)
-                            val tagName = tagObj?.optString("name").orEmpty().trim()
-                            val cleanLatest = normalizeVersion(tagName)
-                            if (cleanLatest.isNotBlank() && compareVersions(cleanLatest, installed.versionName) > 0) {
+                        val candidates = buildList {
+                            for (i in 0 until arr.length()) {
+                                val tagObj = arr.optJSONObject(i) ?: continue
+                                val rawTag = tagObj.optNonNullString("name").trim()
+                                val normalized = normalizeVersion(rawTag)
+                                if (normalized.isNotBlank() && !isPreReleaseVersion(normalized)) {
+                                    add(rawTag to normalized)
+                                }
+                            }
+                        }
+                        val best = candidates.maxWithOrNull { a, b -> compareVersions(a.second, b.second) }
+                        if (best != null) {
+                            val (tagName, cleanLatest) = best
+                            if (compareVersions(cleanLatest, installed.versionName) > 0) {
                                 return@withContext UpdateCheckResult.UpdateAvailable(
                                     currentVersion = installed.versionName,
                                     latestVersion = cleanLatest,
@@ -186,7 +203,7 @@ object AppUpdateChecker {
                                     publishedAt = "",
                                     checkedAtMillis = now
                                 )
-                            } else if (cleanLatest.isNotBlank()) {
+                            } else {
                                 return@withContext UpdateCheckResult.UpToDate(
                                     currentVersion = installed.versionName,
                                     currentCode = installed.versionCode,
@@ -256,9 +273,11 @@ object AppUpdateChecker {
                 error("Download failed (HTTP $code).")
             }
             val totalBytes = conn.contentLengthLong.takeIf { it > 0L } ?: update.apkSizeBytes
-            val digest = if (update.apkSha256.isNotBlank()) MessageDigest.getInstance("SHA-256") else null
+            val expectedSha256 = extractSha256Hex(update.apkSha256)
+            val digest = if (expectedSha256 != null) MessageDigest.getInstance("SHA-256") else null
             var downloaded = 0L
             var lastReportedPct = -1
+            var lastReportedBytes = 0L
 
             conn.inputStream.use { input ->
                 FileOutputStream(tempFile).use { output ->
@@ -270,15 +289,16 @@ object AppUpdateChecker {
                         output.write(buffer, 0, read)
                         digest?.update(buffer, 0, read)
                         downloaded += read
-                        val progress = if (totalBytes > 0L) {
-                            (downloaded.toFloat() / totalBytes.toFloat()).coerceIn(0f, 1f)
-                        } else {
-                            -1f
-                        }
-                        val pct = if (progress >= 0f) (progress * 100f).toInt() else -1
-                        if (pct != lastReportedPct || downloaded == totalBytes) {
-                            lastReportedPct = pct
-                            onProgress(downloaded, totalBytes, progress)
+                        if (totalBytes > 0L) {
+                            val progress = (downloaded.toFloat() / totalBytes.toFloat()).coerceIn(0f, 1f)
+                            val pct = (progress * 100f).toInt()
+                            if (pct != lastReportedPct || downloaded == totalBytes) {
+                                lastReportedPct = pct
+                                onProgress(downloaded, totalBytes, progress)
+                            }
+                        } else if (downloaded - lastReportedBytes >= UNKNOWN_TOTAL_PROGRESS_STEP_BYTES || lastReportedBytes == 0L) {
+                            lastReportedBytes = downloaded
+                            onProgress(downloaded, 0L, -1f)
                         }
                     }
                     output.flush()
@@ -289,10 +309,9 @@ object AppUpdateChecker {
                 error("Downloaded update file was empty.")
             }
 
-            if (digest != null) {
+            if (digest != null && expectedSha256 != null) {
                 val actualHex = digest.digest().joinToString("") { "%02x".format(it) }
-                val expectedHex = update.apkSha256.lowercase().removePrefix("sha256:").trim()
-                if (expectedHex.isNotBlank() && actualHex != expectedHex) {
+                if (actualHex != expectedSha256) {
                     error("Update checksum verification failed. Please retry.")
                 }
             }
@@ -330,10 +349,11 @@ object AppUpdateChecker {
             context.packageManager.canRequestPackageInstalls()
     }
 
+    @RequiresApi(Build.VERSION_CODES.O)
     fun createInstallPermissionIntent(context: Context): Intent {
         return Intent(
             Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
-            Uri.parse("package:${context.packageName}")
+            "package:${context.packageName}".toUri()
         )
     }
 
@@ -368,15 +388,15 @@ object AppUpdateChecker {
         val candidates = mutableListOf<ApkAsset>()
         for (i in 0 until assets.length()) {
             val obj = assets.optJSONObject(i) ?: continue
-            val name = obj.optString("name").trim()
-            val url = obj.optString("browser_download_url").trim()
+            val name = obj.optNonNullString("name").trim()
+            val url = obj.optNonNullString("browser_download_url").trim()
             if (name.endsWith(".apk", ignoreCase = true) && url.startsWith("https://")) {
                 candidates.add(
                     ApkAsset(
                         fileName = name,
                         downloadUrl = url,
                         sizeBytes = obj.optLong("size", 0L),
-                        sha256 = obj.optString("digest").trim()
+                        sha256 = obj.optNonNullString("digest").trim()
                     )
                 )
             }
@@ -388,7 +408,8 @@ object AppUpdateChecker {
     private fun openWithRedirects(initialUrl: String): HttpURLConnection {
         var currentUrl = initialUrl
         repeat(MAX_REDIRECTS) {
-            val conn = (URL(currentUrl).openConnection() as HttpURLConnection).apply {
+            val baseUrl = URL(currentUrl)
+            val conn = (baseUrl.openConnection() as HttpURLConnection).apply {
                 requestMethod = "GET"
                 instanceFollowRedirects = false
                 connectTimeout = TIMEOUT_MS
@@ -400,10 +421,15 @@ object AppUpdateChecker {
             if (code in listOf(301, 302, 303, 307, 308)) {
                 val location = conn.getHeaderField("Location")
                 conn.disconnect()
-                if (location.isNullOrBlank() || !location.startsWith("https://")) {
+                if (location.isNullOrBlank()) {
                     error("Unsafe or missing redirect URL.")
                 }
-                currentUrl = location
+                val resolved = runCatching { URL(baseUrl, location) }.getOrNull()
+                    ?: error("Invalid redirect URL.")
+                if (!resolved.protocol.equals("https", ignoreCase = true)) {
+                    error("Unsafe redirect protocol.")
+                }
+                currentUrl = resolved.toString()
             } else {
                 return conn
             }
@@ -415,21 +441,72 @@ object AppUpdateChecker {
         return raw.trim()
             .removePrefix("v")
             .removePrefix("V")
-            .substringBefore("-")
             .substringBefore("+")
             .trim()
     }
 
+    internal fun isPreReleaseVersion(version: String): Boolean {
+        return normalizeVersion(version).contains("-")
+    }
+
+    internal fun extractSha256Hex(rawDigest: String): String? {
+        val cleaned = rawDigest.trim().lowercase()
+        if (cleaned.isBlank() || cleaned == "null") return null
+        val hex = if (cleaned.startsWith("sha256:")) {
+            cleaned.removePrefix("sha256:").trim()
+        } else if (!cleaned.contains(":")) {
+            cleaned
+        } else {
+            return null
+        }
+        return hex.takeIf { it.length == 64 && it.all { ch -> ch in '0'..'9' || ch in 'a'..'f' } }
+    }
+
     internal fun compareVersions(a: String, b: String): Int {
-        val partsA = normalizeVersion(a).split(".").map { it.filter(Char::isDigit).toIntOrNull() ?: 0 }
-        val partsB = normalizeVersion(b).split(".").map { it.filter(Char::isDigit).toIntOrNull() ?: 0 }
+        val normA = normalizeVersion(a)
+        val normB = normalizeVersion(b)
+        val coreA = normA.substringBefore("-")
+        val coreB = normB.substringBefore("-")
+        val preA = normA.substringAfter("-", "")
+        val preB = normB.substringAfter("-", "")
+
+        val partsA = coreA.split(".").map { it.filter(Char::isDigit).toIntOrNull() ?: 0 }
+        val partsB = coreB.split(".").map { it.filter(Char::isDigit).toIntOrNull() ?: 0 }
         val maxLen = maxOf(partsA.size, partsB.size)
         for (i in 0 until maxLen) {
             val va = partsA.getOrElse(i) { 0 }
             val vb = partsB.getOrElse(i) { 0 }
             if (va != vb) return va.compareTo(vb)
         }
-        return 0
+        if (preA.isEmpty() && preB.isEmpty()) return 0
+        if (preA.isEmpty()) return 1
+        if (preB.isEmpty()) return -1
+        return comparePreRelease(preA, preB)
+    }
+
+    private fun comparePreRelease(a: String, b: String): Int {
+        val idsA = a.split(".")
+        val idsB = b.split(".")
+        val minLen = minOf(idsA.size, idsB.size)
+        for (i in 0 until minLen) {
+            val sa = idsA[i]
+            val sb = idsB[i]
+            val na = sa.toIntOrNull()
+            val nb = sb.toIntOrNull()
+            val cmp = when {
+                na != null && nb != null -> na.compareTo(nb)
+                na != null -> -1
+                nb != null -> 1
+                else -> sa.compareTo(sb, ignoreCase = true)
+            }
+            if (cmp != 0) return cmp
+        }
+        return idsA.size.compareTo(idsB.size)
+    }
+
+    private fun JSONObject.optNonNullString(name: String, fallback: String = ""): String {
+        if (!has(name) || isNull(name)) return fallback
+        return optString(name, fallback)
     }
 
     private data class HttpResponse(val code: Int, val body: String)

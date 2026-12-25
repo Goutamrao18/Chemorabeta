@@ -54,13 +54,14 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
@@ -106,7 +107,8 @@ fun ChallengeScreen(
     totalLevels: Int,
     progressMap: Map<Int, LevelProgress>,
     onStartLevel: (Int) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    questionCounts: Map<Int, Int> = emptyMap()
 ) {
     val colorScheme = MaterialTheme.colorScheme
     val palette = LocalChemoraPalette.current
@@ -223,6 +225,7 @@ fun ChallengeScreen(
         items(levels, key = { it }) { level ->
             val record = progressMap[level]
             val done = record?.done == true
+            val levelQuestions = questionCounts[level] ?: 10
             // Lightweight Box avoids 100 Surface + animation coroutine allocations
             Column(
                 modifier = Modifier
@@ -246,7 +249,7 @@ fun ChallengeScreen(
                 )
                 Spacer(modifier = Modifier.height(2.dp))
                 Text(
-                    text = if (record != null) "${record.bestCorrect}/10" else "·",
+                    text = if (record != null) "${record.bestCorrect}/$levelQuestions" else "·",
                     fontFamily = JetBrainsMonoFamily,
                     fontSize = 11.sp,
                     color = if (done) GoodEmerald else TextMuted
@@ -274,6 +277,13 @@ fun QuizScreen(
     val haptics = LocalHapticFeedback.current
     var showQuitDialog by remember { mutableStateOf(false) }
     var explanationRevealed by remember(session.level, session.questionIndex) { mutableStateOf(false) }
+    val selectedByQuestion = remember(session.level) { mutableStateMapOf<Int, Int>() }
+    if (session.questionIndex == 0 && session.selectedOption == null && selectedByQuestion.isNotEmpty()) {
+        selectedByQuestion.clear()
+    }
+    session.selectedOption?.let { sel ->
+        selectedByQuestion[session.questionIndex] = sel
+    }
 
     val requestQuit: () -> Unit = {
         if (!session.finished && questions.isNotEmpty() && settings.confirmQuizExit) {
@@ -291,11 +301,39 @@ fun QuizScreen(
             .background(colorScheme.background),
         contentAlignment = Alignment.TopCenter
     ) {
-        if (session.finished || questions.isEmpty()) {
+        if (questions.isEmpty()) {
+            Column(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(24.dp),
+                verticalArrangement = Arrangement.Center,
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                Text(
+                    text = stringResource(R.string.quiz_level_unavailable, session.level),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = TextPrimary,
+                    textAlign = TextAlign.Center
+                )
+                Spacer(modifier = Modifier.height(16.dp))
+                OutlinedButton(
+                    onClick = onQuitToLevels,
+                    shape = RoundedCornerShape(12.dp),
+                    border = BorderStroke(1.dp, LineSubtle),
+                    colors = ButtonDefaults.outlinedButtonColors(
+                        containerColor = colorScheme.surfaceVariant,
+                        contentColor = TextPrimary
+                    ),
+                    modifier = Modifier.heightIn(min = 48.dp)
+                ) {
+                    Text(stringResource(R.string.result_all_levels))
+                }
+            }
+        } else if (session.finished) {
             QuizResultsContent(
                 level = session.level,
                 correct = session.correctCount,
-                total = questions.size.coerceAtLeast(10),
+                total = questions.size.coerceAtLeast(1),
                 points = session.points,
                 hasNextLevel = session.level < totalLevels,
                 onRetry = onRetryLevel,
@@ -304,7 +342,7 @@ fun QuizScreen(
                 onMyProgress = onGoToProgress
             )
         } else {
-            val question = questions[session.questionIndex]
+            val question = questions.getOrNull(session.questionIndex) ?: return@Box
             val answered = session.selectedOption != null
             val isRight = session.selectedOption == question.answer
             val isLast = session.questionIndex >= questions.lastIndex
@@ -337,7 +375,7 @@ fun QuizScreen(
                 )
 
                 AnimatedContent(
-                    targetState = session.questionIndex,
+                    targetState = session.level to session.questionIndex,
                     transitionSpec = {
                         if (settings.reduceMotion) {
                             EnterTransition.None.togetherWith(ExitTransition.None)
@@ -347,8 +385,14 @@ fun QuizScreen(
                         }
                     },
                     label = "quiz_question_transition"
-                ) { qIdx ->
-                    val currentQ = questions.getOrElse(qIdx) { question }
+                ) { (_, qIdx) ->
+                    val currentQ = questions.getOrNull(qIdx) ?: question
+                    val qSelectedOption = if (qIdx == session.questionIndex) {
+                        session.selectedOption
+                    } else {
+                        selectedByQuestion[qIdx]
+                    }
+                    val qAnswered = qSelectedOption != null
                     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         Spacer(modifier = Modifier.height(2.dp))
                         Text(
@@ -362,37 +406,37 @@ fun QuizScreen(
                         Spacer(modifier = Modifier.height(2.dp))
 
                         currentQ.options.forEachIndexed { idx, optionText ->
-                            val isSelected = session.selectedOption == idx
+                            val isSelected = qSelectedOption == idx
                             val isAnswerOption = idx == currentQ.answer
                             val optionLetter = ('A' + idx).toString()
 
                             val bgColor = when {
-                                answered && isAnswerOption -> GoodTint
-                                answered && isSelected && !isAnswerOption -> BadTint
+                                qAnswered && isAnswerOption -> GoodTint
+                                qAnswered && isSelected && !isAnswerOption -> BadTint
                                 else -> colorScheme.surface
                             }
                             val borderColor = when {
-                                answered && isAnswerOption -> GoodBorder
-                                answered && isSelected && !isAnswerOption -> BadBorder
+                                qAnswered && isAnswerOption -> GoodBorder
+                                qAnswered && isSelected && !isAnswerOption -> BadBorder
                                 else -> LineSubtle
                             }
                             val badgeColor = when {
-                                answered && isAnswerOption -> GoodEmerald
-                                answered && isSelected && !isAnswerOption -> BadCoral
+                                qAnswered && isAnswerOption -> GoodEmerald
+                                qAnswered && isSelected && !isAnswerOption -> BadCoral
                                 else -> colorScheme.primary
                             }
                             val interaction = remember { MutableInteractionSource() }
 
                             Surface(
                                 onClick = {
-                                    if (!answered) {
+                                    if (!qAnswered) {
                                         if (settings.hapticFeedback) {
                                             haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                                         }
                                         onSelectOption(idx)
                                     }
                                 },
-                                enabled = !answered,
+                                enabled = !qAnswered,
                                 interactionSource = interaction,
                                 shape = RoundedCornerShape(14.dp),
                                 color = bgColor,
@@ -429,14 +473,14 @@ fun QuizScreen(
                                         color = TextPrimary,
                                         modifier = Modifier.weight(1f)
                                     )
-                                    if (answered && isAnswerOption) {
+                                    if (qAnswered && isAnswerOption) {
                                         Icon(
                                             imageVector = Icons.Rounded.CheckCircle,
                                             contentDescription = null,
                                             tint = GoodEmerald,
                                             modifier = Modifier.size(20.dp)
                                         )
-                                    } else if (answered && isSelected && !isAnswerOption) {
+                                    } else if (qAnswered && isSelected && !isAnswerOption) {
                                         Icon(
                                             imageVector = Icons.Rounded.Cancel,
                                             contentDescription = null,
@@ -459,37 +503,42 @@ fun QuizScreen(
                             Surface(
                                 shape = RoundedCornerShape(12.dp),
                                 color = colorScheme.surfaceVariant,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .drawBehind {
-                                        drawRect(
-                                            color = if (isRight) GoodEmerald else colorScheme.primary,
-                                            topLeft = Offset.Zero,
-                                            size = Size(width = 4.dp.toPx(), height = size.height)
-                                        )
-                                    }
+                                modifier = Modifier.fillMaxWidth()
                             ) {
-                                Text(
-                                    text = buildAnnotatedString {
-                                        withStyle(
-                                            SpanStyle(
-                                                fontWeight = FontWeight.Bold,
-                                                color = if (isRight) GoodEmerald else BadCoral
-                                            )
-                                        ) {
-                                            append(
-                                                stringResource(
-                                                    if (isRight) R.string.quiz_correct_prefix
-                                                    else R.string.quiz_wrong_prefix
-                                                )
+                                Box(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .drawWithContent {
+                                            drawContent()
+                                            drawRect(
+                                                color = if (isRight) GoodEmerald else BadCoral,
+                                                topLeft = Offset.Zero,
+                                                size = Size(width = 4.dp.toPx(), height = size.height)
                                             )
                                         }
-                                        append(question.explanation)
-                                    },
-                                    style = MaterialTheme.typography.bodyMedium,
-                                    color = TextPrimary,
-                                    modifier = Modifier.padding(start = 16.dp, end = 14.dp, top = 12.dp, bottom = 12.dp)
-                                )
+                                ) {
+                                    Text(
+                                        text = buildAnnotatedString {
+                                            withStyle(
+                                                SpanStyle(
+                                                    fontWeight = FontWeight.Bold,
+                                                    color = if (isRight) GoodEmerald else BadCoral
+                                                )
+                                            ) {
+                                                append(
+                                                    stringResource(
+                                                        if (isRight) R.string.quiz_correct_prefix
+                                                        else R.string.quiz_wrong_prefix
+                                                    )
+                                                )
+                                            }
+                                            append(question.explanation)
+                                        },
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = TextPrimary,
+                                        modifier = Modifier.padding(start = 16.dp, end = 14.dp, top = 12.dp, bottom = 12.dp)
+                                    )
+                                }
                             }
                         } else {
                             OutlinedButton(
